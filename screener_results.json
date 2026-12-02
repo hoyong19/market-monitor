@@ -7,7 +7,7 @@
       "changePct": 2.66,
       "prevClose": 4.923,
       "isYield": true,
-      "updated_at": "2026-12-02 10:20 KST"
+      "updated_at": "2026-12-02 10:30 KST"
     },
     "us30y": {
       "id": "us30y",
@@ -16,7 +16,7 @@
       "changePct": 2.15,
       "prevClose": 5.301,
       "isYield": true,
-      "updated_at": "2026-12-02 10:20 KST"
+      "updated_at": "2026-12-02 10:30 KST"
     },
     "us05y": {
       "id": "us05y",
@@ -25,7 +25,7 @@
       "changePct": 2.75,
       "prevClose": 4.756,
       "isYield": true,
-      "updated_at": "2026-12-02 10:20 KST"
+      "updated_at": "2026-12-02 10:30 KST"
     },
     "us3m": {
       "id": "us3m",
@@ -34,7 +34,7 @@
       "changePct": 1.45,
       "prevClose": 4.147,
       "isYield": true,
-      "updated_at": "2026-12-02 10:20 KST"
+      "updated_at": "2026-12-02 10:30 KST"
     },
     "sp500": {
       "id": "sp500",
@@ -43,7 +43,7 @@
       "changePct": 0.81,
       "prevClose": 7344.73,
       "isYield": false,
-      "updated_at": "2026-12-02 10:20 KST"
+      "updated_at": "2026-12-02 10:30 KST"
     },
     "nasdaq": {
       "id": "nasdaq",
@@ -52,7 +52,7 @@
       "changePct": 1.31,
       "prevClose": 24479.21,
       "isYield": false,
-      "updated_at": "2026-12-02 10:20 KST"
+      "updated_at": "2026-12-02 10:30 KST"
     },
     "dow": {
       "id": "dow",
@@ -61,7 +61,16 @@
       "changePct": 0.22,
       "prevClose": 50823.73,
       "isYield": false,
-      "updated_at": "2026-12-02 10:20 KST"
+      "updated_at": "2026-12-02 10:30 KST"
+    },
+    "sox": {
+      "id": "sox",
+      "price": 9883.19,
+      "change": 444.48,
+      "changePct": 4.71,
+      "prevClose": 9438.71,
+      "isYield": false,
+      "updated_at": "2026-12-02 10:30 KST"
     },
     "russell": {
       "id": "russell",
@@ -70,43 +79,52 @@
       "changePct": 0.54,
       "prevClose": 2751.26,
       "isYield": false,
-      "updated_at": "2026-12-02 10:20 KST"
+      "updated_at": "2026-12-02 10:30 KST"
     },
     "kospi": {
       "id": "kospi",
-      "price": 5442.08,
-      "change": 220.91,
-      "changePct": 4.23,
+      "price": 5435.97,
+      "change": 214.8,
+      "changePct": 4.11,
       "prevClose": 5221.17,
       "isYield": false,
-      "updated_at": "2026-12-02 10:20 KST"
+      "updated_at": "2026-12-02 10:30 KST"
     },
     "kosdaq": {
       "id": "kosdaq",
-      "price": 746.96,
-      "change": 10.41,
-      "changePct": 1.41,
+      "price": 746.27,
+      "change": 9.72,
+      "changePct": 1.32,
       "prevClose": 736.55,
       "isYield": false,
-      "updated_at": "2026-12-02 10:20 KST"
+      "updated_at": "2026-12-02 10:30 KST"
     },
     "kospi200": {
       "id": "kospi200",
-      "price": 846.89,
+      "price": 846.17,
       "change": 0.0,
       "changePct": 0.0,
-      "prevClose": 846.89,
+      "prevClose": 846.17,
       "isYield": false,
-      "updated_at": "2026-12-02 10:20 KST"
+      "updated_at": "2026-12-02 10:30 KST"
+    },
+    "usdkrw": {
+      "id": "usdkrw",
+      "price": 1326.59,
+      "change": 2.61,
+      "changePct": 0.2,
+      "prevClose": 1323.98,
+      "isYield": false,
+      "updated_at": "2026-12-02 10:30 KST"
     },
     "dxy": {
       "id": "dxy",
-      "price": 104.76,
-      "change": 0.37,
-      "changePct": 0.35,
+      "price": 104.75,
+      "change": 0.36,
+      "changePct": 0.34,
       "prevClose": 104.39,
       "isYield": false,
-      "updated_at": "2026-12-02 10:20 KST"
+      "updated_at": "2026-12-02 10:30 KST"
     },
     "vix": {
       "id": "vix",
@@ -115,43 +133,34 @@
       "changePct": -12.3,
       "prevClose": 21.96,
       "isYield": false,
-      "updated_at": "2026-12-02 10:20 KST"
+      "updated_at": "2026-12-02 10:30 KST"
     },
     "wti": {
       "id": "wti",
-      "price": 86.53,
-      "change": 4.13,
-      "changePct": 5.01,
+      "price": 86.58,
+      "change": 4.18,
+      "changePct": 5.07,
       "prevClose": 82.4,
       "isYield": false,
-      "updated_at": "2026-12-02 10:20 KST"
-    },
-    "gold": {
-      "id": "gold",
-      "price": 3606.7,
-      "change": -59.1,
-      "changePct": -1.61,
-      "prevClose": 3665.8,
-      "isYield": false,
-      "updated_at": "2026-12-02 10:20 KST"
+      "updated_at": "2026-12-02 10:30 KST"
     },
     "btc": {
       "id": "btc",
-      "price": 59661.3,
-      "change": 125.64,
-      "changePct": 0.21,
+      "price": 59719.81,
+      "change": 184.15,
+      "changePct": 0.31,
       "prevClose": 59535.66,
       "isYield": false,
-      "updated_at": "2026-12-02 10:20 KST"
+      "updated_at": "2026-12-02 10:30 KST"
     },
     "eth": {
       "id": "eth",
-      "price": 1659.11,
-      "change": -3.96,
-      "changePct": -0.24,
+      "price": 1660.47,
+      "change": -2.6,
+      "changePct": -0.16,
       "prevClose": 1663.07,
       "isYield": false,
-      "updated_at": "2026-12-02 10:20 KST"
+      "updated_at": "2026-12-02 10:30 KST"
     },
     "us20y": {
       "id": "us20y",
@@ -159,7 +168,7 @@
       "change": -0.01,
       "changePct": -0.19,
       "isYield": true,
-      "updated_at": "2026-12-02 10:20 KST"
+      "updated_at": "2026-12-02 10:30 KST"
     },
     "us02y": {
       "id": "us02y",
@@ -167,7 +176,7 @@
       "change": 0.131,
       "changePct": 2.83,
       "isYield": true,
-      "updated_at": "2026-12-02 10:20 KST"
+      "updated_at": "2026-12-02 10:30 KST"
     },
     "spread": {
       "id": "spread",
@@ -189,9 +198,9 @@
     }
   },
   "_meta": {
-    "updated_at": "2026-12-02 10:22 KST",
+    "updated_at": "2026-12-02 10:33 KST",
     "total_stocks": 152,
-    "total_macro": 22
+    "total_macro": 23
   },
   "_leverage_meter": {
     "stage": "진입",
@@ -216,13 +225,13 @@
       "tech_score": 7,
       "total_score": 58
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "005930.KS": {
     "ticker": "005930.KS",
     "market": "kr",
     "company_name": "삼성전자",
-    "current_price": 200500.0,
+    "current_price": 200250.0,
     "total_undervalued_score": 51.8,
     "total_overvalued_score": 0,
     "is_undervalued": false,
@@ -230,53 +239,53 @@
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 50.23276415563137,
-    "disparity_value_pct": -12.296689436963693,
+    "rsi_value": 50.11486072580912,
+    "disparity_value_pct": -12.404448672943802,
     "metrics": {
-      "forward_per": 4.39,
-      "trailing_per": 6.29,
-      "pbr": 2.15,
+      "forward_per": 4.37,
+      "trailing_per": 6.25,
+      "pbr": 2.14,
       "reported_eps_ttm": 31809.0,
       "target_mean_price": 458182.0,
-      "target_upside_pct": 128.51970074812968,
+      "target_upside_pct": 128.80499375780275,
       "recommendation_key": "buy",
       "beta": 1.576,
-      "market_cap": 1168963400000000.0
+      "market_cap": 1162824800000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "005935.KS": {
     "ticker": "005935.KS",
     "market": "kr",
     "company_name": "삼성전자우",
-    "current_price": 164800.0,
-    "total_undervalued_score": 40.0,
+    "current_price": 164700.0,
+    "total_undervalued_score": 40.1,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 53.279112514766204,
-    "disparity_value_pct": -6.469035840293613,
+    "rsi_value": 53.22960286170361,
+    "disparity_value_pct": -6.524905881685228,
     "metrics": {
-      "forward_per": 3.61,
-      "trailing_per": 5.17,
-      "pbr": 1.77,
+      "forward_per": 3.6,
+      "trailing_per": 5.15,
+      "pbr": 1.76,
       "reported_eps_ttm": 31809.0,
       "target_mean_price": 458182.0,
-      "target_upside_pct": 178.02305825242718,
+      "target_upside_pct": 178.19186399514268,
       "recommendation_key": "buy",
       "beta": 1.576,
-      "market_cap": 131990100000000.0
+      "market_cap": 131348200000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "000660.KS": {
     "ticker": "000660.KS",
     "market": "kr",
     "company_name": "SK하이닉스",
-    "current_price": 1324000.0,
+    "current_price": 1322000.0,
     "total_undervalued_score": 45.8,
     "total_overvalued_score": 0,
     "is_undervalued": false,
@@ -284,89 +293,89 @@
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 55.19304230908805,
-    "disparity_value_pct": -8.936677518455681,
+    "rsi_value": 55.08879482562552,
+    "disparity_value_pct": -9.072150766902809,
     "metrics": {
-      "forward_per": 3.74,
-      "trailing_per": 5.06,
-      "pbr": 3.05,
+      "forward_per": 3.71,
+      "trailing_per": 5.02,
+      "pbr": 3.03,
       "reported_eps_ttm": 261625.0,
       "target_mean_price": 2929091.0,
-      "target_upside_pct": 121.23043806646525,
+      "target_upside_pct": 121.56512859304085,
       "recommendation_key": "buy",
       "beta": 2.466,
-      "market_cap": 936155400000000.0
+      "market_cap": 928027200000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "005387.KS": {
     "ticker": "005387.KS",
     "market": "kr",
     "company_name": "현대차2우B",
-    "current_price": 148900.0,
-    "total_undervalued_score": 60.9,
+    "current_price": 147900.0,
+    "total_undervalued_score": 61.1,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 47.90748433006682,
-    "disparity_value_pct": -7.991761071060766,
+    "rsi_value": 46.96460107534316,
+    "disparity_value_pct": -8.60026779276959,
     "metrics": {
-      "forward_per": 4.49,
-      "trailing_per": 5.16,
+      "forward_per": 4.48,
+      "trailing_per": 5.14,
       "pbr": 0.33,
       "reported_eps_ttm": 28621.0,
       "target_mean_price": 481667.0,
-      "target_upside_pct": 223.48354600402956,
+      "target_upside_pct": 225.6707234617985,
       "recommendation_key": "buy",
       "beta": 1.767,
-      "market_cap": 5056300000000.0
+      "market_cap": 5042600000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "316140.KS": {
     "ticker": "316140.KS",
     "market": "kr",
     "company_name": "우리금융지주",
-    "current_price": 31450.0,
-    "total_undervalued_score": 48.0,
+    "current_price": 31300.0,
+    "total_undervalued_score": 48.5,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 49.37101359810468,
-    "disparity_value_pct": -3.376942574054642,
+    "rsi_value": 47.977142801170345,
+    "disparity_value_pct": -3.830397378123729,
     "metrics": {
-      "forward_per": 7.04,
-      "trailing_per": 7.24,
+      "forward_per": 7.05,
+      "trailing_per": 7.25,
       "pbr": 0.59,
       "reported_eps_ttm": 4324.0,
       "target_mean_price": 43524.0,
-      "target_upside_pct": 38.391096979332275,
+      "target_upside_pct": 39.05431309904153,
       "recommendation_key": "buy",
       "beta": 0.562,
-      "market_cap": 23059600000000.0
+      "market_cap": 23096500000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "004540.KS": {
     "ticker": "004540.KS",
     "market": "kr",
     "company_name": "깨끗한나라",
-    "current_price": 1446.0,
-    "total_undervalued_score": 31.0,
+    "current_price": 1447.0,
+    "total_undervalued_score": 30.9,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 56.61157993264491,
-    "disparity_value_pct": 14.90629759618567,
+    "rsi_value": 56.66688068504962,
+    "disparity_value_pct": 14.984239663073119,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -378,7 +387,7 @@
       "beta": 0.455,
       "market_cap": 53700000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "900290.KQ": {
     "ticker": "900290.KQ",
@@ -396,22 +405,22 @@
     "disparity_value_pct": -6.040268456375841,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 2.96,
-      "pbr": 0.21,
+      "trailing_per": 2.94,
+      "pbr": 0.2,
       "reported_eps_ttm": 994.0,
       "target_mean_price": null,
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": -0.534,
-      "market_cap": 272700000000.0
+      "market_cap": 271300000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "092780.KS": {
     "ticker": "092780.KS",
     "market": "kr",
     "company_name": "DYP",
-    "current_price": 2945.0,
+    "current_price": 2940.0,
     "total_undervalued_score": 62.3,
     "total_overvalued_score": 0,
     "is_undervalued": false,
@@ -419,8 +428,8 @@
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 49.674068441946524,
-    "disparity_value_pct": -6.259946949602114,
+    "rsi_value": 49.33315300762938,
+    "disparity_value_pct": -6.416615825353467,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -432,13 +441,13 @@
       "beta": 1.181,
       "market_cap": 38700000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "054540.KQ": {
     "ticker": "054540.KQ",
     "market": "kr",
     "company_name": "삼영엠텍",
-    "current_price": 4835.0,
+    "current_price": 4830.0,
     "total_undervalued_score": 61.7,
     "total_overvalued_score": 0,
     "is_undervalued": false,
@@ -446,143 +455,143 @@
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 48.15083799055568,
-    "disparity_value_pct": -15.474490836514088,
+    "rsi_value": 48.03500968756095,
+    "disparity_value_pct": -15.560670736148941,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 5.53,
+      "trailing_per": 5.5,
       "pbr": 0.72,
       "reported_eps_ttm": 874.0,
       "target_mean_price": null,
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": 1.186,
-      "market_cap": 62900000000.0
+      "market_cap": 62500000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "016380.KS": {
     "ticker": "016380.KS",
     "market": "kr",
     "company_name": "KG스틸",
-    "current_price": 4225.0,
-    "total_undervalued_score": 68.3,
+    "current_price": 4230.0,
+    "total_undervalued_score": 68.2,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": true,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 32.70284774014159,
-    "disparity_value_pct": -17.4791256368105,
+    "rsi_value": 33.01202538790187,
+    "disparity_value_pct": -17.3828125,
     "metrics": {
-      "forward_per": 3.179082,
-      "trailing_per": 2.19,
+      "forward_per": 3.1828442,
+      "trailing_per": 2.18,
       "pbr": 0.19,
       "reported_eps_ttm": 1937.0,
       "target_mean_price": 7600.0,
-      "target_upside_pct": 79.88165680473372,
+      "target_upside_pct": 79.66903073286052,
       "recommendation_key": "buy",
       "beta": 0.877,
-      "market_cap": 424500000000.0
+      "market_cap": 422500000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "196700.KQ": {
     "ticker": "196700.KQ",
     "market": "kr",
     "company_name": "웹스",
-    "current_price": 1119.0,
-    "total_undervalued_score": 51.6,
+    "current_price": 1112.0,
+    "total_undervalued_score": 51.7,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 63.81147314685568,
-    "disparity_value_pct": -0.7113174901288044,
+    "rsi_value": 63.40625609401357,
+    "disparity_value_pct": -1.322211376342186,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 4.84,
+      "trailing_per": 4.86,
       "pbr": 0.38,
       "reported_eps_ttm": 229.0,
       "target_mean_price": null,
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": 0.444,
-      "market_cap": 15900000000.0
+      "market_cap": 16000000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "035600.KQ": {
     "ticker": "035600.KQ",
     "market": "kr",
     "company_name": "KG이니시스",
-    "current_price": 8970.0,
-    "total_undervalued_score": 64.2,
+    "current_price": 8960.0,
+    "total_undervalued_score": 64.3,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": true,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 45.94959384036377,
-    "disparity_value_pct": -5.938690621832299,
+    "rsi_value": 45.61245147583826,
+    "disparity_value_pct": -6.041910620969282,
     "metrics": {
-      "forward_per": 3.3553617,
-      "trailing_per": 5.51,
-      "pbr": 0.44,
+      "forward_per": 3.3516212,
+      "trailing_per": 5.52,
+      "pbr": 0.45,
       "reported_eps_ttm": 1628.0,
       "target_mean_price": 11400.0,
-      "target_upside_pct": 27.09030100334448,
+      "target_upside_pct": 27.232142857142854,
       "recommendation_key": "hold",
       "beta": 0.684,
-      "market_cap": 247200000000.0
+      "market_cap": 247700000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "017390.KS": {
     "ticker": "017390.KS",
     "market": "kr",
     "company_name": "서울가스",
-    "current_price": 56900.0,
-    "total_undervalued_score": 35.5,
+    "current_price": 57000.0,
+    "total_undervalued_score": 35.3,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 66.71281564835009,
-    "disparity_value_pct": 5.149685844523844,
+    "rsi_value": 67.65853660549297,
+    "disparity_value_pct": 5.3312390279959265,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 10.89,
+      "trailing_per": 10.87,
       "pbr": 0.2,
       "reported_eps_ttm": 5234.0,
       "target_mean_price": null,
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": 0.304,
-      "market_cap": 282200000000.0
+      "market_cap": 281700000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "023410.KQ": {
     "ticker": "023410.KQ",
     "market": "kr",
     "company_name": "유진기업",
-    "current_price": 3375.0,
-    "total_undervalued_score": 39.2,
+    "current_price": 3370.0,
+    "total_undervalued_score": 39.3,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 57.780008888844186,
-    "disparity_value_pct": 4.054262370895634,
+    "rsi_value": 57.42169520108492,
+    "disparity_value_pct": 3.9027774209295707,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -592,9 +601,9 @@
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": 0.598,
-      "market_cap": 260500000000.0
+      "market_cap": 260200000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "009200.KS": {
     "ticker": "009200.KS",
@@ -621,22 +630,22 @@
       "beta": 0.31,
       "market_cap": 55500000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "126720.KS": {
     "ticker": "126720.KS",
     "market": "kr",
     "company_name": "수산인더스트리",
-    "current_price": 18980.0,
-    "total_undervalued_score": 54.5,
+    "current_price": 18960.0,
+    "total_undervalued_score": 54.6,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 53.781183486318,
-    "disparity_value_pct": -4.8812268216898875,
+    "rsi_value": 53.543969859294535,
+    "disparity_value_pct": -4.9798700322413625,
     "metrics": {
       "forward_per": null,
       "trailing_per": 4.81,
@@ -646,51 +655,51 @@
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": 0.751,
-      "market_cap": 271000000000.0
+      "market_cap": 271100000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "013580.KS": {
     "ticker": "013580.KS",
     "market": "kr",
     "company_name": "계룡건설",
-    "current_price": 27400.0,
-    "total_undervalued_score": 8.3,
-    "total_overvalued_score": 0.7,
+    "current_price": 27450.0,
+    "total_undervalued_score": 8.2,
+    "total_overvalued_score": 0.9,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 62.724316270802795,
-    "disparity_value_pct": 15.742044494508601,
+    "rsi_value": 62.91381524268789,
+    "disparity_value_pct": 15.94917103734732,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 2.29,
+      "trailing_per": 2.31,
       "pbr": 0.24,
       "reported_eps_ttm": 11897.0,
       "target_mean_price": 38500.0,
-      "target_upside_pct": 40.51094890510949,
+      "target_upside_pct": 40.255009107468126,
       "recommendation_key": "buy",
       "beta": 0.769,
-      "market_cap": 243500000000.0
+      "market_cap": 245200000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "347740.KQ": {
     "ticker": "347740.KQ",
     "market": "kr",
     "company_name": "피엔케이피부임상연구센타",
-    "current_price": 1914.0,
-    "total_undervalued_score": 31.2,
+    "current_price": 1891.0,
+    "total_undervalued_score": 32.0,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 67.35291340405948,
-    "disparity_value_pct": 8.858239727001283,
+    "rsi_value": 63.43850900671542,
+    "disparity_value_pct": 7.573574029126218,
     "metrics": {
       "forward_per": null,
       "trailing_per": 20.78,
@@ -702,22 +711,22 @@
       "beta": 0.747,
       "market_cap": 56700000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "036190.KQ": {
     "ticker": "036190.KQ",
     "market": "kr",
     "company_name": "금화피에스시",
-    "current_price": 33700.0,
-    "total_undervalued_score": 23.4,
+    "current_price": 33650.0,
+    "total_undervalued_score": 23.6,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 65.8118542502585,
-    "disparity_value_pct": 4.272490524198735,
+    "rsi_value": 65.23335452870307,
+    "disparity_value_pct": 4.120468258470433,
     "metrics": {
       "forward_per": null,
       "trailing_per": 5.9,
@@ -729,34 +738,34 @@
       "beta": 0.315,
       "market_cap": 202200000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "033270.KS": {
     "ticker": "033270.KS",
     "market": "kr",
     "company_name": "유나이티드제약",
-    "current_price": 16670.0,
-    "total_undervalued_score": 49.8,
+    "current_price": 16630.0,
+    "total_undervalued_score": 50.1,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 55.442120536589755,
-    "disparity_value_pct": -2.030501601481005,
+    "rsi_value": 54.760063262487876,
+    "disparity_value_pct": -2.261752000705264,
     "metrics": {
-      "forward_per": 6.552673,
+      "forward_per": 6.5369496,
       "trailing_per": 4.83,
       "pbr": 0.54,
       "reported_eps_ttm": 3455.0,
       "target_mean_price": 27000.0,
-      "target_upside_pct": 61.96760647870426,
+      "target_upside_pct": 62.35718580877931,
       "recommendation_key": "buy",
       "beta": 0.325,
-      "market_cap": 265700000000.0
+      "market_cap": 265400000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "007700.KS": {
     "ticker": "007700.KS",
@@ -781,42 +790,42 @@
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": 1.651,
-      "market_cap": 517100000000.0
+      "market_cap": 518300000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "060720.KQ": {
     "ticker": "060720.KQ",
     "market": "kr",
     "company_name": "KH바텍",
-    "current_price": 16800.0,
-    "total_undervalued_score": 8.9,
-    "total_overvalued_score": 73.5,
+    "current_price": 16820.0,
+    "total_undervalued_score": 8.8,
+    "total_overvalued_score": 73.8,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 78.9554313126019,
-    "disparity_value_pct": 49.50831343349995,
+    "rsi_value": 79.14194532935021,
+    "disparity_value_pct": 49.68185930617148,
     "metrics": {
-      "forward_per": 74.25,
+      "forward_per": 75.31,
       "trailing_per": null,
-      "pbr": 1.4,
+      "pbr": 1.42,
       "reported_eps_ttm": -42.0,
       "target_mean_price": 17000.0,
-      "target_upside_pct": 1.1904761904761905,
+      "target_upside_pct": 1.070154577883472,
       "recommendation_key": "buy",
       "beta": null,
-      "market_cap": 397300000000.0
+      "market_cap": 403000000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "007280.KS": {
     "ticker": "007280.KS",
     "market": "kr",
     "company_name": "한국특강",
-    "current_price": 1740.0,
+    "current_price": 1741.0,
     "total_undervalued_score": 68.2,
     "total_overvalued_score": 0,
     "is_undervalued": false,
@@ -824,8 +833,8 @@
     "ma_check": true,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 38.04624292515615,
-    "disparity_value_pct": -16.137842396979686,
+    "rsi_value": 38.187070610764174,
+    "disparity_value_pct": -16.090319782152918,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -835,24 +844,24 @@
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": 0.262,
-      "market_cap": 49400000000.0
+      "market_cap": 49800000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "071670.KQ": {
     "ticker": "071670.KQ",
     "market": "kr",
     "company_name": "에이테크솔루션",
-    "current_price": 4170.0,
-    "total_undervalued_score": 62.6,
+    "current_price": 4230.0,
+    "total_undervalued_score": 62.3,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 47.40824220260761,
-    "disparity_value_pct": -10.679542330828406,
+    "rsi_value": 49.81161076572392,
+    "disparity_value_pct": -9.413759257606847,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -862,15 +871,15 @@
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": null,
-      "market_cap": 42000000000.0
+      "market_cap": 41700000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "000230.KS": {
     "ticker": "000230.KS",
     "market": "kr",
     "company_name": "일동홀딩스",
-    "current_price": 5100.0,
+    "current_price": 5120.0,
     "total_undervalued_score": 69.4,
     "total_overvalued_score": 0,
     "is_undervalued": false,
@@ -878,35 +887,35 @@
     "ma_check": true,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 39.02514399526779,
-    "disparity_value_pct": -11.20912282738008,
+    "rsi_value": 39.964107538047735,
+    "disparity_value_pct": -10.866096039460327,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 3.24,
+      "trailing_per": 3.23,
       "pbr": 0.35,
       "reported_eps_ttm": 1587.0,
       "target_mean_price": null,
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": 0.223,
-      "market_cap": 59300000000.0
+      "market_cap": 59100000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "248170.KS": {
     "ticker": "248170.KS",
     "market": "kr",
     "company_name": "샘표식품",
-    "current_price": 23100.0,
-    "total_undervalued_score": 36.2,
+    "current_price": 23000.0,
+    "total_undervalued_score": 36.6,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 55.15619054871094,
-    "disparity_value_pct": 2.5792843133626953,
+    "rsi_value": 54.35719009092628,
+    "disparity_value_pct": 2.1427778394581987,
     "metrics": {
       "forward_per": null,
       "trailing_per": 7.32,
@@ -918,49 +927,49 @@
       "beta": 0.323,
       "market_cap": 105300000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "025770.KQ": {
     "ticker": "025770.KQ",
     "market": "kr",
     "company_name": "한국정보통신",
-    "current_price": 7840.0,
-    "total_undervalued_score": 42.7,
+    "current_price": 7830.0,
+    "total_undervalued_score": 42.8,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 60.11691837862126,
-    "disparity_value_pct": 1.1961104896308417,
+    "rsi_value": 59.52754046459021,
+    "disparity_value_pct": 1.0692080975840623,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 8.99,
+      "trailing_per": 9.0,
       "pbr": 0.79,
       "reported_eps_ttm": 870.0,
       "target_mean_price": null,
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": 0.357,
-      "market_cap": 292800000000.0
+      "market_cap": 293200000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "000910.KS": {
     "ticker": "000910.KS",
     "market": "kr",
     "company_name": "유니온",
-    "current_price": 2320.0,
-    "total_undervalued_score": 100.6,
+    "current_price": 2330.0,
+    "total_undervalued_score": 100.5,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": true,
-    "rsi_value": 47.48853766533654,
-    "disparity_value_pct": -12.444570242475706,
+    "rsi_value": 48.03029197132741,
+    "disparity_value_pct": -12.072706688889578,
     "metrics": {
       "forward_per": null,
       "trailing_per": 0.66,
@@ -972,61 +981,61 @@
       "beta": 0.217,
       "market_cap": 36400000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "089980.KQ": {
     "ticker": "089980.KQ",
     "market": "kr",
     "company_name": "상아프론테크",
-    "current_price": 13380.0,
-    "total_undervalued_score": 52.8,
+    "current_price": 13310.0,
+    "total_undervalued_score": 53.0,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 56.15953305291046,
-    "disparity_value_pct": -4.422882314423471,
+    "rsi_value": 55.64844426736312,
+    "disparity_value_pct": -4.914987855407915,
     "metrics": {
-      "forward_per": 15.450346,
-      "trailing_per": 31.48,
+      "forward_per": 15.369515,
+      "trailing_per": 31.38,
       "pbr": 1.02,
       "reported_eps_ttm": 420.0,
       "target_mean_price": 25000.0,
-      "target_upside_pct": 86.84603886397608,
+      "target_upside_pct": 87.82870022539444,
       "recommendation_key": "buy",
       "beta": 1.269,
-      "market_cap": 211400000000.0
+      "market_cap": 210700000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "014790.KS": {
     "ticker": "014790.KS",
     "market": "kr",
     "company_name": "HL D&I",
-    "current_price": 2400.0,
-    "total_undervalued_score": 53.7,
+    "current_price": 2395.0,
+    "total_undervalued_score": 53.8,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 51.94715072129707,
-    "disparity_value_pct": -0.40805034926344463,
+    "rsi_value": 51.60604717437902,
+    "disparity_value_pct": -0.6120966905280634,
     "metrics": {
-      "forward_per": 2.45,
-      "trailing_per": 4.04,
+      "forward_per": 2.44,
+      "trailing_per": 4.03,
       "pbr": 0.19,
       "reported_eps_ttm": 591.0,
       "target_mean_price": 4475.0,
-      "target_upside_pct": 86.45833333333334,
+      "target_upside_pct": 86.84759916492693,
       "recommendation_key": "buy",
       "beta": 0.69,
-      "market_cap": 90500000000.0
+      "market_cap": 90100000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "099410.KQ": {
     "ticker": "099410.KQ",
@@ -1045,7 +1054,7 @@
     "metrics": {
       "forward_per": null,
       "trailing_per": 3.4,
-      "pbr": 0.61,
+      "pbr": 0.6,
       "reported_eps_ttm": 708.0,
       "target_mean_price": null,
       "target_upside_pct": null,
@@ -1053,49 +1062,49 @@
       "beta": null,
       "market_cap": 33700000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "014940.KQ": {
     "ticker": "014940.KQ",
     "market": "kr",
     "company_name": "오리엔탈정공",
-    "current_price": 3470.0,
-    "total_undervalued_score": 54.3,
+    "current_price": 3475.0,
+    "total_undervalued_score": 54.2,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 51.027515054881796,
-    "disparity_value_pct": -11.532251211013856,
+    "rsi_value": 51.19960806695259,
+    "disparity_value_pct": -11.406658310140427,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 7.85,
-      "pbr": 1.1,
+      "trailing_per": 7.86,
+      "pbr": 1.11,
       "reported_eps_ttm": 442.0,
       "target_mean_price": 16000.0,
-      "target_upside_pct": 361.09510086455333,
+      "target_upside_pct": 360.431654676259,
       "recommendation_key": "buy",
       "beta": 1.104,
-      "market_cap": 158100000000.0
+      "market_cap": 158400000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "227950.KQ": {
     "ticker": "227950.KQ",
     "market": "kr",
     "company_name": "엔투텍",
-    "current_price": 1491.0,
-    "total_undervalued_score": 35.8,
-    "total_overvalued_score": 1.2,
+    "current_price": 1489.0,
+    "total_undervalued_score": 35.9,
+    "total_overvalued_score": 1.0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 64.53329862828349,
-    "disparity_value_pct": 16.201436606180273,
+    "rsi_value": 64.40222943157093,
+    "disparity_value_pct": 16.048580892381636,
     "metrics": {
       "forward_per": null,
       "trailing_per": 2.14,
@@ -1107,13 +1116,13 @@
       "beta": null,
       "market_cap": 51200000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "289930.KQ": {
     "ticker": "289930.KQ",
     "market": "kr",
     "company_name": "웨이비스",
-    "current_price": 6660.0,
+    "current_price": 6650.0,
     "total_undervalued_score": 55.9,
     "total_overvalued_score": 0,
     "is_undervalued": false,
@@ -1121,8 +1130,8 @@
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 54.358203558398785,
-    "disparity_value_pct": -5.13270974787522,
+    "rsi_value": 54.16441645473912,
+    "disparity_value_pct": -5.272904252035804,
     "metrics": {
       "forward_per": null,
       "trailing_per": 5.16,
@@ -1134,22 +1143,22 @@
       "beta": 1.219,
       "market_cap": 87000000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "189690.KQ": {
     "ticker": "189690.KQ",
     "market": "kr",
     "company_name": "포시에스",
-    "current_price": 1525.0,
-    "total_undervalued_score": 45.7,
+    "current_price": 1529.0,
+    "total_undervalued_score": 45.5,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 62.70130734944951,
-    "disparity_value_pct": 1.8715416559970555,
+    "rsi_value": 63.444801213677465,
+    "disparity_value_pct": 2.1341972546007115,
     "metrics": {
       "forward_per": null,
       "trailing_per": 4.91,
@@ -1159,51 +1168,51 @@
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": -0.1,
-      "market_cap": 41800000000.0
+      "market_cap": 41900000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "008490.KS": {
     "ticker": "008490.KS",
     "market": "kr",
     "company_name": "서흥",
-    "current_price": 15730.0,
-    "total_undervalued_score": 65.8,
+    "current_price": 15750.0,
+    "total_undervalued_score": 65.7,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": true,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 42.56361391891168,
-    "disparity_value_pct": -14.36737286213311,
+    "rsi_value": 42.830038175766916,
+    "disparity_value_pct": -14.26005062739868,
     "metrics": {
       "forward_per": null,
       "trailing_per": 4.92,
       "pbr": 0.34,
       "reported_eps_ttm": 3194.0,
       "target_mean_price": 24000.0,
-      "target_upside_pct": 52.574698029243486,
+      "target_upside_pct": 52.38095238095239,
       "recommendation_key": "buy",
       "beta": 0.494,
-      "market_cap": 181900000000.0
+      "market_cap": 181800000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "004980.KS": {
     "ticker": "004980.KS",
     "market": "kr",
     "company_name": "성신양회",
-    "current_price": 7040.0,
-    "total_undervalued_score": 61.6,
+    "current_price": 7030.0,
+    "total_undervalued_score": 61.7,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 47.061850435634454,
-    "disparity_value_pct": -7.609527767448975,
+    "rsi_value": 46.71182852275731,
+    "disparity_value_pct": -7.738746226869075,
     "metrics": {
       "forward_per": null,
       "trailing_per": 6.65,
@@ -1215,67 +1224,67 @@
       "beta": 0.962,
       "market_cap": 171600000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "005380.KS": {
     "ticker": "005380.KS",
     "market": "kr",
     "company_name": "현대차",
-    "current_price": 279750.0,
-    "total_undervalued_score": 55.4,
+    "current_price": 278500.0,
+    "total_undervalued_score": 55.5,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 49.827695121682524,
-    "disparity_value_pct": -10.600391472816606,
+    "rsi_value": 49.250739408869315,
+    "disparity_value_pct": -10.993927772451261,
     "metrics": {
-      "forward_per": 8.43,
-      "trailing_per": 9.69,
+      "forward_per": 8.42,
+      "trailing_per": 9.68,
       "pbr": 0.62,
       "reported_eps_ttm": 28621.0,
       "target_mean_price": 481667.0,
-      "target_upside_pct": 72.17765862377122,
+      "target_upside_pct": 72.95044883303412,
       "recommendation_key": "buy",
       "beta": 1.767,
-      "market_cap": 56411100000000.0
+      "market_cap": 56360200000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "009150.KS": {
     "ticker": "009150.KS",
     "market": "kr",
     "company_name": "삼성전기",
-    "current_price": 1028000.0,
-    "total_undervalued_score": 44.8,
+    "current_price": 1017000.0,
+    "total_undervalued_score": 45.1,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 54.99876758526733,
-    "disparity_value_pct": -13.204998311381289,
+    "rsi_value": 54.32170079027474,
+    "disparity_value_pct": -14.11923661543658,
     "metrics": {
-      "forward_per": 45.09,
-      "trailing_per": 62.57,
-      "pbr": 7.49,
+      "forward_per": 44.77,
+      "trailing_per": 62.14,
+      "pbr": 7.44,
       "reported_eps_ttm": 16190.0,
       "target_mean_price": 2144737.0,
-      "target_upside_pct": 108.63200389105059,
+      "target_upside_pct": 111.09616141732283,
       "recommendation_key": "buy",
       "beta": 2.97,
-      "market_cap": 75664700000000.0
+      "market_cap": 75141900000000.0
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "453810.KS": {
     "ticker": "453810.KS",
     "market": "etf",
     "company_name": "KODEX 인도Nifty50",
-    "current_price": 12340.0,
+    "current_price": 12345.0,
     "total_undervalued_score": 27.8,
     "total_overvalued_score": 0,
     "is_undervalued": false,
@@ -1283,8 +1292,8 @@
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 62.16401079918456,
-    "disparity_value_pct": 9.09653510936912,
+    "rsi_value": 62.34027454730417,
+    "disparity_value_pct": 9.139935462006576,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1296,13 +1305,13 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "411060.KS": {
     "ticker": "411060.KS",
     "market": "etf",
     "company_name": "ACE KRX금현물",
-    "current_price": 21390.0,
+    "current_price": 21385.0,
     "total_undervalued_score": 69.5,
     "total_overvalued_score": 0,
     "is_undervalued": false,
@@ -1310,8 +1319,8 @@
     "ma_check": true,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 32.98932939062182,
-    "disparity_value_pct": -12.704863673619304,
+    "rsi_value": 32.95391659901374,
+    "disparity_value_pct": -12.724972452352779,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1323,22 +1332,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "0080G0.KS": {
     "ticker": "0080G0.KS",
     "market": "etf",
     "company_name": "KODEX 방산TOP10",
-    "current_price": 7265.0,
-    "total_undervalued_score": 45.8,
+    "current_price": 7230.0,
+    "total_undervalued_score": 45.9,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 55.06281041457547,
-    "disparity_value_pct": -11.477107724175738,
+    "rsi_value": 54.58522867362825,
+    "disparity_value_pct": -11.89731508184736,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1350,13 +1359,13 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "418670.KS": {
     "ticker": "418670.KS",
     "market": "etf",
     "company_name": "TIGER 글로벌AI사이버보안",
-    "current_price": 19970.0,
+    "current_price": 19975.0,
     "total_undervalued_score": 8.9,
     "total_overvalued_score": 0,
     "is_undervalued": false,
@@ -1364,8 +1373,8 @@
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 58.20005190180782,
-    "disparity_value_pct": 6.165051124381993,
+    "rsi_value": 58.253349862986454,
+    "disparity_value_pct": 6.191161811939305,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1377,13 +1386,13 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "0053L0.KS": {
     "ticker": "0053L0.KS",
     "market": "etf",
     "company_name": "TIGER 차이나휴머노이드로봇",
-    "current_price": 8450.0,
+    "current_price": 8445.0,
     "total_undervalued_score": 53.1,
     "total_overvalued_score": 0,
     "is_undervalued": false,
@@ -1391,8 +1400,8 @@
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 52.004349804417956,
-    "disparity_value_pct": -0.6174654513378397,
+    "rsi_value": 51.930361710855784,
+    "disparity_value_pct": -0.6752981995314933,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1404,22 +1413,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "0183J0.KS": {
     "ticker": "0183J0.KS",
     "market": "etf",
     "company_name": "TIGER 미국우주테크",
-    "current_price": 5870.0,
-    "total_undervalued_score": 55.4,
+    "current_price": 5850.0,
+    "total_undervalued_score": 55.5,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 49.34062290881387,
-    "disparity_value_pct": -10.860266761155124,
+    "rsi_value": 49.0035451907864,
+    "disparity_value_pct": -11.15948264952289,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1431,13 +1440,13 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "0131V0.KS": {
     "ticker": "0131V0.KS",
     "market": "etf",
     "company_name": "1Q 미국우주항공테크",
-    "current_price": 9080.0,
+    "current_price": 9065.0,
     "total_undervalued_score": 59.4,
     "total_overvalued_score": 0,
     "is_undervalued": false,
@@ -1445,8 +1454,8 @@
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 47.740444724855145,
-    "disparity_value_pct": -8.334525141544757,
+    "rsi_value": 47.486183808727816,
+    "disparity_value_pct": -8.483645174316868,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1458,22 +1467,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "0162Y0.KS": {
     "ticker": "0162Y0.KS",
     "market": "etf",
     "company_name": "TIME 코스닥액티브",
-    "current_price": 6065.0,
-    "total_undervalued_score": 45.7,
+    "current_price": 6035.0,
+    "total_undervalued_score": 45.9,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 54.64620518333221,
-    "disparity_value_pct": -9.277887887513558,
+    "rsi_value": 54.23805240318421,
+    "disparity_value_pct": -9.719884812446244,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1485,22 +1494,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "441640.KS": {
     "ticker": "441640.KS",
     "market": "etf",
     "company_name": "KODEX 미국배당커버드콜액티브",
-    "current_price": 11500.0,
-    "total_undervalued_score": 64.9,
+    "current_price": 11505.0,
+    "total_undervalued_score": 64.8,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": true,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 42.510570584144666,
-    "disparity_value_pct": -4.2544334360169795,
+    "rsi_value": 42.74033387819674,
+    "disparity_value_pct": -4.213469503861022,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1512,22 +1521,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "160580.KS": {
     "ticker": "160580.KS",
     "market": "etf",
     "company_name": "TIGER 구리실물",
-    "current_price": 13220.0,
-    "total_undervalued_score": 68.9,
+    "current_price": 13215.0,
+    "total_undervalued_score": 89.0,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": true,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 31.64315710424853,
-    "disparity_value_pct": -14.06516616559681,
+    "rsi_value": 31.595765512080987,
+    "disparity_value_pct": -14.097202660830742,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1539,22 +1548,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "0163Y0.KS": {
     "ticker": "0163Y0.KS",
     "market": "etf",
     "company_name": "KoAct 코스닥액티브",
-    "current_price": 8375.0,
-    "total_undervalued_score": 41.8,
+    "current_price": 8345.0,
+    "total_undervalued_score": 42.0,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 54.946246844087895,
-    "disparity_value_pct": -4.719467566696379,
+    "rsi_value": 54.65328129600517,
+    "disparity_value_pct": -5.055370145631077,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1566,22 +1575,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "161510.KS": {
     "ticker": "161510.KS",
     "market": "etf",
     "company_name": "PLUS 고배당주",
-    "current_price": 21625.0,
-    "total_undervalued_score": 58.3,
+    "current_price": 21575.0,
+    "total_undervalued_score": 58.5,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 47.38208028742485,
-    "disparity_value_pct": -6.563592566854737,
+    "rsi_value": 46.69956928311036,
+    "disparity_value_pct": -6.776273859548676,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1593,22 +1602,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "0052D0.KS": {
     "ticker": "0052D0.KS",
     "market": "etf",
     "company_name": "TIGER 코리아배당다우존스",
-    "current_price": 13740.0,
-    "total_undervalued_score": 56.5,
+    "current_price": 13715.0,
+    "total_undervalued_score": 56.7,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 48.265903291100415,
-    "disparity_value_pct": -5.34962887272602,
+    "rsi_value": 47.793681430624865,
+    "disparity_value_pct": -5.519133839282631,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1620,22 +1629,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "0123G0.KS": {
     "ticker": "0123G0.KS",
     "market": "etf",
     "company_name": "TIGER 미국AI전력SMR",
-    "current_price": 4235.0,
-    "total_undervalued_score": 54.0,
+    "current_price": 4260.0,
+    "total_undervalued_score": 53.8,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 46.71711390025432,
-    "disparity_value_pct": -17.330904122067857,
+    "rsi_value": 47.373216820252885,
+    "disparity_value_pct": -16.84965598009076,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1647,22 +1656,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "229200.KS": {
     "ticker": "229200.KS",
     "market": "etf",
     "company_name": "KODEX 코스닥150",
-    "current_price": 12405.0,
-    "total_undervalued_score": 50.1,
+    "current_price": 12380.0,
+    "total_undervalued_score": 50.2,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 56.49243978055336,
-    "disparity_value_pct": -3.1086464109974177,
+    "rsi_value": 56.30434210423636,
+    "disparity_value_pct": -3.300766121420806,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1674,22 +1683,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "245710.KS": {
     "ticker": "245710.KS",
     "market": "etf",
     "company_name": "ACE 베트남VN30(합성)",
-    "current_price": 25380.0,
-    "total_undervalued_score": 68.6,
+    "current_price": 25340.0,
+    "total_undervalued_score": 68.8,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": true,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 37.580524389061154,
-    "disparity_value_pct": -6.051323813842435,
+    "rsi_value": 36.79472207503848,
+    "disparity_value_pct": -6.197076216417974,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1701,7 +1710,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "0023A0.KS": {
     "ticker": "0023A0.KS",
@@ -1728,22 +1737,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "452360.KS": {
     "ticker": "452360.KS",
     "market": "etf",
     "company_name": "SOL 미국배당다우존스(H)",
-    "current_price": 13740.0,
-    "total_undervalued_score": 28.1,
+    "current_price": 13745.0,
+    "total_undervalued_score": 28.0,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 51.26584739041088,
-    "disparity_value_pct": 1.7564214917856757,
+    "rsi_value": 51.41262530534117,
+    "disparity_value_pct": 1.7928225383404772,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1755,22 +1764,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "487240.KS": {
     "ticker": "487240.KS",
     "market": "etf",
     "company_name": "KODEX AI전력핵심설비",
-    "current_price": 27345.0,
-    "total_undervalued_score": 51.3,
+    "current_price": 27125.0,
+    "total_undervalued_score": 51.5,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 60.38503554124636,
-    "disparity_value_pct": -5.253310388237953,
+    "rsi_value": 59.87290795504398,
+    "disparity_value_pct": -6.003638568829595,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1782,22 +1791,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "486290.KS": {
     "ticker": "486290.KS",
     "market": "etf",
     "company_name": "TIGER 미국나스닥100타겟데일리커버드콜",
-    "current_price": 9020.0,
-    "total_undervalued_score": 66.6,
+    "current_price": 9010.0,
+    "total_undervalued_score": 66.7,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": true,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 43.58163924408274,
-    "disparity_value_pct": -8.187154344654434,
+    "rsi_value": 43.27577420084305,
+    "disparity_value_pct": -8.287386546780894,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1809,22 +1818,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "433500.KS": {
     "ticker": "433500.KS",
     "market": "etf",
     "company_name": "ACE 원자력TOP10",
-    "current_price": 37295.0,
-    "total_undervalued_score": 53.9,
+    "current_price": 37105.0,
+    "total_undervalued_score": 60.0,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 50.172742615750224,
-    "disparity_value_pct": -19.481996164267233,
+    "rsi_value": 49.687060347914894,
+    "disparity_value_pct": -19.88671939660446,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1836,22 +1845,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "307520.KS": {
     "ticker": "307520.KS",
     "market": "etf",
     "company_name": "TIGER 지주회사",
-    "current_price": 20055.0,
-    "total_undervalued_score": 33.5,
+    "current_price": 20000.0,
+    "total_undervalued_score": 33.7,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 62.8164916709873,
-    "disparity_value_pct": 1.4548351875350418,
+    "rsi_value": 62.48723339658065,
+    "disparity_value_pct": 1.181291579187005,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1863,22 +1872,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "494670.KS": {
     "ticker": "494670.KS",
     "market": "etf",
     "company_name": "TIGER 조선TOP10",
-    "current_price": 14665.0,
-    "total_undervalued_score": 54.2,
+    "current_price": 14610.0,
+    "total_undervalued_score": 54.3,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 50.122907734227795,
-    "disparity_value_pct": -15.513243363915253,
+    "rsi_value": 49.60692290809076,
+    "disparity_value_pct": -15.825659442486629,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1890,22 +1899,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "487230.KS": {
     "ticker": "487230.KS",
     "market": "etf",
     "company_name": "KODEX 미국AI전력핵심인프라",
-    "current_price": 15210.0,
-    "total_undervalued_score": 51.9,
+    "current_price": 15155.0,
+    "total_undervalued_score": 52.1,
     "total_overvalued_score": 30,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 53.03215672889775,
-    "disparity_value_pct": -10.078924809585265,
+    "rsi_value": 52.689064975136226,
+    "disparity_value_pct": -10.399227460621685,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1917,7 +1926,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "0144L0.KS": {
     "ticker": "0144L0.KS",
@@ -1944,22 +1953,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "426030.KS": {
     "ticker": "426030.KS",
     "market": "etf",
     "company_name": "TIME 미국나스닥100액티브",
-    "current_price": 36025.0,
-    "total_undervalued_score": 59.9,
+    "current_price": 35950.0,
+    "total_undervalued_score": 60.0,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 46.45693067750418,
-    "disparity_value_pct": -13.084213616203366,
+    "rsi_value": 46.118149773254544,
+    "disparity_value_pct": -13.262546671143605,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1971,22 +1980,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "0172V0.KS": {
     "ticker": "0172V0.KS",
     "market": "etf",
     "company_name": "1Q 은액티브",
-    "current_price": 5365.0,
-    "total_undervalued_score": 62.5,
+    "current_price": 5320.0,
+    "total_undervalued_score": 62.8,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 32.62383613486725,
-    "disparity_value_pct": -23.55825744173069,
+    "rsi_value": 31.90972128096108,
+    "disparity_value_pct": -24.191326651783594,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -1998,22 +2007,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "396500.KS": {
     "ticker": "396500.KS",
     "market": "etf",
     "company_name": "TIGER 반도체TOP10",
-    "current_price": 28625.0,
-    "total_undervalued_score": 44.7,
+    "current_price": 28435.0,
+    "total_undervalued_score": 44.9,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 54.40101100069223,
-    "disparity_value_pct": -9.206728481862491,
+    "rsi_value": 53.915194131961634,
+    "disparity_value_pct": -9.800314041459812,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -2025,22 +2034,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "139220.KS": {
     "ticker": "139220.KS",
     "market": "etf",
     "company_name": "TIGER 200 건설",
-    "current_price": 6635.0,
-    "total_undervalued_score": 44.8,
+    "current_price": 6580.0,
+    "total_undervalued_score": 51.2,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 52.05915076813632,
-    "disparity_value_pct": -6.515281381723403,
+    "rsi_value": 51.12567293630041,
+    "disparity_value_pct": -7.278235750017615,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -2052,22 +2061,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "379810.KS": {
     "ticker": "379810.KS",
     "market": "etf",
     "company_name": "KODEX 미국나스닥100",
-    "current_price": 24105.0,
-    "total_undervalued_score": 58.3,
+    "current_price": 24070.0,
+    "total_undervalued_score": 58.4,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 47.24667394881888,
-    "disparity_value_pct": -6.023086494757946,
+    "rsi_value": 46.88008714230832,
+    "disparity_value_pct": -6.157405000779748,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -2079,7 +2088,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "360750.KS": {
     "ticker": "360750.KS",
@@ -2106,22 +2115,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "472150.KS": {
     "ticker": "472150.KS",
     "market": "etf",
     "company_name": "TIGER 배당커버드콜액티브",
-    "current_price": 15005.0,
-    "total_undervalued_score": 53.2,
+    "current_price": 14935.0,
+    "total_undervalued_score": 53.4,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 50.89446704405061,
-    "disparity_value_pct": -12.672777535282986,
+    "rsi_value": 50.38543103800932,
+    "disparity_value_pct": -13.074266645972365,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -2133,22 +2142,22 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "458730.KS": {
     "ticker": "458730.KS",
     "market": "etf",
     "company_name": "TIGER 미국배당다우존스",
-    "current_price": 14815.0,
-    "total_undervalued_score": 38.9,
+    "current_price": 14820.0,
+    "total_undervalued_score": 38.8,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 48.022372871341894,
-    "disparity_value_pct": 0.8326149099324054,
+    "rsi_value": 48.18406136669114,
+    "disparity_value_pct": 0.8660734035493611,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -2160,7 +2169,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "CRWD": {
     "ticker": "CRWD",
@@ -2187,7 +2196,7 @@
       "beta": 1.15,
       "market_cap": 240098082816
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "PANW": {
     "ticker": "PANW",
@@ -2214,7 +2223,7 @@
       "beta": 0.97,
       "market_cap": 326404964352
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "CRWV": {
     "ticker": "CRWV",
@@ -2241,7 +2250,7 @@
       "beta": null,
       "market_cap": 28379092992
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "NBIS": {
     "ticker": "NBIS",
@@ -2268,7 +2277,7 @@
       "beta": 1.539,
       "market_cap": 30356404224
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "DELL": {
     "ticker": "DELL",
@@ -2295,7 +2304,7 @@
       "beta": 1.436,
       "market_cap": 224448266240
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "VRT": {
     "ticker": "VRT",
@@ -2322,7 +2331,7 @@
       "beta": 2.108,
       "market_cap": 78032494592
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "GLW": {
     "ticker": "GLW",
@@ -2349,7 +2358,7 @@
       "beta": 1.225,
       "market_cap": 101791768576
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "INTC": {
     "ticker": "INTC",
@@ -2376,7 +2385,7 @@
       "beta": 2.426,
       "market_cap": 332400099328
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "STX": {
     "ticker": "STX",
@@ -2403,7 +2412,7 @@
       "beta": 2.201,
       "market_cap": 136278958080
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "TEM": {
     "ticker": "TEM",
@@ -2430,7 +2439,7 @@
       "beta": 3.613,
       "market_cap": 11277893632
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "WDC": {
     "ticker": "WDC",
@@ -2457,7 +2466,7 @@
       "beta": 2.344,
       "market_cap": 126229291008
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "MU": {
     "ticker": "MU",
@@ -2484,7 +2493,7 @@
       "beta": 2.398,
       "market_cap": 830295244800
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "SOFI": {
     "ticker": "SOFI",
@@ -2511,7 +2520,7 @@
       "beta": 2.241,
       "market_cap": 17975089152
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "SLDP": {
     "ticker": "SLDP",
@@ -2538,7 +2547,7 @@
       "beta": 1.977,
       "market_cap": 364409472
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "ASTS": {
     "ticker": "ASTS",
@@ -2565,7 +2574,7 @@
       "beta": 2.847,
       "market_cap": 11841512448
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "PLTR": {
     "ticker": "PLTR",
@@ -2592,7 +2601,7 @@
       "beta": 1.61,
       "market_cap": 435034783744
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "META": {
     "ticker": "META",
@@ -2619,13 +2628,13 @@
       "beta": 1.279,
       "market_cap": 1656367480832
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "ETH-USD": {
     "ticker": "ETH-USD",
     "market": "us",
     "company_name": "Ethereum USD",
-    "current_price": 1659.8299560546875,
+    "current_price": 1660.6700439453125,
     "total_undervalued_score": 68.6,
     "total_overvalued_score": 0,
     "is_undervalued": false,
@@ -2633,8 +2642,8 @@
     "ma_check": true,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 29.50705388374935,
-    "disparity_value_pct": -23.415642531268134,
+    "rsi_value": 29.559777953216212,
+    "disparity_value_pct": -23.37737597757046,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -2644,9 +2653,9 @@
       "target_upside_pct": null,
       "recommendation_key": "N/A",
       "beta": null,
-      "market_cap": 202955653120
+      "market_cap": 203005722624
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "ONDS": {
     "ticker": "ONDS",
@@ -2673,7 +2682,7 @@
       "beta": 3.082,
       "market_cap": 2549461248
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "ARM": {
     "ticker": "ARM",
@@ -2700,7 +2709,7 @@
       "beta": 3.939,
       "market_cap": 192043597824
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "PGY": {
     "ticker": "PGY",
@@ -2727,7 +2736,7 @@
       "beta": 5.69,
       "market_cap": 1270498560
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "MSFT": {
     "ticker": "MSFT",
@@ -2754,7 +2763,7 @@
       "beta": 1.045,
       "market_cap": 3530858430464
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "CIEN": {
     "ticker": "CIEN",
@@ -2781,7 +2790,7 @@
       "beta": 1.351,
       "market_cap": 41990922240
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "APP": {
     "ticker": "APP",
@@ -2808,7 +2817,7 @@
       "beta": 2.498,
       "market_cap": 141746208768
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "CLS": {
     "ticker": "CLS",
@@ -2835,22 +2844,22 @@
       "beta": 1.345,
       "market_cap": 29042286592
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "BTC-USD": {
     "ticker": "BTC-USD",
     "market": "us",
     "company_name": "Bitcoin USD",
-    "current_price": 59685.87890625,
-    "total_undervalued_score": 68.7,
+    "current_price": 59742.94140625,
+    "total_undervalued_score": 68.6,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": true,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 29.04782291915585,
-    "disparity_value_pct": -19.671958073174856,
+    "rsi_value": 29.34221418255197,
+    "disparity_value_pct": -19.596189830646292,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -2860,9 +2869,9 @@
       "target_upside_pct": null,
       "recommendation_key": "N/A",
       "beta": null,
-      "market_cap": 1200912596992
+      "market_cap": 1201589321728
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "TSLA": {
     "ticker": "TSLA",
@@ -2889,7 +2898,7 @@
       "beta": 1.743,
       "market_cap": 1677787660288
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "LLY": {
     "ticker": "LLY",
@@ -2916,7 +2925,7 @@
       "beta": 0.389,
       "market_cap": 1226502438912
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "IONQ": {
     "ticker": "IONQ",
@@ -2943,7 +2952,7 @@
       "beta": 3.409,
       "market_cap": 12909775872
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "IREN": {
     "ticker": "IREN",
@@ -2970,7 +2979,7 @@
       "beta": 4.335,
       "market_cap": 6696359424
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "LITE": {
     "ticker": "LITE",
@@ -2997,7 +3006,7 @@
       "beta": 1.645,
       "market_cap": 52628987904
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "RKLB": {
     "ticker": "RKLB",
@@ -3024,7 +3033,7 @@
       "beta": 3.176,
       "market_cap": 39160250368
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "GEV": {
     "ticker": "GEV",
@@ -3051,7 +3060,7 @@
       "beta": 1.058,
       "market_cap": 212461568000
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "PL": {
     "ticker": "PL",
@@ -3078,7 +3087,7 @@
       "beta": 2.27,
       "market_cap": 4388006912
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "COHR": {
     "ticker": "COHR",
@@ -3105,7 +3114,7 @@
       "beta": 2.234,
       "market_cap": 52363427840
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "BE": {
     "ticker": "BE",
@@ -3132,7 +3141,7 @@
       "beta": 3.618,
       "market_cap": 67179118592
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "NVDA": {
     "ticker": "NVDA",
@@ -3159,7 +3168,7 @@
       "beta": 2.247,
       "market_cap": 3783110426624
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "SOXL": {
     "ticker": "SOXL",
@@ -3186,7 +3195,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "AVGO": {
     "ticker": "AVGO",
@@ -3213,7 +3222,7 @@
       "beta": 1.508,
       "market_cap": 1631913115648
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "GOOGL": {
     "ticker": "GOOGL",
@@ -3240,7 +3249,7 @@
       "beta": 1.226,
       "market_cap": 3687892647936
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "AMD": {
     "ticker": "AMD",
@@ -3267,7 +3276,7 @@
       "beta": 2.542,
       "market_cap": 767453954048
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "COIN": {
     "ticker": "COIN",
@@ -3294,7 +3303,7 @@
       "beta": 3.353,
       "market_cap": 29015422976
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "TSEM": {
     "ticker": "TSEM",
@@ -3321,7 +3330,7 @@
       "beta": 0.964,
       "market_cap": 16849426432
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "QCOM": {
     "ticker": "QCOM",
@@ -3348,7 +3357,7 @@
       "beta": 1.762,
       "market_cap": 182616899584
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "ASML": {
     "ticker": "ASML",
@@ -3369,13 +3378,13 @@
       "trailing_per": 32.22491,
       "pbr": 1144.1498,
       "reported_eps_ttm": 41.35,
-      "target_mean_price": 2072.1985,
+      "target_mean_price": 2072.4233,
       "target_upside_pct": null,
       "recommendation_key": "strong_buy",
       "beta": 1.333,
       "market_cap": 513569128448
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "TSM": {
     "ticker": "TSM",
@@ -3402,7 +3411,7 @@
       "beta": 1.233,
       "market_cap": 1962146529280
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "LUNR": {
     "ticker": "LUNR",
@@ -3429,7 +3438,7 @@
       "beta": 1.907,
       "market_cap": 2025846400
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "KORU": {
     "ticker": "KORU",
@@ -3456,7 +3465,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "AAOI": {
     "ticker": "AAOI",
@@ -3483,7 +3492,7 @@
       "beta": 3.991,
       "market_cap": 3975791872
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "CRDO": {
     "ticker": "CRDO",
@@ -3510,7 +3519,7 @@
       "beta": 3.292,
       "market_cap": 21994133504
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "ORCL": {
     "ticker": "ORCL",
@@ -3537,7 +3546,7 @@
       "beta": 1.778,
       "market_cap": 340547272704
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "TER": {
     "ticker": "TER",
@@ -3564,7 +3573,7 @@
       "beta": 1.747,
       "market_cap": 38823542784
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "ALAB": {
     "ticker": "ALAB",
@@ -3591,7 +3600,7 @@
       "beta": 3.86,
       "market_cap": 39558426624
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "AMAT": {
     "ticker": "AMAT",
@@ -3618,7 +3627,7 @@
       "beta": 1.673,
       "market_cap": 274235523072
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "LRCX": {
     "ticker": "LRCX",
@@ -3645,7 +3654,7 @@
       "beta": 2.01,
       "market_cap": 258753265664
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "KLAC": {
     "ticker": "KLAC",
@@ -3672,7 +3681,7 @@
       "beta": 1.497,
       "market_cap": 198910246912
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "DDOG": {
     "ticker": "DDOG",
@@ -3699,7 +3708,7 @@
       "beta": 1.509,
       "market_cap": 66745937920
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "SNDK": {
     "ticker": "SNDK",
@@ -3726,7 +3735,7 @@
       "beta": null,
       "market_cap": 106853621760
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "SIMO": {
     "ticker": "SIMO",
@@ -3753,7 +3762,7 @@
       "beta": 1.768,
       "market_cap": 5975987712
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "MRVL": {
     "ticker": "MRVL",
@@ -3780,7 +3789,7 @@
       "beta": 2.327,
       "market_cap": 138267017216
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "CRCL": {
     "ticker": "CRCL",
@@ -3807,7 +3816,7 @@
       "beta": null,
       "market_cap": 12704509952
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "MSTR": {
     "ticker": "MSTR",
@@ -3834,7 +3843,7 @@
       "beta": 3.611,
       "market_cap": 36351631360
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "SPCX": {
     "ticker": "SPCX",
@@ -3861,7 +3870,7 @@
       "beta": null,
       "market_cap": 1867396284416
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "FTNT": {
     "ticker": "FTNT",
@@ -3888,7 +3897,7 @@
       "beta": 1.04,
       "market_cap": 106900267008
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "AMZN": {
     "ticker": "AMZN",
@@ -3915,7 +3924,7 @@
       "beta": 1.503,
       "market_cap": 2838232563712
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "SNOW": {
     "ticker": "SNOW",
@@ -3942,7 +3951,7 @@
       "beta": 1.322,
       "market_cap": 105741213696
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "OKTA": {
     "ticker": "OKTA",
@@ -3969,7 +3978,7 @@
       "beta": 0.72,
       "market_cap": 36062060544
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "DG": {
     "ticker": "DG",
@@ -3996,7 +4005,7 @@
       "beta": 0.191,
       "market_cap": 29657511936
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "UNH": {
     "ticker": "UNH",
@@ -4023,7 +4032,7 @@
       "beta": 0.52,
       "market_cap": 314145538048
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "ACN": {
     "ticker": "ACN",
@@ -4050,7 +4059,7 @@
       "beta": 1.004,
       "market_cap": 134487293952
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "KO": {
     "ticker": "KO",
@@ -4077,7 +4086,7 @@
       "beta": 0.269,
       "market_cap": 404292796416
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "AAPL": {
     "ticker": "AAPL",
@@ -4104,7 +4113,7 @@
       "beta": 1.089,
       "market_cap": 5103557279744
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "TXN": {
     "ticker": "TXN",
@@ -4131,7 +4140,7 @@
       "beta": 1.388,
       "market_cap": 269562232832
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "NEE": {
     "ticker": "NEE",
@@ -4158,7 +4167,7 @@
       "beta": 0.6,
       "market_cap": 179802062848
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "XEL": {
     "ticker": "XEL",
@@ -4185,7 +4194,7 @@
       "beta": 0.345,
       "market_cap": 52068855808
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "NTAP": {
     "ticker": "NTAP",
@@ -4212,7 +4221,7 @@
       "beta": 1.514,
       "market_cap": 35304353792
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "GTLB": {
     "ticker": "GTLB",
@@ -4239,7 +4248,7 @@
       "beta": 0.943,
       "market_cap": 7925875712
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "NTRA": {
     "ticker": "NTRA",
@@ -4266,7 +4275,7 @@
       "beta": 1.515,
       "market_cap": 46401449984
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "ANT": {
     "ticker": "ANT",
@@ -4293,7 +4302,7 @@
       "beta": null,
       "market_cap": 1480489435136
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   },
   "TQQQ": {
     "ticker": "TQQQ",
@@ -4320,6 +4329,6 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-02 10:22 KST"
+    "updated_at": "2026-12-02 10:33 KST"
   }
 }
