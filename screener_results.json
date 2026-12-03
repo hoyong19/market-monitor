@@ -1,22 +1,13 @@
 {
   "_macro": {
-    "us10y": {
-      "id": "us10y",
-      "price": 5.068,
-      "change": -0.008,
-      "changePct": -0.16,
-      "prevClose": 5.076,
-      "isYield": true,
-      "updated_at": "2026-12-04 04:20 KST"
-    },
     "us30y": {
       "id": "us30y",
-      "price": 5.414,
-      "change": -0.011,
-      "changePct": -0.2,
+      "price": 5.416,
+      "change": -0.009,
+      "changePct": -0.17,
       "prevClose": 5.425,
       "isYield": true,
-      "updated_at": "2026-12-04 04:20 KST"
+      "updated_at": "2026-12-04 04:30 KST"
     },
     "us05y": {
       "id": "us05y",
@@ -25,7 +16,7 @@
       "changePct": -0.18,
       "prevClose": 4.919,
       "isYield": true,
-      "updated_at": "2026-12-04 04:20 KST"
+      "updated_at": "2026-12-04 04:30 KST"
     },
     "us3m": {
       "id": "us3m",
@@ -34,52 +25,52 @@
       "changePct": -0.05,
       "prevClose": 4.215,
       "isYield": true,
-      "updated_at": "2026-12-04 04:20 KST"
+      "updated_at": "2026-12-04 04:30 KST"
     },
     "sp500": {
       "id": "sp500",
-      "price": 7401.11,
-      "change": -0.15,
-      "changePct": -0.0,
+      "price": 7394.12,
+      "change": -7.14,
+      "changePct": -0.1,
       "prevClose": 7401.26,
       "isYield": false,
-      "updated_at": "2026-12-04 04:20 KST"
+      "updated_at": "2026-12-04 04:30 KST"
     },
     "nasdaq": {
       "id": "nasdaq",
-      "price": 24749.01,
-      "change": 60.0,
-      "changePct": 0.24,
+      "price": 24709.29,
+      "change": 20.28,
+      "changePct": 0.08,
       "prevClose": 24689.01,
       "isYield": false,
-      "updated_at": "2026-12-04 04:20 KST"
+      "updated_at": "2026-12-04 04:30 KST"
     },
     "dow": {
       "id": "dow",
-      "price": 51150.75,
-      "change": -106.57,
-      "changePct": -0.21,
+      "price": 51124.84,
+      "change": -132.48,
+      "changePct": -0.26,
       "prevClose": 51257.32,
       "isYield": false,
-      "updated_at": "2026-12-04 04:20 KST"
+      "updated_at": "2026-12-04 04:30 KST"
     },
     "sox": {
       "id": "sox",
-      "price": 9936.86,
-      "change": 310.06,
-      "changePct": 3.22,
+      "price": 9909.14,
+      "change": 282.34,
+      "changePct": 2.93,
       "prevClose": 9626.8,
       "isYield": false,
-      "updated_at": "2026-12-04 04:20 KST"
+      "updated_at": "2026-12-04 04:30 KST"
     },
     "russell": {
       "id": "russell",
-      "price": 2776.93,
-      "change": -4.31,
-      "changePct": -0.16,
+      "price": 2776.95,
+      "change": -4.29,
+      "changePct": -0.15,
       "prevClose": 2781.24,
       "isYield": false,
-      "updated_at": "2026-12-04 04:20 KST"
+      "updated_at": "2026-12-04 04:30 KST"
     },
     "kospi": {
       "id": "kospi",
@@ -88,7 +79,7 @@
       "changePct": 1.22,
       "prevClose": 5284.58,
       "isYield": false,
-      "updated_at": "2026-12-04 04:20 KST"
+      "updated_at": "2026-12-04 04:30 KST"
     },
     "kosdaq": {
       "id": "kosdaq",
@@ -97,7 +88,7 @@
       "changePct": 0.07,
       "prevClose": 731.72,
       "isYield": false,
-      "updated_at": "2026-12-04 04:20 KST"
+      "updated_at": "2026-12-04 04:30 KST"
     },
     "kospi200": {
       "id": "kospi200",
@@ -106,78 +97,70 @@
       "changePct": 0.0,
       "prevClose": 857.73,
       "isYield": false,
-      "updated_at": "2026-12-04 04:20 KST"
+      "updated_at": "2026-12-04 04:30 KST"
     },
     "usdkrw": {
       "id": "usdkrw",
-      "price": 1319.46,
-      "change": -8.02,
-      "changePct": -0.6,
+      "price": 1319.25,
+      "change": -8.23,
+      "changePct": -0.62,
       "prevClose": 1327.48,
       "isYield": false,
-      "updated_at": "2026-12-04 04:20 KST"
+      "updated_at": "2026-12-04 04:30 KST"
     },
     "dxy": {
       "id": "dxy",
-      "price": 104.98,
-      "change": 0.14,
-      "changePct": 0.14,
+      "price": 105.01,
+      "change": 0.17,
+      "changePct": 0.16,
       "prevClose": 104.84,
       "isYield": false,
-      "updated_at": "2026-12-04 04:20 KST"
+      "updated_at": "2026-12-04 04:30 KST"
     },
     "vix": {
       "id": "vix",
-      "price": 18.87,
-      "change": 0.49,
-      "changePct": 2.67,
+      "price": 18.8,
+      "change": 0.42,
+      "changePct": 2.29,
       "prevClose": 18.38,
       "isYield": false,
-      "updated_at": "2026-12-04 04:20 KST"
+      "updated_at": "2026-12-04 04:30 KST"
     },
     "wti": {
       "id": "wti",
-      "price": 84.37,
-      "change": -2.62,
-      "changePct": -3.01,
+      "price": 84.56,
+      "change": -2.43,
+      "changePct": -2.79,
       "prevClose": 86.99,
       "isYield": false,
-      "updated_at": "2026-12-04 04:20 KST"
+      "updated_at": "2026-12-04 04:30 KST"
     },
     "gold": {
       "id": "gold",
-      "price": 3787.6,
-      "change": 108.1,
-      "changePct": 2.94,
+      "price": 3782.2,
+      "change": 102.7,
+      "changePct": 2.79,
       "prevClose": 3679.5,
       "isYield": false,
-      "updated_at": "2026-12-04 04:20 KST"
+      "updated_at": "2026-12-04 04:30 KST"
     },
     "btc": {
       "id": "btc",
-      "price": 51512.9,
-      "change": -7355.09,
-      "changePct": -12.49,
+      "price": 51306.3,
+      "change": -7561.69,
+      "changePct": -12.85,
       "prevClose": 58867.99,
       "isYield": false,
-      "updated_at": "2026-12-04 04:20 KST"
+      "updated_at": "2026-12-04 04:30 KST"
     },
     "eth": {
       "id": "eth",
-      "price": 1572.9,
-      "change": -72.12,
-      "changePct": -4.38,
+      "price": 1567.73,
+      "change": -77.29,
+      "changePct": -4.7,
       "prevClose": 1645.02,
       "isYield": false,
-      "updated_at": "2026-12-04 04:20 KST"
-    },
-    "us20y": {
-      "id": "us20y",
-      "price": 5.375,
-      "change": -0.01,
-      "changePct": -0.19,
-      "isYield": true,
-      "updated_at": "2026-12-04 04:20 KST"
+      "updated_at": "2026-12-04 04:30 KST"
     },
     "us02y": {
       "id": "us02y",
@@ -185,18 +168,12 @@
       "change": -0.009,
       "changePct": -0.19,
       "isYield": true,
-      "updated_at": "2026-12-04 04:20 KST"
-    },
-    "spread": {
-      "id": "spread",
-      "price": 0.288,
-      "isNormal": true,
-      "text": "+0.288 %p (정상화)"
+      "updated_at": "2026-12-04 04:30 KST"
     },
     "fear_greed": {
       "id": "fear_greed",
-      "price": 47,
-      "change": 15,
+      "price": 48,
+      "change": 16,
       "rating": "neutral"
     },
     "crypto_fng": {
@@ -207,9 +184,9 @@
     }
   },
   "_meta": {
-    "updated_at": "2026-12-04 04:23 KST",
+    "updated_at": "2026-12-04 04:33 KST",
     "total_stocks": 152,
-    "total_macro": 24
+    "total_macro": 21
   },
   "_leverage_meter": {
     "stage": "평균",
@@ -217,15 +194,15 @@
     "badge": "⚖️ 2단계: 평균 (관망 대기)",
     "color": "slate",
     "score": 50,
-    "guide": "나스닥 낙폭이 -10.4%로 일상적인 변동 범위에 위치해 있습니다. 1배수 기본 종목을 유지하며 레버리지 신규 진입은 보류하고 현금을 온존하세요.",
+    "guide": "나스닥 낙폭이 -10.5%로 일상적인 변동 범위에 위치해 있습니다. 1배수 기본 종목을 유지하며 레버리지 신규 진입은 보류하고 현금을 온존하세요.",
     "recommended_allocation": "0% ~ 10% 미만",
     "inputs": {
-      "nasdaq_current": 24734.72,
+      "nasdaq_current": 24708.33,
       "nasdaq_peak": 27599.79,
-      "drawdown_pct": -10.38,
-      "fear_greed": 47,
+      "drawdown_pct": -10.48,
+      "fear_greed": 48,
       "fear_greed_rating": "neutral",
-      "vix": 18.87
+      "vix": 18.8
     },
     "score_breakdown": {
       "drawdown_score": 24,
@@ -234,7 +211,7 @@
       "tech_score": 7,
       "total_score": 50
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "005930.KS": {
     "ticker": "005930.KS",
@@ -261,7 +238,7 @@
       "beta": 1.576,
       "market_cap": 1169255700000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "005935.KS": {
     "ticker": "005935.KS",
@@ -288,7 +265,7 @@
       "beta": 1.576,
       "market_cap": 132391200000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "000660.KS": {
     "ticker": "000660.KS",
@@ -315,7 +292,7 @@
       "beta": 2.466,
       "market_cap": 941456400000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "005387.KS": {
     "ticker": "005387.KS",
@@ -342,7 +319,7 @@
       "beta": 1.767,
       "market_cap": 5135100000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "316140.KS": {
     "ticker": "316140.KS",
@@ -369,7 +346,7 @@
       "beta": 0.562,
       "market_cap": 23354300000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "004540.KS": {
     "ticker": "004540.KS",
@@ -396,7 +373,7 @@
       "beta": 0.455,
       "market_cap": 52300000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "900290.KQ": {
     "ticker": "900290.KQ",
@@ -423,7 +400,7 @@
       "beta": -0.534,
       "market_cap": 272700000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "092780.KS": {
     "ticker": "092780.KS",
@@ -450,7 +427,7 @@
       "beta": 1.181,
       "market_cap": 38400000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "054540.KQ": {
     "ticker": "054540.KQ",
@@ -477,7 +454,7 @@
       "beta": 1.186,
       "market_cap": 66600000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "016380.KS": {
     "ticker": "016380.KS",
@@ -504,7 +481,7 @@
       "beta": 0.868,
       "market_cap": 422000000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "196700.KQ": {
     "ticker": "196700.KQ",
@@ -531,7 +508,7 @@
       "beta": 0.539,
       "market_cap": 15000000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "035600.KQ": {
     "ticker": "035600.KQ",
@@ -558,7 +535,7 @@
       "beta": 0.684,
       "market_cap": 256800000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "017390.KS": {
     "ticker": "017390.KS",
@@ -585,7 +562,7 @@
       "beta": 0.304,
       "market_cap": 283600000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "023410.KQ": {
     "ticker": "023410.KQ",
@@ -612,7 +589,7 @@
       "beta": 0.598,
       "market_cap": 259000000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "009200.KS": {
     "ticker": "009200.KS",
@@ -639,7 +616,7 @@
       "beta": 0.31,
       "market_cap": 56600000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "126720.KS": {
     "ticker": "126720.KS",
@@ -666,7 +643,7 @@
       "beta": 0.751,
       "market_cap": 281700000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "013580.KS": {
     "ticker": "013580.KS",
@@ -693,7 +670,7 @@
       "beta": 0.715,
       "market_cap": 261700000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "347740.KQ": {
     "ticker": "347740.KQ",
@@ -720,7 +697,7 @@
       "beta": 0.685,
       "market_cap": 55800000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "036190.KQ": {
     "ticker": "036190.KQ",
@@ -747,7 +724,7 @@
       "beta": 0.315,
       "market_cap": 200700000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "033270.KS": {
     "ticker": "033270.KS",
@@ -774,7 +751,7 @@
       "beta": 0.325,
       "market_cap": 266700000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "007700.KS": {
     "ticker": "007700.KS",
@@ -801,7 +778,7 @@
       "beta": 1.651,
       "market_cap": 537000000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "060720.KQ": {
     "ticker": "060720.KQ",
@@ -828,7 +805,7 @@
       "beta": null,
       "market_cap": 411300000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "007280.KS": {
     "ticker": "007280.KS",
@@ -855,7 +832,7 @@
       "beta": 0.262,
       "market_cap": 50400000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "071670.KQ": {
     "ticker": "071670.KQ",
@@ -882,7 +859,7 @@
       "beta": null,
       "market_cap": 43100000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "000230.KS": {
     "ticker": "000230.KS",
@@ -909,7 +886,7 @@
       "beta": 0.223,
       "market_cap": 59900000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "248170.KS": {
     "ticker": "248170.KS",
@@ -936,7 +913,7 @@
       "beta": 0.323,
       "market_cap": 106200000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "025770.KQ": {
     "ticker": "025770.KQ",
@@ -963,7 +940,7 @@
       "beta": 0.357,
       "market_cap": 296200000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "000910.KS": {
     "ticker": "000910.KS",
@@ -990,7 +967,7 @@
       "beta": 0.217,
       "market_cap": 37700000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "089980.KQ": {
     "ticker": "089980.KQ",
@@ -1017,7 +994,7 @@
       "beta": 1.269,
       "market_cap": 218900000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "014790.KS": {
     "ticker": "014790.KS",
@@ -1044,7 +1021,7 @@
       "beta": 0.69,
       "market_cap": 91400000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "099410.KQ": {
     "ticker": "099410.KQ",
@@ -1071,7 +1048,7 @@
       "beta": null,
       "market_cap": 37200000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "014940.KQ": {
     "ticker": "014940.KQ",
@@ -1098,7 +1075,7 @@
       "beta": 1.104,
       "market_cap": 164100000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "227950.KQ": {
     "ticker": "227950.KQ",
@@ -1125,7 +1102,7 @@
       "beta": null,
       "market_cap": 51200000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "289930.KQ": {
     "ticker": "289930.KQ",
@@ -1152,7 +1129,7 @@
       "beta": 1.219,
       "market_cap": 89200000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "189690.KQ": {
     "ticker": "189690.KQ",
@@ -1179,7 +1156,7 @@
       "beta": -0.112,
       "market_cap": 42900000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "008490.KS": {
     "ticker": "008490.KS",
@@ -1206,7 +1183,7 @@
       "beta": 0.494,
       "market_cap": 183700000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "004980.KS": {
     "ticker": "004980.KS",
@@ -1233,7 +1210,7 @@
       "beta": 0.962,
       "market_cap": 175000000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "005380.KS": {
     "ticker": "005380.KS",
@@ -1260,7 +1237,7 @@
       "beta": 1.767,
       "market_cap": 56767200000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "009150.KS": {
     "ticker": "009150.KS",
@@ -1287,7 +1264,7 @@
       "beta": 3.041,
       "market_cap": 79847600000000.0
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "453810.KS": {
     "ticker": "453810.KS",
@@ -1314,7 +1291,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "411060.KS": {
     "ticker": "411060.KS",
@@ -1341,7 +1318,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "0080G0.KS": {
     "ticker": "0080G0.KS",
@@ -1368,7 +1345,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "418670.KS": {
     "ticker": "418670.KS",
@@ -1395,7 +1372,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "0053L0.KS": {
     "ticker": "0053L0.KS",
@@ -1422,7 +1399,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "0183J0.KS": {
     "ticker": "0183J0.KS",
@@ -1449,7 +1426,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "0131V0.KS": {
     "ticker": "0131V0.KS",
@@ -1476,7 +1453,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "0162Y0.KS": {
     "ticker": "0162Y0.KS",
@@ -1503,7 +1480,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "441640.KS": {
     "ticker": "441640.KS",
@@ -1530,7 +1507,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "160580.KS": {
     "ticker": "160580.KS",
@@ -1557,7 +1534,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "0163Y0.KS": {
     "ticker": "0163Y0.KS",
@@ -1584,7 +1561,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "161510.KS": {
     "ticker": "161510.KS",
@@ -1611,7 +1588,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "0052D0.KS": {
     "ticker": "0052D0.KS",
@@ -1638,7 +1615,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "0123G0.KS": {
     "ticker": "0123G0.KS",
@@ -1665,7 +1642,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "229200.KS": {
     "ticker": "229200.KS",
@@ -1692,7 +1669,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "245710.KS": {
     "ticker": "245710.KS",
@@ -1719,7 +1696,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "0023A0.KS": {
     "ticker": "0023A0.KS",
@@ -1746,7 +1723,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "452360.KS": {
     "ticker": "452360.KS",
@@ -1773,7 +1750,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "487240.KS": {
     "ticker": "487240.KS",
@@ -1800,7 +1777,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "486290.KS": {
     "ticker": "486290.KS",
@@ -1827,7 +1804,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "433500.KS": {
     "ticker": "433500.KS",
@@ -1854,7 +1831,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "307520.KS": {
     "ticker": "307520.KS",
@@ -1881,7 +1858,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "494670.KS": {
     "ticker": "494670.KS",
@@ -1908,7 +1885,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "487230.KS": {
     "ticker": "487230.KS",
@@ -1935,7 +1912,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "0144L0.KS": {
     "ticker": "0144L0.KS",
@@ -1962,7 +1939,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "426030.KS": {
     "ticker": "426030.KS",
@@ -1989,7 +1966,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "0172V0.KS": {
     "ticker": "0172V0.KS",
@@ -2016,7 +1993,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "396500.KS": {
     "ticker": "396500.KS",
@@ -2043,7 +2020,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "139220.KS": {
     "ticker": "139220.KS",
@@ -2070,7 +2047,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "379810.KS": {
     "ticker": "379810.KS",
@@ -2097,7 +2074,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "360750.KS": {
     "ticker": "360750.KS",
@@ -2124,7 +2101,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "472150.KS": {
     "ticker": "472150.KS",
@@ -2151,7 +2128,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "458730.KS": {
     "ticker": "458730.KS",
@@ -2178,94 +2155,94 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "CRWD": {
     "ticker": "CRWD",
     "market": "us",
     "company_name": "CrowdStrike Holdings, Inc.",
-    "current_price": 275.535,
-    "total_undervalued_score": 1.4,
+    "current_price": 274.66,
+    "total_undervalued_score": 1.8,
     "total_overvalued_score": 30,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 66.31371841729953,
-    "disparity_value_pct": 13.25555332369266,
+    "rsi_value": 66.09373682475857,
+    "disparity_value_pct": 12.902662185751023,
     "metrics": {
-      "forward_per": 166.24733,
-      "trailing_per": 2296.125,
-      "pbr": 48.027714,
+      "forward_per": 165.71939,
+      "trailing_per": 2288.8335,
+      "pbr": 47.8752,
       "reported_eps_ttm": 0.12,
       "target_mean_price": 250.30624,
-      "target_upside_pct": -9.1562826235492,
+      "target_upside_pct": -8.866876624697682,
       "recommendation_key": "buy",
       "beta": 1.15,
-      "market_cap": 283965423616
+      "market_cap": 283063648256
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "PANW": {
     "ticker": "PANW",
     "market": "us",
     "company_name": "Palo Alto Networks, Inc.",
-    "current_price": 472.31,
+    "current_price": 469.55,
     "total_undervalued_score": 0,
-    "total_overvalued_score": 78.2,
+    "total_overvalued_score": 77.1,
     "is_undervalued": false,
     "is_overvalued": true,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 75.21495744560033,
-    "disparity_value_pct": 27.951287486006414,
+    "rsi_value": 74.90297785548958,
+    "disparity_value_pct": 27.219442517883262,
     "metrics": {
-      "forward_per": 95.9574,
-      "trailing_per": 828.614,
-      "pbr": 13.494572,
+      "forward_per": 95.39666,
+      "trailing_per": 823.7719,
+      "pbr": 13.415714,
       "reported_eps_ttm": 0.57,
       "target_mean_price": 413.69174,
-      "target_upside_pct": -12.410971154876245,
+      "target_upside_pct": -11.896123787697224,
       "recommendation_key": "buy",
       "beta": 0.97,
-      "market_cap": 387766517760
+      "market_cap": 385500545024
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "CRWV": {
     "ticker": "CRWV",
     "market": "us",
     "company_name": "CoreWeave, Inc.",
-    "current_price": 55.205,
-    "total_undervalued_score": 51.6,
+    "current_price": 54.7602,
+    "total_undervalued_score": 51.8,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 52.95741997353194,
-    "disparity_value_pct": -16.390581287158867,
+    "rsi_value": 52.51540927615708,
+    "disparity_value_pct": -17.054929698461883,
     "metrics": {
-      "forward_per": -30.647142,
+      "forward_per": -30.40021,
       "trailing_per": null,
-      "pbr": 7.5987616,
+      "pbr": 7.537536,
       "reported_eps_ttm": -4.74,
       "target_mean_price": 112.66667,
-      "target_upside_pct": 104.08779324887401,
+      "target_upside_pct": 105.74553958946038,
       "recommendation_key": "buy",
       "beta": null,
-      "market_cap": 30700920832
+      "market_cap": 30453555200
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "NBIS": {
     "ticker": "NBIS",
     "market": "us",
     "company_name": "Nebius Group N.V.",
-    "current_price": 114.415,
+    "current_price": 114.42,
     "total_undervalued_score": 57.6,
     "total_overvalued_score": 0,
     "is_undervalued": false,
@@ -2273,107 +2250,107 @@
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 46.735310741701056,
-    "disparity_value_pct": -33.30460822688206,
+    "rsi_value": 46.73734885930443,
+    "disparity_value_pct": -33.3017259829547,
     "metrics": {
-      "forward_per": -37.585327,
+      "forward_per": -37.586967,
       "trailing_per": null,
-      "pbr": 2.7250102,
+      "pbr": 2.726493,
       "reported_eps_ttm": -0.26,
       "target_mean_price": 226.61905,
-      "target_upside_pct": 98.06760318720178,
+      "target_upside_pct": 98.05895265387845,
       "recommendation_key": "buy",
       "beta": 1.539,
-      "market_cap": 33512427520
+      "market_cap": 33513891840
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "DELL": {
     "ticker": "DELL",
     "market": "us",
     "company_name": "Dell Technologies Inc.",
-    "current_price": 379.87,
-    "total_undervalued_score": 38.9,
+    "current_price": 378.325,
+    "total_undervalued_score": 39.1,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 52.77077004288413,
-    "disparity_value_pct": -16.485748846920345,
+    "rsi_value": 52.51298626253947,
+    "disparity_value_pct": -16.820707579686434,
     "metrics": {
-      "forward_per": 12.395705,
-      "trailing_per": 22.085464,
-      "pbr": -170.34529,
-      "reported_eps_ttm": 17.2,
+      "forward_per": 10.948919,
+      "trailing_per": 14.94765,
+      "pbr": -526.91504,
+      "reported_eps_ttm": 25.31,
       "target_mean_price": 476.16,
-      "target_upside_pct": 25.348147029382424,
+      "target_upside_pct": 25.86003690906654,
       "recommendation_key": "buy",
       "beta": 1.436,
-      "market_cap": 241526177792
+      "market_cap": 240543858688
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "VRT": {
     "ticker": "VRT",
     "market": "us",
     "company_name": "Vertiv Holdings Co",
-    "current_price": 207.42,
-    "total_undervalued_score": 50.2,
+    "current_price": 206.645,
+    "total_undervalued_score": 50.3,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 53.47713621952621,
-    "disparity_value_pct": -5.496600004434759,
+    "rsi_value": 53.176294825469135,
+    "disparity_value_pct": -5.843802074667137,
     "metrics": {
-      "forward_per": 21.00696,
-      "trailing_per": 38.770092,
-      "pbr": 14.515045,
+      "forward_per": 20.92847,
+      "trailing_per": 38.625237,
+      "pbr": 14.460813,
       "reported_eps_ttm": 5.35,
       "target_mean_price": 324.85266,
-      "target_upside_pct": 56.57813567679463,
+      "target_upside_pct": 57.20324870359923,
       "recommendation_key": "strong_buy",
       "beta": 2.108,
-      "market_cap": 79869231104
+      "market_cap": 79570812928
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "GLW": {
     "ticker": "GLW",
     "market": "us",
     "company_name": "Corning Incorporated",
-    "current_price": 121.18,
-    "total_undervalued_score": 51.4,
+    "current_price": 120.58,
+    "total_undervalued_score": 51.5,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 53.76021940268726,
-    "disparity_value_pct": -8.9658172920572,
+    "rsi_value": 53.38756644285708,
+    "disparity_value_pct": -9.40975053838442,
     "metrics": {
-      "forward_per": 26.629045,
-      "trailing_per": 49.06073,
-      "pbr": 8.031016,
-      "reported_eps_ttm": 2.47,
+      "forward_per": 26.497196,
+      "trailing_per": 46.55599,
+      "pbr": 7.991252,
+      "reported_eps_ttm": 2.59,
       "target_mean_price": 171.88889,
-      "target_upside_pct": 41.84592306248605,
+      "target_upside_pct": 42.55173941764778,
       "recommendation_key": "strong_buy",
       "beta": 1.225,
-      "market_cap": 104384585728
+      "market_cap": 103867744256
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "INTC": {
     "ticker": "INTC",
     "market": "us",
     "company_name": "Intel Corporation",
-    "current_price": 61.9862,
+    "current_price": 61.94,
     "total_undervalued_score": 59.2,
     "total_overvalued_score": 0,
     "is_undervalued": false,
@@ -2381,1295 +2358,53 @@
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 46.12997483675879,
-    "disparity_value_pct": -28.270912261463966,
+    "rsi_value": 46.072668077411365,
+    "disparity_value_pct": -28.323735248247615,
     "metrics": {
-      "forward_per": 34.662273,
+      "forward_per": 34.63644,
       "trailing_per": null,
-      "pbr": 2.8642945,
+      "pbr": 2.8621597,
       "reported_eps_ttm": -2.48,
       "target_mean_price": 89.2093,
-      "target_upside_pct": 43.918004759586715,
+      "target_upside_pct": 44.02535030333741,
       "recommendation_key": "hold",
       "beta": 2.426,
-      "market_cap": 329456648192
+      "market_cap": 329211084800
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "STX": {
     "ticker": "STX",
     "market": "us",
     "company_name": "Seagate Technology Holdings plc",
-    "current_price": 581.14,
-    "total_undervalued_score": 44.2,
+    "current_price": 575.54,
+    "total_undervalued_score": 44.6,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 51.824888195795666,
-    "disparity_value_pct": -15.344804543959867,
+    "rsi_value": 51.128497933373644,
+    "disparity_value_pct": -16.149161272739633,
     "metrics": {
-      "forward_per": 9.034116,
-      "trailing_per": 30.474045,
-      "pbr": 38.660194,
+      "forward_per": 8.808175,
+      "trailing_per": 30.180387,
+      "pbr": 38.28765,
       "reported_eps_ttm": 19.07,
       "target_mean_price": 979.0,
-      "target_upside_pct": 68.46198425903422,
+      "target_upside_pct": 70.1011289181875,
       "recommendation_key": "strong_buy",
       "beta": 2.201,
-      "market_cap": 133407145984
+      "market_cap": 132121591808
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "TEM": {
     "ticker": "TEM",
     "market": "us",
     "company_name": "Tempus AI, Inc.",
-    "current_price": 63.7,
-    "total_undervalued_score": 45.8,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 47.8961835921743,
-    "disparity_value_pct": -9.607887345114463,
-    "metrics": {
-      "forward_per": -1527.9443,
-      "trailing_per": null,
-      "pbr": 23.172062,
-      "reported_eps_ttm": -1.06,
-      "target_mean_price": 89.55556,
-      "target_upside_pct": 40.589574454296184,
-      "recommendation_key": "buy",
-      "beta": 3.613,
-      "market_cap": 12737517568
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "WDC": {
-    "ticker": "WDC",
-    "market": "us",
-    "company_name": "Western Digital Corporation",
-    "current_price": 332.19,
-    "total_undervalued_score": 46.1,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 53.19255093058386,
-    "disparity_value_pct": -9.48180751340365,
-    "metrics": {
-      "forward_per": 8.368351,
-      "trailing_per": 11.684488,
-      "pbr": 13.290257,
-      "reported_eps_ttm": 28.43,
-      "target_mean_price": 571.5,
-      "target_upside_pct": 72.0400962701473,
-      "recommendation_key": "strong_buy",
-      "beta": 2.344,
-      "market_cap": 124346449920
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "MU": {
-    "ticker": "MU",
-    "market": "us",
-    "company_name": "Micron Technology, Inc.",
-    "current_price": 757.104,
-    "total_undervalued_score": 47.5,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 50.47361315805946,
-    "disparity_value_pct": -14.37124088333601,
-    "metrics": {
-      "forward_per": 3.7133522,
-      "trailing_per": 10.185712,
-      "pbr": 6.1880183,
-      "reported_eps_ttm": 74.33,
-      "target_mean_price": 1499.6888,
-      "target_upside_pct": 98.08227037004312,
-      "recommendation_key": "strong_buy",
-      "beta": 2.46,
-      "market_cap": 859263270912
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "SOFI": {
-    "ticker": "SOFI",
-    "market": "us",
-    "company_name": "SoFi Technologies, Inc.",
-    "current_price": 13.4695,
-    "total_undervalued_score": 67.7,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": true,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 39.99507312121724,
-    "disparity_value_pct": -13.229176078392923,
-    "metrics": {
-      "forward_per": 15.043333,
-      "trailing_per": 24.489998,
-      "pbr": 1.5462632,
-      "reported_eps_ttm": 0.55,
-      "target_mean_price": 20.51364,
-      "target_upside_pct": 52.296971880501786,
-      "recommendation_key": "hold",
-      "beta": 2.241,
-      "market_cap": 17481261056
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "SLDP": {
-    "ticker": "SLDP",
-    "market": "us",
-    "company_name": "Solid Power, Inc.",
-    "current_price": 1.875,
-    "total_undervalued_score": 53.0,
-    "total_overvalued_score": 30,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 56.51008749738675,
-    "disparity_value_pct": -8.495668745304208,
-    "metrics": {
-      "forward_per": -4.120879,
-      "trailing_per": null,
-      "pbr": 0.8941345,
-      "reported_eps_ttm": -0.41,
-      "target_mean_price": 6.875,
-      "target_upside_pct": 266.66666666666663,
-      "recommendation_key": "none",
-      "beta": 1.977,
-      "market_cap": 429728128
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "ASTS": {
-    "ticker": "ASTS",
-    "market": "us",
-    "company_name": "AST SpaceMobile, Inc.",
-    "current_price": 30.805,
-    "total_undervalued_score": 61.3,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 46.31069934967509,
-    "disparity_value_pct": -30.145940389975735,
-    "metrics": {
-      "forward_per": -22.581497,
-      "trailing_per": null,
-      "pbr": 5.3629875,
-      "reported_eps_ttm": -2.12,
-      "target_mean_price": 55.68333,
-      "target_upside_pct": 80.7606864092263,
-      "recommendation_key": "buy",
-      "beta": 2.847,
-      "market_cap": 12344426496
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "PLTR": {
-    "ticker": "PLTR",
-    "market": "us",
-    "company_name": "Palantir Technologies Inc.",
-    "current_price": 183.49,
-    "total_undervalued_score": 10.9,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 58.286266339029446,
-    "disparity_value_pct": 1.2948230852887654,
-    "metrics": {
-      "forward_per": 72.10107,
-      "trailing_per": 123.14765,
-      "pbr": 39.367092,
-      "reported_eps_ttm": 1.49,
-      "target_mean_price": 223.06032,
-      "target_upside_pct": 21.56537867034405,
-      "recommendation_key": "buy",
-      "beta": 1.61,
-      "market_cap": 442118733824
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "META": {
-    "ticker": "META",
-    "market": "us",
-    "company_name": "Meta Platforms, Inc.",
-    "current_price": 628.23,
-    "total_undervalued_score": 64.7,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 49.40840572762231,
-    "disparity_value_pct": -6.017677819333556,
-    "metrics": {
-      "forward_per": 17.667763,
-      "trailing_per": 20.726822,
-      "pbr": 5.8951645,
-      "reported_eps_ttm": 30.31,
-      "target_mean_price": 844.2607,
-      "target_upside_pct": 34.3872031338046,
-      "recommendation_key": "strong_buy",
-      "beta": 1.279,
-      "market_cap": 1605907382272
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "ETH-USD": {
-    "ticker": "ETH-USD",
-    "market": "us",
-    "company_name": "Ethereum USD",
-    "current_price": 1568.81005859375,
-    "total_undervalued_score": 90,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": true,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 24.15015208984154,
-    "disparity_value_pct": -26.370699890130044,
-    "metrics": {
-      "forward_per": null,
-      "trailing_per": null,
-      "pbr": null,
-      "reported_eps_ttm": null,
-      "target_mean_price": null,
-      "target_upside_pct": null,
-      "recommendation_key": "N/A",
-      "beta": null,
-      "market_cap": 192058081280
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "ONDS": {
-    "ticker": "ONDS",
-    "market": "us",
-    "company_name": "Ondas Inc.",
-    "current_price": 4.43,
-    "total_undervalued_score": 67.4,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": true,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 41.930754439933224,
-    "disparity_value_pct": -27.292620890715803,
-    "metrics": {
-      "forward_per": -28.580645,
-      "trailing_per": null,
-      "pbr": 1.1044626,
-      "reported_eps_ttm": -0.14,
-      "target_mean_price": 16.675,
-      "target_upside_pct": 276.410849800272,
-      "recommendation_key": "strong_buy",
-      "beta": 3.082,
-      "market_cap": 2620443904
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "ARM": {
-    "ticker": "ARM",
-    "market": "us",
-    "company_name": "Arm Holdings plc",
-    "current_price": 179.14,
-    "total_undervalued_score": 60.2,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 45.875752727446766,
-    "disparity_value_pct": -22.53383059526065,
-    "metrics": {
-      "forward_per": 57.882324,
-      "trailing_per": 205.90805,
-      "pbr": 21.092665,
-      "reported_eps_ttm": 0.87,
-      "target_mean_price": 267.41953,
-      "target_upside_pct": 49.2796309652398,
-      "recommendation_key": "none",
-      "beta": 3.939,
-      "market_cap": 191679807488
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "PGY": {
-    "ticker": "PGY",
-    "market": "us",
-    "company_name": "Pagaya Technologies Ltd.",
-    "current_price": 14.9199,
-    "total_undervalued_score": 58.9,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": true,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 41.281359496447344,
-    "disparity_value_pct": -16.300626802794703,
-    "metrics": {
-      "forward_per": 3.5936844,
-      "trailing_per": 8.880893,
-      "pbr": 2.0118527,
-      "reported_eps_ttm": 1.68,
-      "target_mean_price": 29.4,
-      "target_upside_pct": 97.05225984935807,
-      "recommendation_key": "strong_buy",
-      "beta": 5.69,
-      "market_cap": 1253684608
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "MSFT": {
-    "ticker": "MSFT",
-    "market": "us",
-    "company_name": "Microsoft Corporation",
-    "current_price": 467.725,
-    "total_undervalued_score": 46.4,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 31.952186601707766,
-    "disparity_value_pct": -9.056690892802289,
-    "metrics": {
-      "forward_per": 19.305294,
-      "trailing_per": 24.411535,
-      "pbr": 7.383072,
-      "reported_eps_ttm": 19.16,
-      "target_mean_price": 636.17645,
-      "target_upside_pct": 36.015060494585406,
-      "recommendation_key": "strong_buy",
-      "beta": 1.045,
-      "market_cap": 3473416912896
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "CIEN": {
-    "ticker": "CIEN",
-    "market": "us",
-    "company_name": "Ciena Corporation",
-    "current_price": 297.09,
-    "total_undervalued_score": 51.3,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 52.60878940596169,
-    "disparity_value_pct": -9.11213859250699,
-    "metrics": {
-      "forward_per": 25.04377,
-      "trailing_per": 58.8297,
-      "pbr": 13.791199,
-      "reported_eps_ttm": 5.05,
-      "target_mean_price": 489.74072,
-      "target_upside_pct": 64.84591404518419,
-      "recommendation_key": "buy",
-      "beta": 1.351,
-      "market_cap": 42129895424
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "APP": {
-    "ticker": "APP",
-    "market": "us",
-    "company_name": "AppLovin Corporation",
-    "current_price": 399.035,
-    "total_undervalued_score": 52.5,
-    "total_overvalued_score": 9.1,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 58.199199957442254,
-    "disparity_value_pct": 24.099302921892196,
-    "metrics": {
-      "forward_per": 19.051563,
-      "trailing_per": 26.871044,
-      "pbr": 40.07985,
-      "reported_eps_ttm": 14.85,
-      "target_mean_price": 462.10657,
-      "target_upside_pct": 15.806023471388908,
-      "recommendation_key": "buy",
-      "beta": 2.498,
-      "market_cap": 132209106944
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "CLS": {
-    "ticker": "CLS",
-    "market": "us",
-    "company_name": "Celestica Inc.",
-    "current_price": 233.03,
-    "total_undervalued_score": 58.1,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 47.68550996098986,
-    "disparity_value_pct": -19.974404070922947,
-    "metrics": {
-      "forward_per": 10.448074,
-      "trailing_per": 20.769161,
-      "pbr": 4.728885,
-      "reported_eps_ttm": 11.22,
-      "target_mean_price": 454.30313,
-      "target_upside_pct": 94.95478366726135,
-      "recommendation_key": "strong_buy",
-      "beta": 1.345,
-      "market_cap": 29387835392
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "BTC-USD": {
-    "ticker": "BTC-USD",
-    "market": "us",
-    "company_name": "Bitcoin USD",
-    "current_price": 51342.359375,
-    "total_undervalued_score": 110,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": true,
-    "mdd_check": false,
-    "sigma_check": true,
-    "rsi_value": 16.89191956078983,
-    "disparity_value_pct": -29.940916127357433,
-    "metrics": {
-      "forward_per": null,
-      "trailing_per": null,
-      "pbr": null,
-      "reported_eps_ttm": null,
-      "target_mean_price": null,
-      "target_upside_pct": null,
-      "recommendation_key": "N/A",
-      "beta": null,
-      "market_cap": 1034651238400
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "TSLA": {
-    "ticker": "TSLA",
-    "market": "us",
-    "company_name": "Tesla, Inc.",
-    "current_price": 426.375,
-    "total_undervalued_score": 13.3,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 63.12263388819921,
-    "disparity_value_pct": 12.449487211741106,
-    "metrics": {
-      "forward_per": 197.46483,
-      "trailing_per": 468.53845,
-      "pbr": 18.875952,
-      "reported_eps_ttm": 0.91,
-      "target_mean_price": 421.97684,
-      "target_upside_pct": -1.0315238932864306,
-      "recommendation_key": "buy",
-      "beta": 1.743,
-      "market_cap": 1685337407488
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "LLY": {
-    "ticker": "LLY",
-    "market": "us",
-    "company_name": "Eli Lilly and Company",
-    "current_price": 1387.925,
-    "total_undervalued_score": 12.6,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 53.782990844159265,
-    "disparity_value_pct": 8.55720966123652,
-    "metrics": {
-      "forward_per": 27.172886,
-      "trailing_per": 45.04788,
-      "pbr": 30.71514,
-      "reported_eps_ttm": 30.81,
-      "target_mean_price": 1482.6472,
-      "target_upside_pct": 6.824731007762446,
-      "recommendation_key": "buy",
-      "beta": 0.389,
-      "market_cap": 1236287356928
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "IONQ": {
-    "ticker": "IONQ",
-    "market": "us",
-    "company_name": "IonQ, Inc.",
-    "current_price": 34.37,
-    "total_undervalued_score": 41.4,
-    "total_overvalued_score": 30,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 61.557934490354924,
-    "disparity_value_pct": 1.6317654787397995,
-    "metrics": {
-      "forward_per": -24.190598,
-      "trailing_per": 19.867052,
-      "pbr": 2.8165205,
-      "reported_eps_ttm": 1.73,
-      "target_mean_price": 54.275,
-      "target_upside_pct": 57.913883289794136,
-      "recommendation_key": "none",
-      "beta": 3.409,
-      "market_cap": 15909250048
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "IREN": {
-    "ticker": "IREN",
-    "market": "us",
-    "company_name": "IREN Limited",
-    "current_price": 16.365,
-    "total_undervalued_score": 66.8,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": true,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 42.017976879517825,
-    "disparity_value_pct": -44.09587776822059,
-    "metrics": {
-      "forward_per": 60.611107,
-      "trailing_per": null,
-      "pbr": 1.3014951,
-      "reported_eps_ttm": -4.08,
-      "target_mean_price": 50.903,
-      "target_upside_pct": 211.04797257520508,
-      "recommendation_key": "buy",
-      "beta": 4.426,
-      "market_cap": 6944608256
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "LITE": {
-    "ticker": "LITE",
-    "market": "us",
-    "company_name": "Lumentum Holdings Inc.",
-    "current_price": 619.64,
-    "total_undervalued_score": 48.5,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 49.78599755816532,
-    "disparity_value_pct": -21.772989209706083,
-    "metrics": {
-      "forward_per": 15.439075,
-      "trailing_per": null,
-      "pbr": 12.277392,
-      "reported_eps_ttm": -105.94,
-      "target_mean_price": 1026.0327,
-      "target_upside_pct": 65.58528754508144,
-      "recommendation_key": "buy",
-      "beta": 1.645,
-      "market_cap": 56192000000
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "RKLB": {
-    "ticker": "RKLB",
-    "market": "us",
-    "company_name": "Rocket Lab Corporation",
-    "current_price": 60.59,
-    "total_undervalued_score": 46.2,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 56.52781827287413,
-    "disparity_value_pct": 0.5037077233904785,
-    "metrics": {
-      "forward_per": 846.4655,
-      "trailing_per": null,
-      "pbr": 6.6743774,
-      "reported_eps_ttm": -0.37,
-      "target_mean_price": 90.31818,
-      "target_upside_pct": 49.06449871686025,
-      "recommendation_key": "buy",
-      "beta": 3.176,
-      "market_cap": 40775385088
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "GEV": {
-    "ticker": "GEV",
-    "market": "us",
-    "company_name": "GE Vernova Inc.",
-    "current_price": 850.02,
-    "total_undervalued_score": 39.3,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 55.847585643016515,
-    "disparity_value_pct": -3.300287053275286,
-    "metrics": {
-      "forward_per": 32.397194,
-      "trailing_per": 22.316093,
-      "pbr": 19.76653,
-      "reported_eps_ttm": 38.09,
-      "target_mean_price": 1145.2821,
-      "target_upside_pct": 34.77684302176541,
-      "recommendation_key": "strong_buy",
-      "beta": 1.058,
-      "market_cap": 224980811776
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "PL": {
-    "ticker": "PL",
-    "market": "us",
-    "company_name": "Planet Labs PBC",
-    "current_price": 12.46,
-    "total_undervalued_score": 62.1,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 48.376886519819415,
-    "disparity_value_pct": -13.816358651595218,
-    "metrics": {
-      "forward_per": -9968.0,
-      "trailing_per": null,
-      "pbr": 8.02835,
-      "reported_eps_ttm": -1.1,
-      "target_mean_price": 29.22917,
-      "target_upside_pct": 134.584028174264,
-      "recommendation_key": "buy",
-      "beta": 2.27,
-      "market_cap": 4533545984
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "COHR": {
-    "ticker": "COHR",
-    "market": "us",
-    "company_name": "Coherent Corp.",
-    "current_price": 271.19,
-    "total_undervalued_score": 30.2,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 60.70888339423407,
-    "disparity_value_pct": 6.504251315644716,
-    "metrics": {
-      "forward_per": 17.216892,
-      "trailing_per": 56.147,
-      "pbr": 4.7136426,
-      "reported_eps_ttm": 4.83,
-      "target_mean_price": 367.1185,
-      "target_upside_pct": 35.37316888343633,
-      "recommendation_key": "buy",
-      "beta": 2.234,
-      "market_cap": 53413224448
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "BE": {
-    "ticker": "BE",
-    "market": "us",
-    "company_name": "Bloom Energy Corporation",
-    "current_price": 229.78,
-    "total_undervalued_score": 28.8,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 59.35632650331403,
-    "disparity_value_pct": 0.26030821095968104,
-    "metrics": {
-      "forward_per": 42.91696,
-      "trailing_per": 139.2606,
-      "pbr": 35.134556,
-      "reported_eps_ttm": 1.65,
-      "target_mean_price": 278.73077,
-      "target_upside_pct": 21.30596340068695,
-      "recommendation_key": "buy",
-      "beta": 3.618,
-      "market_cap": 67935997952
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "NVDA": {
-    "ticker": "NVDA",
-    "market": "us",
-    "company_name": "NVIDIA Corporation",
-    "current_price": 149.65,
-    "total_undervalued_score": 61.5,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": true,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 38.83114132096388,
-    "disparity_value_pct": -25.283836992544938,
-    "metrics": {
-      "forward_per": 9.012194,
-      "trailing_per": 16.074112,
-      "pbr": 13.528295,
-      "reported_eps_ttm": 9.31,
-      "target_mean_price": 239.10759,
-      "target_upside_pct": 59.77788155834811,
-      "recommendation_key": "buy",
-      "beta": 2.247,
-      "market_cap": 3613598416896
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "SOXL": {
-    "ticker": "SOXL",
-    "market": "us",
-    "company_name": "Direxion Daily Semiconductor Bull 3X Shares",
-    "current_price": 46.5099983215332,
-    "total_undervalued_score": 67.7,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": true,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 43.22101269801211,
-    "disparity_value_pct": -51.0006722674037,
-    "metrics": {
-      "forward_per": null,
-      "trailing_per": 17.516947,
-      "pbr": null,
-      "reported_eps_ttm": null,
-      "target_mean_price": null,
-      "target_upside_pct": null,
-      "recommendation_key": "N/A",
-      "beta": null,
-      "market_cap": null
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "AVGO": {
-    "ticker": "AVGO",
-    "market": "us",
-    "company_name": "Broadcom Inc.",
-    "current_price": 342.26,
-    "total_undervalued_score": 41.3,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 53.82901216889955,
-    "disparity_value_pct": 0.4922438608530255,
-    "metrics": {
-      "forward_per": 17.729353,
-      "trailing_per": 41.48909,
-      "pbr": 16.39139,
-      "reported_eps_ttm": 8.25,
-      "target_mean_price": 519.17426,
-      "target_upside_pct": 51.69001495544965,
-      "recommendation_key": "strong_buy",
-      "beta": 1.508,
-      "market_cap": 1633941979136
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "GOOGL": {
-    "ticker": "GOOGL",
-    "market": "us",
-    "company_name": "Alphabet Inc.",
-    "current_price": 290.805,
-    "total_undervalued_score": 50.6,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 48.512429500886064,
-    "disparity_value_pct": -8.517916824644722,
-    "metrics": {
-      "forward_per": 19.010117,
-      "trailing_per": 15.185639,
-      "pbr": 5.420814,
-      "reported_eps_ttm": 19.15,
-      "target_mean_price": 394.38742,
-      "target_upside_pct": 35.619205286376534,
-      "recommendation_key": "strong_buy",
-      "beta": 1.226,
-      "market_cap": 3575156572160
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "AMD": {
-    "ticker": "AMD",
-    "market": "us",
-    "company_name": "Advanced Micro Devices, Inc.",
-    "current_price": 483.99,
-    "total_undervalued_score": 45.0,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 49.8678080433239,
-    "disparity_value_pct": -9.830005507159523,
-    "metrics": {
-      "forward_per": 27.439796,
-      "trailing_per": 103.41667,
-      "pbr": 11.606196,
-      "reported_eps_ttm": 4.68,
-      "target_mean_price": 646.82446,
-      "target_upside_pct": 33.63313464687393,
-      "recommendation_key": "strong_buy",
-      "beta": 2.542,
-      "market_cap": 801035190272
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "COIN": {
-    "ticker": "COIN",
-    "market": "us",
-    "company_name": "Coinbase Global, Inc.",
-    "current_price": 95.88,
-    "total_undervalued_score": 110.0,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": true,
-    "mdd_check": false,
-    "sigma_check": true,
-    "rsi_value": 29.53503170619338,
-    "disparity_value_pct": -38.647074617835976,
-    "metrics": {
-      "forward_per": 37.87268,
-      "trailing_per": null,
-      "pbr": 1.8209788,
-      "reported_eps_ttm": -2.77,
-      "target_mean_price": 187.74055,
-      "target_upside_pct": 95.80783831666972,
-      "recommendation_key": "buy",
-      "beta": 3.353,
-      "market_cap": 25385517056
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "TSEM": {
-    "ticker": "TSEM",
-    "market": "us",
-    "company_name": "Tower Semiconductor Ltd.",
-    "current_price": 144.285,
-    "total_undervalued_score": 58.3,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 47.71174099731323,
-    "disparity_value_pct": -21.90471997038348,
-    "metrics": {
-      "forward_per": 20.600313,
-      "trailing_per": 46.393894,
-      "pbr": 5.0967894,
-      "reported_eps_ttm": 3.11,
-      "target_mean_price": 267.3122,
-      "target_upside_pct": 85.26679364821527,
-      "recommendation_key": "strong_buy",
-      "beta": 0.964,
-      "market_cap": 16378896384
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "QCOM": {
-    "ticker": "QCOM",
-    "market": "us",
-    "company_name": "QUALCOMM Incorporated",
-    "current_price": 166.32,
-    "total_undervalued_score": 62.8,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": true,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 47.54616660691121,
-    "disparity_value_pct": -5.651440268859731,
-    "metrics": {
-      "forward_per": 13.653268,
-      "trailing_per": 13.423729,
-      "pbr": 5.864805,
-      "reported_eps_ttm": 12.39,
-      "target_mean_price": 185.25,
-      "target_upside_pct": 11.381668976769431,
-      "recommendation_key": "hold",
-      "beta": 1.762,
-      "market_cap": 177962401792
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "ASML": {
-    "ticker": "ASML",
-    "market": "us",
-    "company_name": "ASML Holding N.V.",
-    "current_price": 1361.87,
-    "total_undervalued_score": 58.7,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 43.521407960429585,
-    "disparity_value_pct": -14.252244880463472,
-    "metrics": {
-      "forward_per": 21.274477,
-      "trailing_per": 33.510582,
-      "pbr": 1169.3683,
-      "reported_eps_ttm": 40.64,
-      "target_mean_price": 2070.5098,
-      "target_upside_pct": 52.034321001531026,
-      "recommendation_key": "strong_buy",
-      "beta": 1.333,
-      "market_cap": 524888834048
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "TSM": {
-    "ticker": "TSM",
-    "market": "us",
-    "company_name": "Taiwan Semiconductor Manufacturing Company Limited",
-    "current_price": 375.485,
-    "total_undervalued_score": 44.4,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 48.56898649682927,
-    "disparity_value_pct": -9.401707772114776,
-    "metrics": {
-      "forward_per": 16.035889,
-      "trailing_per": 24.334736,
-      "pbr": 72.12377,
-      "reported_eps_ttm": 15.43,
-      "target_mean_price": 590.09296,
-      "target_upside_pct": 57.15487516697967,
-      "recommendation_key": "strong_buy",
-      "beta": 1.233,
-      "market_cap": 1947442741248
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "LUNR": {
-    "ticker": "LUNR",
-    "market": "us",
-    "company_name": "Intuitive Machines, Inc.",
-    "current_price": 11.4202,
-    "total_undervalued_score": 55.0,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 52.83182504421158,
-    "disparity_value_pct": -6.712980771768196,
-    "metrics": {
-      "forward_per": -64.641426,
-      "trailing_per": null,
-      "pbr": 8.625529,
-      "reported_eps_ttm": -0.93,
-      "target_mean_price": 24.27273,
-      "target_upside_pct": 112.54206809482596,
-      "recommendation_key": "strong_buy",
-      "beta": 1.907,
-      "market_cap": 2025881984
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "KORU": {
-    "ticker": "KORU",
-    "market": "us",
-    "company_name": "Direxion Daily South Korea Bull 3X Shares",
-    "current_price": 8.769800186157227,
-    "total_undervalued_score": 55.3,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 51.09946770114626,
-    "disparity_value_pct": -34.762247484306485,
-    "metrics": {
-      "forward_per": null,
-      "trailing_per": 7.1394057,
-      "pbr": null,
-      "reported_eps_ttm": null,
-      "target_mean_price": null,
-      "target_upside_pct": null,
-      "recommendation_key": "N/A",
-      "beta": null,
-      "market_cap": null
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "AAOI": {
-    "ticker": "AAOI",
-    "market": "us",
-    "company_name": "Applied Optoelectronics, Inc.",
-    "current_price": 44.04,
-    "total_undervalued_score": 67.7,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": true,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 40.65671493227591,
-    "disparity_value_pct": -42.46584300015258,
-    "metrics": {
-      "forward_per": 13.107143,
-      "trailing_per": null,
-      "pbr": 1.7661213,
-      "reported_eps_ttm": -0.38,
-      "target_mean_price": 109.0,
-      "target_upside_pct": 147.50226551782262,
-      "recommendation_key": "buy",
-      "beta": 3.991,
-      "market_cap": 3997577216
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "CRDO": {
-    "ticker": "CRDO",
-    "market": "us",
-    "company_name": "Credo Technology Group Holding Ltd",
-    "current_price": 112.4701,
-    "total_undervalued_score": 67.5,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": true,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 41.41462283371469,
-    "disparity_value_pct": -29.759453685267832,
-    "metrics": {
-      "forward_per": 11.332435,
-      "trailing_per": 35.367954,
-      "pbr": 7.103973,
-      "reported_eps_ttm": 3.18,
-      "target_mean_price": 213.098,
-      "target_upside_pct": 89.47080089441633,
-      "recommendation_key": "strong_buy",
-      "beta": 3.341,
-      "market_cap": 21138970624
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "ORCL": {
-    "ticker": "ORCL",
-    "market": "us",
-    "company_name": "Oracle Corporation",
-    "current_price": 108.22,
-    "total_undervalued_score": 68.1,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": true,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 42.26677576191267,
-    "disparity_value_pct": -16.533623391456743,
-    "metrics": {
-      "forward_per": 9.785863,
-      "trailing_per": 16.962383,
-      "pbr": 5.2934847,
-      "reported_eps_ttm": 6.38,
-      "target_mean_price": 236.184,
-      "target_upside_pct": 118.24431467001,
-      "recommendation_key": "strong_buy",
-      "beta": 1.778,
-      "market_cap": 337398366208
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "TER": {
-    "ticker": "TER",
-    "market": "us",
-    "company_name": "Teradyne, Inc.",
-    "current_price": 254.305,
-    "total_undervalued_score": 50.9,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 49.449093344921366,
-    "disparity_value_pct": -19.750072207387483,
-    "metrics": {
-      "forward_per": 20.912655,
-      "trailing_per": 29.23046,
-      "pbr": 10.767423,
-      "reported_eps_ttm": 8.7,
-      "target_mean_price": 394.0,
-      "target_upside_pct": 54.932074220941004,
-      "recommendation_key": "buy",
-      "beta": 1.747,
-      "market_cap": 39703302144
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "ALAB": {
-    "ticker": "ALAB",
-    "market": "us",
-    "company_name": "Astera Labs, Inc.",
-    "current_price": 213.75,
-    "total_undervalued_score": 59.5,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 46.43738167556542,
-    "disparity_value_pct": -22.33655220740962,
-    "metrics": {
-      "forward_per": 29.53425,
-      "trailing_per": 84.48617,
-      "pbr": 18.681173,
-      "reported_eps_ttm": 2.53,
-      "target_mean_price": 338.86795,
-      "target_upside_pct": 58.57180853496844,
-      "recommendation_key": "buy",
-      "beta": 3.86,
-      "market_cap": 37359669248
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "AMAT": {
-    "ticker": "AMAT",
-    "market": "us",
-    "company_name": "Applied Materials, Inc.",
-    "current_price": 343.1,
-    "total_undervalued_score": 66.1,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": true,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 46.06603841642874,
-    "disparity_value_pct": -17.151652594510146,
-    "metrics": {
-      "forward_per": 13.854421,
-      "trailing_per": 27.187006,
-      "pbr": 10.421919,
-      "reported_eps_ttm": 12.62,
-      "target_mean_price": 553.6,
-      "target_upside_pct": 61.35237253040885,
-      "recommendation_key": "strong_buy",
-      "beta": 1.673,
-      "market_cap": 272283287552
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "LRCX": {
-    "ticker": "LRCX",
-    "market": "us",
-    "company_name": "Lam Research Corporation",
-    "current_price": 209.27,
-    "total_undervalued_score": 59.8,
-    "total_overvalued_score": 0,
-    "is_undervalued": false,
-    "is_overvalued": false,
-    "ma_check": false,
-    "mdd_check": false,
-    "sigma_check": false,
-    "rsi_value": 46.51103967791543,
-    "disparity_value_pct": -19.286731249199253,
-    "metrics": {
-      "forward_per": 17.052084,
-      "trailing_per": 31.18778,
-      "pbr": 18.795582,
-      "reported_eps_ttm": 6.71,
-      "target_mean_price": 357.4,
-      "target_upside_pct": 70.78415095489743,
-      "recommendation_key": "strong_buy",
-      "beta": 2.01,
-      "market_cap": 261414010880
-    },
-    "updated_at": "2026-12-04 04:23 KST"
-  },
-  "KLAC": {
-    "ticker": "KLAC",
-    "market": "us",
-    "company_name": "KLA Corporation",
-    "current_price": 153.365,
+    "current_price": 63.615,
     "total_undervalued_score": 45.9,
     "total_overvalued_score": 0,
     "is_undervalued": false,
@@ -3677,161 +2412,863 @@
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 51.891941215122515,
-    "disparity_value_pct": -7.495304687271542,
+    "rsi_value": 47.780605463280516,
+    "disparity_value_pct": -9.726690027825846,
     "metrics": {
-      "forward_per": 21.633368,
-      "trailing_per": 33.412853,
-      "pbr": 30.642359,
-      "reported_eps_ttm": 4.59,
-      "target_mean_price": 215.0,
-      "target_upside_pct": 40.188434322837224,
+      "forward_per": -1525.9055,
+      "trailing_per": null,
+      "pbr": 23.141142,
+      "reported_eps_ttm": -1.06,
+      "target_mean_price": 89.55556,
+      "target_upside_pct": 40.77742299315837,
       "recommendation_key": "buy",
-      "beta": 1.497,
-      "market_cap": 199828848640
+      "beta": 3.613,
+      "market_cap": 12720521216
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
-  "DDOG": {
-    "ticker": "DDOG",
+  "WDC": {
+    "ticker": "WDC",
     "market": "us",
-    "company_name": "Datadog, Inc.",
-    "current_price": 195.495,
-    "total_undervalued_score": 46.8,
+    "company_name": "Western Digital Corporation",
+    "current_price": 330.47,
+    "total_undervalued_score": 46.3,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 51.49017280501932,
-    "disparity_value_pct": -14.721961488466295,
+    "rsi_value": 52.842868244473884,
+    "disparity_value_pct": -9.943413378053478,
     "metrics": {
-      "forward_per": 61.420403,
-      "trailing_per": 271.5208,
-      "pbr": 14.966697,
-      "reported_eps_ttm": 0.72,
-      "target_mean_price": 268.23645,
-      "target_upside_pct": 37.20885787342452,
+      "forward_per": 8.32477,
+      "trailing_per": 11.623636,
+      "pbr": 13.221044,
+      "reported_eps_ttm": 28.43,
+      "target_mean_price": 571.5,
+      "target_upside_pct": 72.94075373045219,
       "recommendation_key": "strong_buy",
-      "beta": 1.509,
-      "market_cap": 70582009856
+      "beta": 2.344,
+      "market_cap": 123698864128
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
-  "SNDK": {
-    "ticker": "SNDK",
+  "MU": {
+    "ticker": "MU",
     "market": "us",
-    "company_name": "Sandisk Corporation",
-    "current_price": 100.2467,
-    "total_undervalued_score": 62.8,
+    "company_name": "Micron Technology, Inc.",
+    "current_price": 753.17,
+    "total_undervalued_score": 47.7,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 33.408299990752155,
-    "disparity_value_pct": -42.51642165758393,
+    "rsi_value": 50.14108588152417,
+    "disparity_value_pct": -14.809860418031295,
     "metrics": {
-      "forward_per": 2.8254814,
-      "trailing_per": 6.3932843,
-      "pbr": 6.368509,
-      "reported_eps_ttm": 15.68,
-      "target_mean_price": 236.0,
-      "target_upside_pct": 135.4192290670865,
+      "forward_per": 3.6940572,
+      "trailing_per": 10.132786,
+      "pbr": 6.1558642,
+      "reported_eps_ttm": 74.33,
+      "target_mean_price": 1499.6888,
+      "target_upside_pct": 99.11691039589586,
       "recommendation_key": "strong_buy",
-      "beta": null,
-      "market_cap": 114112307200
+      "beta": 2.46,
+      "market_cap": 854798434304
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
-  "SIMO": {
-    "ticker": "SIMO",
+  "SOFI": {
+    "ticker": "SOFI",
     "market": "us",
-    "company_name": "Silicon Motion Technology Corporation",
-    "current_price": 169.31,
-    "total_undervalued_score": 50.4,
+    "company_name": "SoFi Technologies, Inc.",
+    "current_price": 13.44,
+    "total_undervalued_score": 67.8,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": true,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 39.78219034240562,
+    "disparity_value_pct": -13.416473361395798,
+    "metrics": {
+      "forward_per": 14.939807,
+      "trailing_per": 24.436363,
+      "pbr": 1.5428767,
+      "reported_eps_ttm": 0.55,
+      "target_mean_price": 20.51364,
+      "target_upside_pct": 52.63125476537375,
+      "recommendation_key": "hold",
+      "beta": 2.241,
+      "market_cap": 17442973696
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "SLDP": {
+    "ticker": "SLDP",
+    "market": "us",
+    "company_name": "Solid Power, Inc.",
+    "current_price": 1.8897,
+    "total_undervalued_score": 52.9,
+    "total_overvalued_score": 30,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 57.040320362628506,
+    "disparity_value_pct": -7.789300062761583,
+    "metrics": {
+      "forward_per": -4.153187,
+      "trailing_per": null,
+      "pbr": 0.90114456,
+      "reported_eps_ttm": -0.41,
+      "target_mean_price": 6.875,
+      "target_upside_pct": 263.8143514556219,
+      "recommendation_key": "none",
+      "beta": 1.977,
+      "market_cap": 433097216
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "ASTS": {
+    "ticker": "ASTS",
+    "market": "us",
+    "company_name": "AST SpaceMobile, Inc.",
+    "current_price": 30.64,
+    "total_undervalued_score": 61.3,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 48.49979286378725,
-    "disparity_value_pct": -21.389188620034737,
+    "rsi_value": 45.96420521462903,
+    "disparity_value_pct": -30.51576479535022,
     "metrics": {
-      "forward_per": 7.856423,
-      "trailing_per": 18.205376,
-      "pbr": 5.077066,
-      "reported_eps_ttm": 9.3,
-      "target_mean_price": 361.27274,
-      "target_upside_pct": 113.37944906352797,
-      "recommendation_key": "strong_buy",
-      "beta": 1.768,
-      "market_cap": 5741003264
+      "forward_per": -18.981892,
+      "trailing_per": null,
+      "pbr": 5.334262,
+      "reported_eps_ttm": -2.19,
+      "target_mean_price": 55.68333,
+      "target_upside_pct": 81.73410936428517,
+      "recommendation_key": "buy",
+      "beta": 2.847,
+      "market_cap": 12278305792
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
-  "MRVL": {
-    "ticker": "MRVL",
+  "PLTR": {
+    "ticker": "PLTR",
     "market": "us",
-    "company_name": "Marvell Technology, Inc.",
-    "current_price": 161.76,
-    "total_undervalued_score": 49.9,
+    "company_name": "Palantir Technologies Inc.",
+    "current_price": 183.15,
+    "total_undervalued_score": 11.1,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 48.70240568263089,
-    "disparity_value_pct": -23.207716954483725,
+    "rsi_value": 58.010396266423456,
+    "disparity_value_pct": 1.1102907241631321,
     "metrics": {
-      "forward_per": 21.876606,
-      "trailing_per": 53.210526,
-      "pbr": 7.6536546,
-      "reported_eps_ttm": 3.04,
-      "target_mean_price": 257.4929,
-      "target_upside_pct": 59.182065247361535,
-      "recommendation_key": "strong_buy",
-      "beta": 2.396,
-      "market_cap": 145580441600
+      "forward_per": 71.371506,
+      "trailing_per": 120.493416,
+      "pbr": 39.294144,
+      "reported_eps_ttm": 1.52,
+      "target_mean_price": 223.06032,
+      "target_upside_pct": 21.791060569771446,
+      "recommendation_key": "buy",
+      "beta": 1.61,
+      "market_cap": 441299468288
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
-  "CRCL": {
-    "ticker": "CRCL",
+  "META": {
+    "ticker": "META",
     "market": "us",
-    "company_name": "Circle Internet Group",
-    "current_price": 45.18,
+    "company_name": "Meta Platforms, Inc.",
+    "current_price": 628.18,
+    "total_undervalued_score": 64.7,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 49.39615838212092,
+    "disparity_value_pct": -6.025040623089373,
+    "metrics": {
+      "forward_per": 17.60833,
+      "trailing_per": 21.432276,
+      "pbr": 5.8946953,
+      "reported_eps_ttm": 29.31,
+      "target_mean_price": 844.2607,
+      "target_upside_pct": 34.3978970746595,
+      "recommendation_key": "strong_buy",
+      "beta": 1.279,
+      "market_cap": 1605779587072
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "ETH-USD": {
+    "ticker": "ETH-USD",
+    "market": "us",
+    "company_name": "Ethereum USD",
+    "current_price": 1562.6800537109375,
     "total_undervalued_score": 90,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": true,
-    "mdd_check": true,
+    "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 27.993385613524623,
-    "disparity_value_pct": -39.72959707722571,
+    "rsi_value": 23.85544219978715,
+    "disparity_value_pct": -26.65488381998803,
     "metrics": {
-      "forward_per": 31.98199,
-      "trailing_per": 26.115606,
-      "pbr": 2.9954252,
-      "reported_eps_ttm": 1.73,
-      "target_mean_price": 94.68385,
-      "target_upside_pct": 109.57027304214762,
-      "recommendation_key": "buy",
+      "forward_per": null,
+      "trailing_per": null,
+      "pbr": null,
+      "reported_eps_ttm": null,
+      "target_mean_price": null,
+      "target_upside_pct": null,
+      "recommendation_key": "N/A",
       "beta": null,
-      "market_cap": 11591069696
+      "market_cap": 191636471808
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
-  "MSTR": {
-    "ticker": "MSTR",
+  "ONDS": {
+    "ticker": "ONDS",
     "market": "us",
-    "company_name": "Strategy Inc",
-    "current_price": 69.69,
+    "company_name": "Ondas Inc.",
+    "current_price": 4.42,
+    "total_undervalued_score": 67.4,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": true,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 41.746830762802404,
+    "disparity_value_pct": -27.454761534540438,
+    "metrics": {
+      "forward_per": -28.516129,
+      "trailing_per": null,
+      "pbr": 1.1019696,
+      "reported_eps_ttm": -0.14,
+      "target_mean_price": 16.675,
+      "target_upside_pct": 277.26243692695937,
+      "recommendation_key": "strong_buy",
+      "beta": 3.082,
+      "market_cap": 2614529024
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "ARM": {
+    "ticker": "ARM",
+    "market": "us",
+    "company_name": "Arm Holdings plc",
+    "current_price": 178.49,
+    "total_undervalued_score": 60.3,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 45.60852037187649,
+    "disparity_value_pct": -22.811296463301222,
+    "metrics": {
+      "forward_per": 57.672302,
+      "trailing_per": 194.01088,
+      "pbr": 21.016132,
+      "reported_eps_ttm": 0.92,
+      "target_mean_price": 267.41953,
+      "target_upside_pct": 49.8232515939061,
+      "recommendation_key": "none",
+      "beta": 3.939,
+      "market_cap": 190984306688
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "PGY": {
+    "ticker": "PGY",
+    "market": "us",
+    "company_name": "Pagaya Technologies Ltd.",
+    "current_price": 14.89,
+    "total_undervalued_score": 59.0,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": true,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 41.11951068787798,
+    "disparity_value_pct": -16.466028015373347,
+    "metrics": {
+      "forward_per": 3.5864828,
+      "trailing_per": 8.863095,
+      "pbr": 2.007821,
+      "reported_eps_ttm": 1.68,
+      "target_mean_price": 29.4,
+      "target_upside_pct": 97.44794709278891,
+      "recommendation_key": "strong_buy",
+      "beta": 5.69,
+      "market_cap": 1251172224
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "MSFT": {
+    "ticker": "MSFT",
+    "market": "us",
+    "company_name": "Microsoft Corporation",
+    "current_price": 467.15,
+    "total_undervalued_score": 52.6,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": true,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 31.77843451319903,
+    "disparity_value_pct": -9.166799906040279,
+    "metrics": {
+      "forward_per": 19.30072,
+      "trailing_per": 24.381523,
+      "pbr": 7.3739953,
+      "reported_eps_ttm": 19.16,
+      "target_mean_price": 636.17645,
+      "target_upside_pct": 36.182480640462174,
+      "recommendation_key": "strong_buy",
+      "beta": 1.045,
+      "market_cap": 3469146587136
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "CIEN": {
+    "ticker": "CIEN",
+    "market": "us",
+    "company_name": "Ciena Corporation",
+    "current_price": 295.25,
+    "total_undervalued_score": 51.5,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 52.20197971677803,
+    "disparity_value_pct": -9.666569477282627,
+    "metrics": {
+      "forward_per": 24.888664,
+      "trailing_per": 62.552967,
+      "pbr": 13.705784,
+      "reported_eps_ttm": 4.72,
+      "target_mean_price": 489.74072,
+      "target_upside_pct": 65.87323285351397,
+      "recommendation_key": "buy",
+      "beta": 1.351,
+      "market_cap": 41868967936
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "APP": {
+    "ticker": "APP",
+    "market": "us",
+    "company_name": "AppLovin Corporation",
+    "current_price": 399.95,
+    "total_undervalued_score": 52.4,
+    "total_overvalued_score": 9.4,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 58.45913704511173,
+    "disparity_value_pct": 24.37796762368918,
+    "metrics": {
+      "forward_per": 19.095251,
+      "trailing_per": 26.93266,
+      "pbr": 40.171757,
+      "reported_eps_ttm": 14.85,
+      "target_mean_price": 462.10657,
+      "target_upside_pct": 15.541081609167156,
+      "recommendation_key": "buy",
+      "beta": 2.498,
+      "market_cap": 132512268288
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "CLS": {
+    "ticker": "CLS",
+    "market": "us",
+    "company_name": "Celestica Inc.",
+    "current_price": 232.0,
+    "total_undervalued_score": 58.3,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 47.34246046916082,
+    "disparity_value_pct": -20.323422609358765,
+    "metrics": {
+      "forward_per": 10.401894,
+      "trailing_per": 21.886791,
+      "pbr": 4.7079835,
+      "reported_eps_ttm": 10.6,
+      "target_mean_price": 454.30313,
+      "target_upside_pct": 95.82031465517242,
+      "recommendation_key": "strong_buy",
+      "beta": 1.345,
+      "market_cap": 29257938944
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "BTC-USD": {
+    "ticker": "BTC-USD",
+    "market": "us",
+    "company_name": "Bitcoin USD",
+    "current_price": 51230.69921875,
+    "total_undervalued_score": 110,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": true,
+    "mdd_check": false,
+    "sigma_check": true,
+    "rsi_value": 16.798037634444356,
+    "disparity_value_pct": -30.09150643049128,
+    "metrics": {
+      "forward_per": null,
+      "trailing_per": null,
+      "pbr": null,
+      "reported_eps_ttm": null,
+      "target_mean_price": null,
+      "target_upside_pct": null,
+      "recommendation_key": "N/A",
+      "beta": null,
+      "market_cap": 1032952020992
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "TSLA": {
+    "ticker": "TSLA",
+    "market": "us",
+    "company_name": "Tesla, Inc.",
+    "current_price": 425.07,
+    "total_undervalued_score": 13.5,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 62.783347367914914,
+    "disparity_value_pct": 12.111745567307231,
+    "metrics": {
+      "forward_per": 196.44789,
+      "trailing_per": 467.1099,
+      "pbr": 18.8184,
+      "reported_eps_ttm": 0.91,
+      "target_mean_price": 421.97684,
+      "target_upside_pct": -0.7276842098763934,
+      "recommendation_key": "buy",
+      "beta": 1.743,
+      "market_cap": 1680198860800
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "LLY": {
+    "ticker": "LLY",
+    "market": "us",
+    "company_name": "Eli Lilly and Company",
+    "current_price": 1389.65,
+    "total_undervalued_score": 12.4,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 54.118911631930125,
+    "disparity_value_pct": 8.689687286496884,
+    "metrics": {
+      "forward_per": 27.206657,
+      "trailing_per": 45.103863,
+      "pbr": 30.753315,
+      "reported_eps_ttm": 30.81,
+      "target_mean_price": 1482.6472,
+      "target_upside_pct": 6.692129237730147,
+      "recommendation_key": "buy",
+      "beta": 0.389,
+      "market_cap": 1237823782912
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "IONQ": {
+    "ticker": "IONQ",
+    "market": "us",
+    "company_name": "IonQ, Inc.",
+    "current_price": 34.51,
+    "total_undervalued_score": 41.3,
+    "total_overvalued_score": 30,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 61.76892155791041,
+    "disparity_value_pct": 2.038452404283464,
+    "metrics": {
+      "forward_per": -24.289133,
+      "trailing_per": 19.947975,
+      "pbr": 2.827993,
+      "reported_eps_ttm": 1.73,
+      "target_mean_price": 54.275,
+      "target_upside_pct": 57.250473590556915,
+      "recommendation_key": "none",
+      "beta": 3.409,
+      "market_cap": 15974052864
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "IREN": {
+    "ticker": "IREN",
+    "market": "us",
+    "company_name": "IREN Limited",
+    "current_price": 16.3,
+    "total_undervalued_score": 66.8,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": true,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 41.80948625177899,
+    "disparity_value_pct": -44.31586211257931,
+    "metrics": {
+      "forward_per": 60.370365,
+      "trailing_per": null,
+      "pbr": 1.2963257,
+      "reported_eps_ttm": -4.08,
+      "target_mean_price": 50.903,
+      "target_upside_pct": 212.28835817528275,
+      "recommendation_key": "buy",
+      "beta": 4.426,
+      "market_cap": 6917024768
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "LITE": {
+    "ticker": "LITE",
+    "market": "us",
+    "company_name": "Lumentum Holdings Inc.",
+    "current_price": 616.91,
+    "total_undervalued_score": 48.7,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 49.53130382478333,
+    "disparity_value_pct": -22.113166487909496,
+    "metrics": {
+      "forward_per": 15.423282,
+      "trailing_per": null,
+      "pbr": 12.2233,
+      "reported_eps_ttm": -89.62,
+      "target_mean_price": 1026.0327,
+      "target_upside_pct": 66.31806011662879,
+      "recommendation_key": "buy",
+      "beta": 1.645,
+      "market_cap": 55944425472
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "RKLB": {
+    "ticker": "RKLB",
+    "market": "us",
+    "company_name": "Rocket Lab Corporation",
+    "current_price": 60.33,
+    "total_undervalued_score": 46.3,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 56.249474368758435,
+    "disparity_value_pct": 0.07962612625429522,
+    "metrics": {
+      "forward_per": 842.8332,
+      "trailing_per": null,
+      "pbr": 6.645737,
+      "reported_eps_ttm": -0.4,
+      "target_mean_price": 90.31818,
+      "target_upside_pct": 49.706907440385635,
+      "recommendation_key": "buy",
+      "beta": 3.176,
+      "market_cap": 40600412160
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "GEV": {
+    "ticker": "GEV",
+    "market": "us",
+    "company_name": "GE Vernova Inc.",
+    "current_price": 847.86,
+    "total_undervalued_score": 39.5,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 55.63304148384058,
+    "disparity_value_pct": -3.5425341895755413,
+    "metrics": {
+      "forward_per": 32.736313,
+      "trailing_per": 22.259386,
+      "pbr": 19.7163,
+      "reported_eps_ttm": 38.09,
+      "target_mean_price": 1145.2821,
+      "target_upside_pct": 35.07915455228286,
+      "recommendation_key": "strong_buy",
+      "beta": 1.058,
+      "market_cap": 224409092096
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "PL": {
+    "ticker": "PL",
+    "market": "us",
+    "company_name": "Planet Labs PBC",
+    "current_price": 12.43,
+    "total_undervalued_score": 62.1,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 48.15604179442758,
+    "disparity_value_pct": -14.020889920158597,
+    "metrics": {
+      "forward_per": -9944.0,
+      "trailing_per": null,
+      "pbr": 8.009021,
+      "reported_eps_ttm": -1.1,
+      "target_mean_price": 29.22917,
+      "target_upside_pct": 135.15019535300524,
+      "recommendation_key": "buy",
+      "beta": 2.27,
+      "market_cap": 4522630656
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "COHR": {
+    "ticker": "COHR",
+    "market": "us",
+    "company_name": "Coherent Corp.",
+    "current_price": 271.175,
+    "total_undervalued_score": 30.2,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 60.70596402495073,
+    "disparity_value_pct": 6.498465041336021,
+    "metrics": {
+      "forward_per": 17.21594,
+      "trailing_per": 56.14389,
+      "pbr": 4.713382,
+      "reported_eps_ttm": 4.83,
+      "target_mean_price": 367.1185,
+      "target_upside_pct": 35.38066434072462,
+      "recommendation_key": "buy",
+      "beta": 2.234,
+      "market_cap": 53410267136
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "BE": {
+    "ticker": "BE",
+    "market": "us",
+    "company_name": "Bloom Energy Corporation",
+    "current_price": 228.445,
+    "total_undervalued_score": 35.1,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 59.06698053521487,
+    "disparity_value_pct": -0.3125529749126166,
+    "metrics": {
+      "forward_per": 42.66762,
+      "trailing_per": 129.7983,
+      "pbr": 34.930428,
+      "reported_eps_ttm": 1.76,
+      "target_mean_price": 278.73077,
+      "target_upside_pct": 22.012195961198483,
+      "recommendation_key": "buy",
+      "beta": 3.618,
+      "market_cap": 67541299200
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "NVDA": {
+    "ticker": "NVDA",
+    "market": "us",
+    "company_name": "NVIDIA Corporation",
+    "current_price": 149.2299,
+    "total_undervalued_score": 61.7,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": true,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 38.66013246390395,
+    "disparity_value_pct": -25.490976884627013,
+    "metrics": {
+      "forward_per": 8.986895,
+      "trailing_per": 16.02899,
+      "pbr": 13.490318,
+      "reported_eps_ttm": 9.31,
+      "target_mean_price": 239.10759,
+      "target_upside_pct": 60.22766436941118,
+      "recommendation_key": "buy",
+      "beta": 2.247,
+      "market_cap": 3603454492672
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "SOXL": {
+    "ticker": "SOXL",
+    "market": "us",
+    "company_name": "Direxion Daily Semiconductor Bull 3X Shares",
+    "current_price": 46.209999084472656,
+    "total_undervalued_score": 67.7,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": true,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 43.03163358932166,
+    "disparity_value_pct": -51.314163626319285,
+    "metrics": {
+      "forward_per": null,
+      "trailing_per": 17.40396,
+      "pbr": null,
+      "reported_eps_ttm": null,
+      "target_mean_price": null,
+      "target_upside_pct": null,
+      "recommendation_key": "N/A",
+      "beta": null,
+      "market_cap": null
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "AVGO": {
+    "ticker": "AVGO",
+    "market": "us",
+    "company_name": "Broadcom Inc.",
+    "current_price": 341.725,
+    "total_undervalued_score": 41.4,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 53.66897466925615,
+    "disparity_value_pct": 0.3377874192405539,
+    "metrics": {
+      "forward_per": 17.676176,
+      "trailing_per": 43.64304,
+      "pbr": 16.364573,
+      "reported_eps_ttm": 7.83,
+      "target_mean_price": 519.17426,
+      "target_upside_pct": 51.92750039566355,
+      "recommendation_key": "strong_buy",
+      "beta": 1.508,
+      "market_cap": 1631268765696
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "GOOGL": {
+    "ticker": "GOOGL",
+    "market": "us",
+    "company_name": "Alphabet Inc.",
+    "current_price": 290.98,
+    "total_undervalued_score": 50.5,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 48.606043423254285,
+    "disparity_value_pct": -8.463704897932956,
+    "metrics": {
+      "forward_per": 18.885988,
+      "trailing_per": 15.092323,
+      "pbr": 5.4240766,
+      "reported_eps_ttm": 19.28,
+      "target_mean_price": 394.38742,
+      "target_upside_pct": 35.53763320825861,
+      "recommendation_key": "strong_buy",
+      "beta": 1.226,
+      "market_cap": 3577308250112
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "AMD": {
+    "ticker": "AMD",
+    "market": "us",
+    "company_name": "Advanced Micro Devices, Inc.",
+    "current_price": 482.595,
+    "total_undervalued_score": 45.2,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 49.67110427673625,
+    "disparity_value_pct": -10.08589527528091,
+    "metrics": {
+      "forward_per": 27.40933,
+      "trailing_per": 103.11859,
+      "pbr": 11.572744,
+      "reported_eps_ttm": 4.68,
+      "target_mean_price": 646.82446,
+      "target_upside_pct": 34.030493138943754,
+      "recommendation_key": "strong_buy",
+      "beta": 2.542,
+      "market_cap": 798726356992
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "COIN": {
+    "ticker": "COIN",
+    "market": "us",
+    "company_name": "Coinbase Global, Inc.",
+    "current_price": 95.97,
     "total_undervalued_score": 110,
     "total_overvalued_score": 0,
     "is_undervalued": true,
@@ -3839,26 +3276,566 @@
     "ma_check": true,
     "mdd_check": true,
     "sigma_check": true,
-    "rsi_value": 26.91821604735901,
-    "disparity_value_pct": -46.71427615203996,
+    "rsi_value": 29.57893390712904,
+    "disparity_value_pct": -38.59020468729448,
     "metrics": {
-      "forward_per": 4.0423436,
+      "forward_per": 37.67829,
       "trailing_per": null,
-      "pbr": 0.5304299,
+      "pbr": 1.8226882,
+      "reported_eps_ttm": -2.77,
+      "target_mean_price": 187.74055,
+      "target_upside_pct": 95.58345054496642,
+      "recommendation_key": "buy",
+      "beta": 3.353,
+      "market_cap": 25409345536
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "TSEM": {
+    "ticker": "TSEM",
+    "market": "us",
+    "company_name": "Tower Semiconductor Ltd.",
+    "current_price": 143.5,
+    "total_undervalued_score": 58.4,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 47.374957234417856,
+    "disparity_value_pct": -22.324106187467496,
+    "metrics": {
+      "forward_per": 20.488234,
+      "trailing_per": 46.14148,
+      "pbr": 5.0690594,
+      "reported_eps_ttm": 3.11,
+      "target_mean_price": 267.3122,
+      "target_upside_pct": 86.28027874564461,
+      "recommendation_key": "strong_buy",
+      "beta": 0.964,
+      "market_cap": 16289784832
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "QCOM": {
+    "ticker": "QCOM",
+    "market": "us",
+    "company_name": "QUALCOMM Incorporated",
+    "current_price": 166.05,
+    "total_undervalued_score": 62.9,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": true,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 47.36535903408575,
+    "disparity_value_pct": -5.80219887029002,
+    "metrics": {
+      "forward_per": 13.631103,
+      "trailing_per": 13.401937,
+      "pbr": 5.855284,
+      "reported_eps_ttm": 12.39,
+      "target_mean_price": 185.25,
+      "target_upside_pct": 11.562780244127756,
+      "recommendation_key": "hold",
+      "beta": 1.762,
+      "market_cap": 177673502720
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "ASML": {
+    "ticker": "ASML",
+    "market": "us",
+    "company_name": "ASML Holding N.V.",
+    "current_price": 1359.949,
+    "total_undervalued_score": 58.8,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 43.33221476575441,
+    "disparity_value_pct": -14.371471093997123,
+    "metrics": {
+      "forward_per": 21.45054,
+      "trailing_per": 33.46331,
+      "pbr": 1167.7188,
+      "reported_eps_ttm": 40.64,
+      "target_mean_price": 2070.734,
+      "target_upside_pct": 52.265565742625554,
+      "recommendation_key": "strong_buy",
+      "beta": 1.333,
+      "market_cap": 524148441088
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "TSM": {
+    "ticker": "TSM",
+    "market": "us",
+    "company_name": "Taiwan Semiconductor Manufacturing Company Limited",
+    "current_price": 374.7625,
+    "total_undervalued_score": 44.6,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 48.366869453811766,
+    "disparity_value_pct": -9.573407813088775,
+    "metrics": {
+      "forward_per": 16.005033,
+      "trailing_per": 24.287914,
+      "pbr": 71.985,
+      "reported_eps_ttm": 15.43,
+      "target_mean_price": 590.09296,
+      "target_upside_pct": 57.457840840284746,
+      "recommendation_key": "strong_buy",
+      "beta": 1.233,
+      "market_cap": 1943695654912
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "LUNR": {
+    "ticker": "LUNR",
+    "market": "us",
+    "company_name": "Intuitive Machines, Inc.",
+    "current_price": 11.385,
+    "total_undervalued_score": 55.0,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 52.64132214455986,
+    "disparity_value_pct": -6.9960584192592545,
+    "metrics": {
+      "forward_per": -64.442184,
+      "trailing_per": null,
+      "pbr": 8.598943,
+      "reported_eps_ttm": -0.93,
+      "target_mean_price": 24.27273,
+      "target_upside_pct": 113.19920520005044,
+      "recommendation_key": "strong_buy",
+      "beta": 1.907,
+      "market_cap": 2019637632
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "KORU": {
+    "ticker": "KORU",
+    "market": "us",
+    "company_name": "Direxion Daily South Korea Bull 3X Shares",
+    "current_price": 8.699999809265137,
+    "total_undervalued_score": 55.3,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 50.812419356102296,
+    "disparity_value_pct": -35.275884980778386,
+    "metrics": {
+      "forward_per": null,
+      "trailing_per": 7.082582,
+      "pbr": null,
+      "reported_eps_ttm": null,
+      "target_mean_price": null,
+      "target_upside_pct": null,
+      "recommendation_key": "N/A",
+      "beta": null,
+      "market_cap": null
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "AAOI": {
+    "ticker": "AAOI",
+    "market": "us",
+    "company_name": "Applied Optoelectronics, Inc.",
+    "current_price": 43.915,
+    "total_undervalued_score": 67.7,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": true,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 40.49693631258501,
+    "disparity_value_pct": -42.62758236035313,
+    "metrics": {
+      "forward_per": 13.0699415,
+      "trailing_per": null,
+      "pbr": 1.7611084,
+      "reported_eps_ttm": -0.38,
+      "target_mean_price": 109.0,
+      "target_upside_pct": 148.20675789046857,
+      "recommendation_key": "buy",
+      "beta": 3.991,
+      "market_cap": 3986230784
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "CRDO": {
+    "ticker": "CRDO",
+    "market": "us",
+    "company_name": "Credo Technology Group Holding Ltd",
+    "current_price": 112.17,
+    "total_undervalued_score": 67.6,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": true,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 41.303788100237895,
+    "disparity_value_pct": -29.944685741855736,
+    "metrics": {
+      "forward_per": 11.3021965,
+      "trailing_per": 35.273582,
+      "pbr": 7.0850177,
+      "reported_eps_ttm": 3.18,
+      "target_mean_price": 213.098,
+      "target_upside_pct": 89.97771550200221,
+      "recommendation_key": "strong_buy",
+      "beta": 3.341,
+      "market_cap": 21082566656
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "ORCL": {
+    "ticker": "ORCL",
+    "market": "us",
+    "company_name": "Oracle Corporation",
+    "current_price": 107.625,
+    "total_undervalued_score": 68.2,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": true,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 41.682652692658266,
+    "disparity_value_pct": -16.98617726713316,
+    "metrics": {
+      "forward_per": 9.7320595,
+      "trailing_per": 16.869122,
+      "pbr": 5.2643805,
+      "reported_eps_ttm": 6.38,
+      "target_mean_price": 236.184,
+      "target_upside_pct": 119.45087108013936,
+      "recommendation_key": "strong_buy",
+      "beta": 1.778,
+      "market_cap": 335543336960
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "TER": {
+    "ticker": "TER",
+    "market": "us",
+    "company_name": "Teradyne, Inc.",
+    "current_price": 253.62,
+    "total_undervalued_score": 57.0,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 49.22371068172773,
+    "disparity_value_pct": -19.96288815142675,
+    "metrics": {
+      "forward_per": 21.068127,
+      "trailing_per": 29.151724,
+      "pbr": 10.73842,
+      "reported_eps_ttm": 8.7,
+      "target_mean_price": 394.0,
+      "target_upside_pct": 55.41793559913305,
+      "recommendation_key": "buy",
+      "beta": 1.747,
+      "market_cap": 39596359680
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "ALAB": {
+    "ticker": "ALAB",
+    "market": "us",
+    "company_name": "Astera Labs, Inc.",
+    "current_price": 213.445,
+    "total_undervalued_score": 59.5,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 46.370077335854596,
+    "disparity_value_pct": -22.44617270024665,
+    "metrics": {
+      "forward_per": 29.49211,
+      "trailing_per": 84.365616,
+      "pbr": 18.654518,
+      "reported_eps_ttm": 2.53,
+      "target_mean_price": 338.86795,
+      "target_upside_pct": 58.761244522935264,
+      "recommendation_key": "buy",
+      "beta": 3.86,
+      "market_cap": 37306363904
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "AMAT": {
+    "ticker": "AMAT",
+    "market": "us",
+    "company_name": "Applied Materials, Inc.",
+    "current_price": 342.045,
+    "total_undervalued_score": 66.2,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": true,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 45.81192930358998,
+    "disparity_value_pct": -17.40289649270631,
+    "metrics": {
+      "forward_per": 13.811819,
+      "trailing_per": 27.103409,
+      "pbr": 10.389873,
+      "reported_eps_ttm": 12.62,
+      "target_mean_price": 553.6,
+      "target_upside_pct": 61.85004261638271,
+      "recommendation_key": "strong_buy",
+      "beta": 1.673,
+      "market_cap": 271446048768
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "LRCX": {
+    "ticker": "LRCX",
+    "market": "us",
+    "company_name": "Lam Research Corporation",
+    "current_price": 208.785,
+    "total_undervalued_score": 59.9,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 46.330578479663814,
+    "disparity_value_pct": -19.47128010636575,
+    "metrics": {
+      "forward_per": 17.012566,
+      "trailing_per": 31.1155,
+      "pbr": 18.752022,
+      "reported_eps_ttm": 6.71,
+      "target_mean_price": 357.4,
+      "target_upside_pct": 71.18087684995045,
+      "recommendation_key": "strong_buy",
+      "beta": 2.01,
+      "market_cap": 260808163328
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "KLAC": {
+    "ticker": "KLAC",
+    "market": "us",
+    "company_name": "KLA Corporation",
+    "current_price": 152.9889,
+    "total_undervalued_score": 46.0,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 51.69682611295349,
+    "disparity_value_pct": -7.718666760083637,
+    "metrics": {
+      "forward_per": 21.580317,
+      "trailing_per": 38.343082,
+      "pbr": 30.567213,
+      "reported_eps_ttm": 3.99,
+      "target_mean_price": 215.0,
+      "target_upside_pct": 40.53306505173752,
+      "recommendation_key": "buy",
+      "beta": 1.497,
+      "market_cap": 199338803200
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "DDOG": {
+    "ticker": "DDOG",
+    "market": "us",
+    "company_name": "Datadog, Inc.",
+    "current_price": 194.38,
+    "total_undervalued_score": 47.1,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 50.96237973210716,
+    "disparity_value_pct": -15.201406561836118,
+    "metrics": {
+      "forward_per": 60.959396,
+      "trailing_per": 269.97223,
+      "pbr": 14.881335,
+      "reported_eps_ttm": 0.72,
+      "target_mean_price": 268.23645,
+      "target_upside_pct": 38.00301319052753,
+      "recommendation_key": "strong_buy",
+      "beta": 1.509,
+      "market_cap": 70179454976
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "SNDK": {
+    "ticker": "SNDK",
+    "market": "us",
+    "company_name": "Sandisk Corporation",
+    "current_price": 99.71,
+    "total_undervalued_score": 59.2,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 43.98067004851451,
+    "disparity_value_pct": -37.17884464347602,
+    "metrics": {
+      "forward_per": 2.8103545,
+      "trailing_per": 6.359056,
+      "pbr": 6.334413,
+      "reported_eps_ttm": 15.68,
+      "target_mean_price": 236.0,
+      "target_upside_pct": 136.69658922062655,
+      "recommendation_key": "strong_buy",
+      "beta": null,
+      "market_cap": 113501372416
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "SIMO": {
+    "ticker": "SIMO",
+    "market": "us",
+    "company_name": "Silicon Motion Technology Corporation",
+    "current_price": 168.615,
+    "total_undervalued_score": 50.5,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 48.26592399008913,
+    "disparity_value_pct": -21.707667218212045,
+    "metrics": {
+      "forward_per": 7.8241735,
+      "trailing_per": 16.645113,
+      "pbr": 5.0562253,
+      "reported_eps_ttm": 10.13,
+      "target_mean_price": 361.27274,
+      "target_upside_pct": 114.25894981490636,
+      "recommendation_key": "strong_buy",
+      "beta": 1.768,
+      "market_cap": 5717437440
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "MRVL": {
+    "ticker": "MRVL",
+    "market": "us",
+    "company_name": "Marvell Technology, Inc.",
+    "current_price": 161.36,
+    "total_undervalued_score": 49.9,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": false,
+    "mdd_check": false,
+    "sigma_check": false,
+    "rsi_value": 48.538331871956856,
+    "disparity_value_pct": -23.39518444927309,
+    "metrics": {
+      "forward_per": 18.435202,
+      "trailing_per": 50.1118,
+      "pbr": 9.55528,
+      "reported_eps_ttm": 3.22,
+      "target_mean_price": 257.4929,
+      "target_upside_pct": 59.57666027889278,
+      "recommendation_key": "strong_buy",
+      "beta": 2.396,
+      "market_cap": 145220452352
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "CRCL": {
+    "ticker": "CRCL",
+    "market": "us",
+    "company_name": "Circle Internet Group",
+    "current_price": 45.145,
+    "total_undervalued_score": 90,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": true,
+    "mdd_check": true,
+    "sigma_check": false,
+    "rsi_value": 27.965332868241376,
+    "disparity_value_pct": -39.775818651738746,
+    "metrics": {
+      "forward_per": 31.854843,
+      "trailing_per": 27.195784,
+      "pbr": 2.9931047,
+      "reported_eps_ttm": 1.66,
+      "target_mean_price": 94.68385,
+      "target_upside_pct": 109.7327479010293,
+      "recommendation_key": "buy",
+      "beta": null,
+      "market_cap": 11582090240
+    },
+    "updated_at": "2026-12-04 04:33 KST"
+  },
+  "MSTR": {
+    "ticker": "MSTR",
+    "market": "us",
+    "company_name": "Strategy Inc",
+    "current_price": 69.625,
+    "total_undervalued_score": 110,
+    "total_overvalued_score": 0,
+    "is_undervalued": false,
+    "is_overvalued": false,
+    "ma_check": true,
+    "mdd_check": false,
+    "sigma_check": true,
+    "rsi_value": 26.888149492411273,
+    "disparity_value_pct": -46.76339919953381,
+    "metrics": {
+      "forward_per": 4.0385733,
+      "trailing_per": null,
+      "pbr": 0.5299351,
       "reported_eps_ttm": -52.33,
       "target_mean_price": 222.375,
-      "target_upside_pct": 219.0001476409892,
+      "target_upside_pct": 219.38958707360862,
       "recommendation_key": "strong_buy",
       "beta": 3.611,
-      "market_cap": 29667940352
+      "market_cap": 29640267776
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "SPCX": {
     "ticker": "SPCX",
     "market": "us",
     "company_name": "Space Exploration Technologies Corp.",
-    "current_price": 139.465,
+    "current_price": 139.42,
     "total_undervalued_score": 39.9,
     "total_overvalued_score": 0,
     "is_undervalued": false,
@@ -3866,134 +3843,134 @@
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 50.80415674389547,
-    "disparity_value_pct": -4.475864001580588,
+    "rsi_value": 50.763220958219144,
+    "disparity_value_pct": -4.506195440865923,
     "metrics": {
-      "forward_per": 47.865116,
-      "trailing_per": 581.25,
-      "pbr": 10.715932,
-      "reported_eps_ttm": 0.24,
+      "forward_per": 50.839977,
+      "trailing_per": 606.1739,
+      "pbr": 10.709786,
+      "reported_eps_ttm": 0.23,
       "target_mean_price": 255.19263,
-      "target_upside_pct": 82.97969863472319,
+      "target_upside_pct": 83.03875581088776,
       "recommendation_key": "buy",
       "beta": null,
-      "market_cap": 1894558466048
+      "market_cap": 1893472010240
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "FTNT": {
     "ticker": "FTNT",
     "market": "us",
     "company_name": "Fortinet, Inc.",
-    "current_price": 165.57,
-    "total_undervalued_score": 15.4,
+    "current_price": 165.37,
+    "total_undervalued_score": 15.5,
     "total_overvalued_score": 30,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 67.80691542665502,
-    "disparity_value_pct": 4.241014493708017,
+    "rsi_value": 67.7132698626275,
+    "disparity_value_pct": 4.117281906597303,
     "metrics": {
-      "forward_per": 42.438396,
-      "trailing_per": 54.107845,
-      "pbr": 54.125534,
+      "forward_per": 42.387127,
+      "trailing_per": 54.042484,
+      "pbr": 54.06015,
       "reported_eps_ttm": 3.06,
       "target_mean_price": 144.68297,
-      "target_upside_pct": -12.615230053905716,
+      "target_upside_pct": -12.509539655321312,
       "recommendation_key": "none",
       "beta": 1.04,
-      "market_cap": 121645899776
+      "market_cap": 121498951680
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "AMZN": {
     "ticker": "AMZN",
     "market": "us",
     "company_name": "Amazon.com, Inc.",
-    "current_price": 258.58,
-    "total_undervalued_score": 24.2,
+    "current_price": 258.3801,
+    "total_undervalued_score": 24.4,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 50.89204158005971,
-    "disparity_value_pct": 1.3458960105386497,
+    "rsi_value": 50.76071981170275,
+    "disparity_value_pct": 1.2688049887644048,
     "metrics": {
-      "forward_per": 23.66631,
-      "trailing_per": 20.9038,
-      "pbr": 4.5559134,
+      "forward_per": 23.648014,
+      "trailing_per": 20.88764,
+      "pbr": 4.5523915,
       "reported_eps_ttm": 12.37,
       "target_mean_price": 326.34033,
-      "target_upside_pct": 26.209661119282334,
+      "target_upside_pct": 26.30242596159331,
       "recommendation_key": "strong_buy",
       "beta": 1.503,
-      "market_cap": 2796060934144
+      "market_cap": 2793899556864
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "SNOW": {
     "ticker": "SNOW",
     "market": "us",
     "company_name": "Snowflake Inc.",
-    "current_price": 292.19,
-    "total_undervalued_score": 33.3,
+    "current_price": 289.45,
+    "total_undervalued_score": 33.9,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 50.11865063092958,
-    "disparity_value_pct": -7.058928677037313,
+    "rsi_value": 48.92572987178323,
+    "disparity_value_pct": -7.916762260750165,
     "metrics": {
-      "forward_per": 93.38336,
+      "forward_per": 92.50766,
       "trailing_per": null,
-      "pbr": 52.223415,
+      "pbr": 51.733696,
       "reported_eps_ttm": -2.96,
       "target_mean_price": 427.935,
-      "target_upside_pct": 46.42270091730244,
+      "target_upside_pct": 47.84418101662278,
       "recommendation_key": "strong_buy",
       "beta": 1.322,
-      "market_cap": 103084630016
+      "market_cap": 102117965824
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "OKTA": {
     "ticker": "OKTA",
     "market": "us",
     "company_name": "Okta, Inc.",
-    "current_price": 236.05,
-    "total_undervalued_score": 0.0,
-    "total_overvalued_score": 32.8,
+    "current_price": 235.2,
+    "total_undervalued_score": 0,
+    "total_overvalued_score": 32.4,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 64.89241654482854,
-    "disparity_value_pct": 17.798385290390726,
+    "rsi_value": 64.65536407901703,
+    "disparity_value_pct": 17.382500003398317,
     "metrics": {
-      "forward_per": 53.914234,
-      "trailing_per": 142.1988,
-      "pbr": 5.9179683,
+      "forward_per": 53.682697,
+      "trailing_per": 141.68675,
+      "pbr": 5.896658,
       "reported_eps_ttm": 1.66,
       "target_mean_price": 224.82881,
-      "target_upside_pct": -4.753735609695112,
+      "target_upside_pct": -4.409518317521259,
       "recommendation_key": "buy",
       "beta": 0.702,
-      "market_cap": 41300426752
+      "market_cap": 41151705088
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "DG": {
     "ticker": "DG",
     "market": "us",
     "company_name": "Dollar General Corporation",
-    "current_price": 132.18,
+    "current_price": 132.09,
     "total_undervalued_score": 29.7,
     "total_overvalued_score": 0,
     "is_undervalued": false,
@@ -4001,53 +3978,53 @@
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 46.6817365348031,
-    "disparity_value_pct": 1.8560858342927977,
+    "rsi_value": 46.54577362288507,
+    "disparity_value_pct": 1.7879095725117145,
     "metrics": {
-      "forward_per": 15.884155,
-      "trailing_per": 17.166233,
-      "pbr": 3.1394436,
+      "forward_per": 15.87334,
+      "trailing_per": 17.154545,
+      "pbr": 3.137306,
       "reported_eps_ttm": 7.7,
       "target_mean_price": 143.9,
-      "target_upside_pct": 8.866702960837856,
+      "target_upside_pct": 8.940876667070984,
       "recommendation_key": "buy",
       "beta": 0.191,
-      "market_cap": 29161125888
+      "market_cap": 29141270528
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "UNH": {
     "ticker": "UNH",
     "market": "us",
     "company_name": "UnitedHealth Group Incorporated",
-    "current_price": 361.4975,
-    "total_undervalued_score": 49.1,
+    "current_price": 360.98,
+    "total_undervalued_score": 49.3,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 44.40343473413511,
-    "disparity_value_pct": -5.714167593831753,
+    "rsi_value": 44.11839858532511,
+    "disparity_value_pct": -5.84702403606715,
     "metrics": {
-      "forward_per": 15.404596,
-      "trailing_per": 20.633419,
-      "pbr": 3.3018897,
+      "forward_per": 15.3825445,
+      "trailing_per": 20.603882,
+      "pbr": 3.297163,
       "reported_eps_ttm": 17.52,
       "target_mean_price": 473.69345,
-      "target_upside_pct": 31.0364395878621,
+      "target_upside_pct": 31.224288210778738,
       "recommendation_key": "buy",
       "beta": 0.52,
-      "market_cap": 323909910528
+      "market_cap": 323446243328
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "ACN": {
     "ticker": "ACN",
     "market": "us",
     "company_name": "Accenture plc",
-    "current_price": 247.71,
+    "current_price": 247.46,
     "total_undervalued_score": 10.0,
     "total_overvalued_score": 0,
     "is_undervalued": false,
@@ -4055,134 +4032,134 @@
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 56.398183465550105,
-    "disparity_value_pct": 11.469361250104626,
+    "rsi_value": 56.27695707205592,
+    "disparity_value_pct": 11.358949367838878,
     "metrics": {
-      "forward_per": 15.601206,
-      "trailing_per": 18.499626,
-      "pbr": 4.6731567,
+      "forward_per": 15.58546,
+      "trailing_per": 18.480955,
+      "pbr": 4.6684403,
       "reported_eps_ttm": 13.39,
       "target_mean_price": 239.1636,
-      "target_upside_pct": -3.450166114499865,
+      "target_upside_pct": -3.3526252682358266,
       "recommendation_key": "buy",
       "beta": 1.004,
-      "market_cap": 146331582464
+      "market_cap": 146183897088
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "KO": {
     "ticker": "KO",
     "market": "us",
     "company_name": "The Coca-Cola Company",
-    "current_price": 94.975,
-    "total_undervalued_score": 33.3,
+    "current_price": 94.95,
+    "total_undervalued_score": 33.4,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 47.95184551738162,
-    "disparity_value_pct": 2.9646258980430495,
+    "rsi_value": 47.84858927634748,
+    "disparity_value_pct": 2.9379878293815276,
     "metrics": {
-      "forward_per": 26.877384,
-      "trailing_per": 28.016222,
-      "pbr": 10.933002,
+      "forward_per": 26.87031,
+      "trailing_per": 28.008848,
+      "pbr": 10.930125,
       "reported_eps_ttm": 3.39,
       "target_mean_price": 99.84,
-      "target_upside_pct": 5.122402320653399,
+      "target_upside_pct": 5.1500823685369745,
       "recommendation_key": "buy",
       "beta": 0.269,
-      "market_cap": 408573181952
+      "market_cap": 408465604608
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "AAPL": {
     "ticker": "AAPL",
     "market": "us",
     "company_name": "Apple Inc.",
-    "current_price": 345.99,
-    "total_undervalued_score": 22.6,
+    "current_price": 346.63,
+    "total_undervalued_score": 22.1,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 47.04414216306242,
-    "disparity_value_pct": 0.9276272193466273,
+    "rsi_value": 47.636960493582905,
+    "disparity_value_pct": 1.1111733700617688,
     "metrics": {
-      "forward_per": 32.724754,
-      "trailing_per": 38.528954,
-      "pbr": 44.858032,
+      "forward_per": 32.78529,
+      "trailing_per": 38.600224,
+      "pbr": 44.94101,
       "reported_eps_ttm": 8.98,
       "target_mean_price": 347.35843,
-      "target_upside_pct": 0.39551426464621475,
+      "target_upside_pct": 0.21014485385757706,
       "recommendation_key": "buy",
       "beta": 1.089,
-      "market_cap": 5027989553152
+      "market_cap": 5037290422272
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "TXN": {
     "ticker": "TXN",
     "market": "us",
     "company_name": "Texas Instruments Incorporated",
-    "current_price": 293.25,
-    "total_undervalued_score": 19.8,
+    "current_price": 292.41,
+    "total_undervalued_score": 26.2,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 51.961570265041544,
-    "disparity_value_pct": 2.8598487796895444,
+    "rsi_value": 51.677960223658346,
+    "disparity_value_pct": 2.570248680877074,
     "metrics": {
-      "forward_per": 24.934296,
-      "trailing_per": 38.03502,
-      "pbr": 13.970939,
+      "forward_per": 24.862873,
+      "trailing_per": 37.92607,
+      "pbr": 13.93092,
       "reported_eps_ttm": 7.71,
       "target_mean_price": 342.2414,
-      "target_upside_pct": 16.706359761295822,
+      "target_upside_pct": 17.041618177835204,
       "recommendation_key": "buy",
       "beta": 1.388,
-      "market_cap": 267963138048
+      "market_cap": 267195580416
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "NEE": {
     "ticker": "NEE",
     "market": "us",
     "company_name": "NextEra Energy, Inc.",
-    "current_price": 87.645,
-    "total_undervalued_score": 18.3,
+    "current_price": 87.605,
+    "total_undervalued_score": 18.4,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 66.33036488907969,
-    "disparity_value_pct": 7.385607035701058,
+    "rsi_value": 66.19572977171606,
+    "disparity_value_pct": 7.337474297414892,
     "metrics": {
-      "forward_per": 20.057808,
-      "trailing_per": 15.791891,
-      "pbr": 2.9890525,
+      "forward_per": 20.014807,
+      "trailing_per": 15.784685,
+      "pbr": 2.9876885,
       "reported_eps_ttm": 5.55,
       "target_mean_price": 94.31053,
-      "target_upside_pct": 7.605149879894375,
+      "target_upside_pct": 7.654273598673049,
       "recommendation_key": "buy",
       "beta": 0.6,
-      "market_cap": 183818387456
+      "market_cap": 183734501376
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "XEL": {
     "ticker": "XEL",
     "market": "us",
     "company_name": "Xcel Energy Inc.",
-    "current_price": 82.375,
+    "current_price": 82.385,
     "total_undervalued_score": 4.2,
     "total_overvalued_score": 0,
     "is_undervalued": false,
@@ -4190,80 +4167,80 @@
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 65.77606269175931,
-    "disparity_value_pct": 7.579307148715819,
+    "rsi_value": 65.81816764587421,
+    "disparity_value_pct": 7.59213261524474,
     "metrics": {
-      "forward_per": 18.040756,
-      "trailing_per": 19.201632,
-      "pbr": 2.051579,
+      "forward_per": 18.042948,
+      "trailing_per": 19.203964,
+      "pbr": 2.0518281,
       "reported_eps_ttm": 4.29,
       "target_mean_price": 90.86842,
-      "target_upside_pct": 10.310676783004553,
+      "target_upside_pct": 10.29728426751934,
       "recommendation_key": "strong_buy",
       "beta": 0.345,
-      "market_cap": 52874407936
+      "market_cap": 52880826368
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "NTAP": {
     "ticker": "NTAP",
     "market": "us",
     "company_name": "NetApp, Inc.",
-    "current_price": 174.51,
-    "total_undervalued_score": 49.7,
+    "current_price": 173.8301,
+    "total_undervalued_score": 50.1,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 46.66255855971978,
-    "disparity_value_pct": -11.608655348793329,
+    "rsi_value": 46.27802692084066,
+    "disparity_value_pct": -11.947978745803722,
     "metrics": {
-      "forward_per": 14.136534,
-      "trailing_per": 22.258928,
-      "pbr": 20.67899,
+      "forward_per": 14.081456,
+      "trailing_per": 22.172205,
+      "pbr": 20.598423,
       "reported_eps_ttm": 7.84,
       "target_mean_price": 205.2,
-      "target_upside_pct": 17.586388435741917,
+      "target_upside_pct": 18.04630372426435,
       "recommendation_key": "buy",
       "beta": 1.551,
-      "market_cap": 34107516928
+      "market_cap": 33974632448
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "GTLB": {
     "ticker": "GTLB",
     "market": "us",
     "company_name": "GitLab Inc.",
-    "current_price": 54.25,
-    "total_undervalued_score": 4.9,
+    "current_price": 54.385,
+    "total_undervalued_score": 4.7,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 67.66640826814366,
-    "disparity_value_pct": 8.183203661675265,
+    "rsi_value": 67.91718531463118,
+    "disparity_value_pct": 8.447549490271577,
     "metrics": {
-      "forward_per": 52.246353,
+      "forward_per": 54.97321,
       "trailing_per": null,
-      "pbr": 9.804808,
-      "reported_eps_ttm": -0.32,
+      "pbr": 9.336481,
+      "reported_eps_ttm": -0.37,
       "target_mean_price": 64.79167,
-      "target_upside_pct": 19.431649769585245,
+      "target_upside_pct": 19.13518801074666,
       "recommendation_key": "buy",
       "beta": 0.981,
-      "market_cap": 9082264576
+      "market_cap": 9104865280
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "NTRA": {
     "ticker": "NTRA",
     "market": "us",
     "company_name": "Natera, Inc.",
-    "current_price": 312.29,
+    "current_price": 312.59,
     "total_undervalued_score": 68.4,
     "total_overvalued_score": 0,
     "is_undervalued": false,
@@ -4271,27 +4248,27 @@
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 43.7337324089304,
-    "disparity_value_pct": -14.458107257321572,
+    "rsi_value": 43.832180430818035,
+    "disparity_value_pct": -14.37710445384769,
     "metrics": {
-      "forward_per": -900.85394,
+      "forward_per": -901.7193,
       "trailing_per": null,
-      "pbr": 24.111336,
+      "pbr": 24.134497,
       "reported_eps_ttm": -1.12,
       "target_mean_price": 408.72726,
-      "target_upside_pct": 30.880671432434237,
+      "target_upside_pct": 30.755067272911347,
       "recommendation_key": "strong_buy",
       "beta": 1.515,
-      "market_cap": 45283467264
+      "market_cap": 45326966784
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "ANT": {
     "ticker": "ANT",
     "market": "us",
-    "company_name": "Anthropic, PBC",
-    "current_price": 119.0,
-    "total_undervalued_score": 0,
+    "company_name": "Anthropic, PBC Class A Common Stock",
+    "current_price": 117.8999,
+    "total_undervalued_score": 0.0,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
@@ -4301,35 +4278,35 @@
     "rsi_value": null,
     "disparity_value_pct": null,
     "metrics": {
-      "forward_per": 238.55344,
+      "forward_per": 236.34813,
       "trailing_per": null,
-      "pbr": -1.7463533,
+      "pbr": -1.7302091,
       "reported_eps_ttm": -9.49,
       "target_mean_price": 131.09177,
-      "target_upside_pct": 10.1611512605042,
+      "target_upside_pct": 11.189040358818678,
       "recommendation_key": "buy",
       "beta": null,
-      "market_cap": 1590630416384
+      "market_cap": 1575925841920
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   },
   "TQQQ": {
     "ticker": "TQQQ",
     "market": "us",
     "company_name": "ProShares UltraPro QQQ",
-    "current_price": 53.459999084472656,
-    "total_undervalued_score": 53.3,
+    "current_price": 53.2599983215332,
+    "total_undervalued_score": 53.5,
     "total_overvalued_score": 0,
     "is_undervalued": false,
     "is_overvalued": false,
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 47.108993760345264,
-    "disparity_value_pct": -19.365504114597776,
+    "rsi_value": 46.83772194477699,
+    "disparity_value_pct": -19.663129056151085,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 24.536419,
+      "trailing_per": 24.444626,
       "pbr": null,
       "reported_eps_ttm": null,
       "target_mean_price": null,
@@ -4338,6 +4315,6 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-04 04:23 KST"
+    "updated_at": "2026-12-04 04:33 KST"
   }
 }
