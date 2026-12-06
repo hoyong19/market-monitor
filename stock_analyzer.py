@@ -811,8 +811,8 @@ def main_execution():
         'AMD', 'COIN', 'TSEM', 'QCOM', 'ASML', 'TSM', 'LUNR', 'KORU',
         'AAOI', 'CRDO', 'ORCL', 'TER', 'ALAB', 'AMAT', 'LRCX', 'KLAC',
         'DDOG', 'SNDK', 'SIMO', 'MRVL', 'CRCL', 'MSTR', 'SPCX', 'FTNT',
-        'AMZN', 'SNOW', 'OKTA', 'DG', 'UNH', 'ACN', 'KO', 'AAPL',
-        'TXN', 'NEE', 'XEL', 'NTAP', 'GTLB', 'NTRA', 'ANT', 'TQQQ'
+        'AMZN', 'SNOW', 'UNH', 'KO', 'AAPL',
+        'TXN', 'NEE', 'XEL', 'NTRA', 'ANT', 'TQQQ', 'NET', 'ANET'
     ]
 
     all_results_kr = run_analysis(stock_tickers_kr, "국내 주식")
