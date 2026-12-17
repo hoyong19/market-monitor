@@ -812,7 +812,7 @@ def main_execution():
         'AAOI', 'CRDO', 'ORCL', 'TER', 'ALAB', 'AMAT', 'LRCX', 'KLAC',
         'DDOG', 'SNDK', 'SIMO', 'MRVL', 'CRCL', 'MSTR', 'SPCX', 'FTNT',
         'AMZN', 'SNOW', 'UNH', 'KO', 'AAPL',
-        'TXN', 'NEE', 'XEL', 'NTRA', 'ANT', 'TQQQ', 'NET', 'ANET'
+        'TXN', 'NEE', 'XEL', 'NTRA', 'ANT', 'TQQQ', 'NET', 'ANET', 'WMT'
     ]
 
     all_results_kr = run_analysis(stock_tickers_kr, "국내 주식")
