@@ -1,14 +1,5 @@
 {
   "_macro": {
-    "us10y": {
-      "id": "us10y",
-      "price": 5.011,
-      "change": 0.001,
-      "changePct": 0.02,
-      "prevClose": 5.01,
-      "isYield": true,
-      "updated_at": "2026-12-23 08:50 KST"
-    },
     "us30y": {
       "id": "us30y",
       "price": 5.41,
@@ -16,7 +7,7 @@
       "changePct": 0.2,
       "prevClose": 5.399,
       "isYield": true,
-      "updated_at": "2026-12-23 08:50 KST"
+      "updated_at": "2026-12-23 09:00 KST"
     },
     "us05y": {
       "id": "us05y",
@@ -25,7 +16,7 @@
       "changePct": -0.02,
       "prevClose": 4.854,
       "isYield": true,
-      "updated_at": "2026-12-23 08:50 KST"
+      "updated_at": "2026-12-23 09:00 KST"
     },
     "us3m": {
       "id": "us3m",
@@ -34,7 +25,7 @@
       "changePct": 0.63,
       "prevClose": 4.303,
       "isYield": true,
-      "updated_at": "2026-12-23 08:50 KST"
+      "updated_at": "2026-12-23 09:00 KST"
     },
     "sp500": {
       "id": "sp500",
@@ -43,7 +34,7 @@
       "changePct": -0.42,
       "prevClose": 7349.16,
       "isYield": false,
-      "updated_at": "2026-12-23 08:50 KST"
+      "updated_at": "2026-12-23 09:00 KST"
     },
     "nasdaq": {
       "id": "nasdaq",
@@ -52,7 +43,7 @@
       "changePct": -1.08,
       "prevClose": 25017.28,
       "isYield": false,
-      "updated_at": "2026-12-23 08:50 KST"
+      "updated_at": "2026-12-23 09:00 KST"
     },
     "dow": {
       "id": "dow",
@@ -61,7 +52,7 @@
       "changePct": -0.04,
       "prevClose": 49799.83,
       "isYield": false,
-      "updated_at": "2026-12-23 08:50 KST"
+      "updated_at": "2026-12-23 09:00 KST"
     },
     "sox": {
       "id": "sox",
@@ -70,7 +61,7 @@
       "changePct": -4.57,
       "prevClose": 10125.62,
       "isYield": false,
-      "updated_at": "2026-12-23 08:50 KST"
+      "updated_at": "2026-12-23 09:00 KST"
     },
     "russell": {
       "id": "russell",
@@ -79,7 +70,7 @@
       "changePct": -0.7,
       "prevClose": 2695.66,
       "isYield": false,
-      "updated_at": "2026-12-23 08:50 KST"
+      "updated_at": "2026-12-23 09:00 KST"
     },
     "kospi": {
       "id": "kospi",
@@ -88,7 +79,7 @@
       "changePct": 2.72,
       "prevClose": 5150.48,
       "isYield": false,
-      "updated_at": "2026-12-23 08:50 KST"
+      "updated_at": "2026-12-23 09:00 KST"
     },
     "kosdaq": {
       "id": "kosdaq",
@@ -97,7 +88,7 @@
       "changePct": 1.64,
       "prevClose": 746.92,
       "isYield": false,
-      "updated_at": "2026-12-23 08:50 KST"
+      "updated_at": "2026-12-23 09:00 KST"
     },
     "kospi200": {
       "id": "kospi200",
@@ -106,16 +97,16 @@
       "changePct": 0.0,
       "prevClose": 792.02,
       "isYield": false,
-      "updated_at": "2026-12-23 08:50 KST"
+      "updated_at": "2026-12-23 09:00 KST"
     },
     "usdkrw": {
       "id": "usdkrw",
-      "price": 1336.84,
-      "change": -5.56,
-      "changePct": -0.41,
-      "prevClose": 1342.4,
+      "price": 1337.08,
+      "change": 5.57,
+      "changePct": 0.42,
+      "prevClose": 1331.51,
       "isYield": false,
-      "updated_at": "2026-12-23 08:50 KST"
+      "updated_at": "2026-12-23 09:00 KST"
     },
     "dxy": {
       "id": "dxy",
@@ -124,7 +115,7 @@
       "changePct": -0.03,
       "prevClose": 106.16,
       "isYield": false,
-      "updated_at": "2026-12-23 08:50 KST"
+      "updated_at": "2026-12-23 09:00 KST"
     },
     "vix": {
       "id": "vix",
@@ -133,51 +124,43 @@
       "changePct": 2.06,
       "prevClose": 17.0,
       "isYield": false,
-      "updated_at": "2026-12-23 08:50 KST"
+      "updated_at": "2026-12-23 09:00 KST"
     },
     "wti": {
       "id": "wti",
-      "price": 84.34,
-      "change": 2.4,
-      "changePct": 2.93,
+      "price": 84.33,
+      "change": 2.39,
+      "changePct": 2.92,
       "prevClose": 81.94,
       "isYield": false,
-      "updated_at": "2026-12-23 08:50 KST"
+      "updated_at": "2026-12-23 09:00 KST"
     },
     "gold": {
       "id": "gold",
-      "price": 3619.4,
-      "change": -16.5,
+      "price": 3619.5,
+      "change": -16.4,
       "changePct": -0.45,
       "prevClose": 3635.9,
       "isYield": false,
-      "updated_at": "2026-12-23 08:50 KST"
+      "updated_at": "2026-12-23 09:00 KST"
     },
     "btc": {
       "id": "btc",
-      "price": 47919.93,
-      "change": 2935.61,
-      "changePct": 6.53,
+      "price": 48022.78,
+      "change": 3038.46,
+      "changePct": 6.75,
       "prevClose": 44984.32,
       "isYield": false,
-      "updated_at": "2026-12-23 08:50 KST"
+      "updated_at": "2026-12-23 09:00 KST"
     },
     "eth": {
       "id": "eth",
-      "price": 1546.03,
-      "change": 60.36,
-      "changePct": 4.06,
+      "price": 1546.37,
+      "change": 60.7,
+      "changePct": 4.09,
       "prevClose": 1485.67,
       "isYield": false,
-      "updated_at": "2026-12-23 08:50 KST"
-    },
-    "us20y": {
-      "id": "us20y",
-      "price": 5.36,
-      "change": -0.01,
-      "changePct": -0.19,
-      "isYield": true,
-      "updated_at": "2026-12-23 08:50 KST"
+      "updated_at": "2026-12-23 09:00 KST"
     },
     "us02y": {
       "id": "us02y",
@@ -185,13 +168,7 @@
       "change": -0.001,
       "changePct": -0.02,
       "isYield": true,
-      "updated_at": "2026-12-23 08:50 KST"
-    },
-    "spread": {
-      "id": "spread",
-      "price": 0.288,
-      "isNormal": true,
-      "text": "+0.288 %p (정상화)"
+      "updated_at": "2026-12-23 09:01 KST"
     },
     "fear_greed": {
       "id": "fear_greed",
@@ -201,15 +178,15 @@
     },
     "crypto_fng": {
       "id": "crypto_fng",
-      "price": 12,
+      "price": 10,
       "change": 3,
       "rating": "Extreme Fear"
     }
   },
   "_meta": {
-    "updated_at": "2026-12-23 08:52 KST",
+    "updated_at": "2026-12-23 09:03 KST",
     "total_stocks": 157,
-    "total_macro": 24
+    "total_macro": 21
   },
   "_leverage_meter": {
     "stage": "평균",
@@ -234,7 +211,7 @@
       "tech_score": 4,
       "total_score": 42
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "005930.KS": {
     "ticker": "005930.KS",
@@ -261,7 +238,7 @@
       "beta": 1.617,
       "market_cap": 1045899200000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "005935.KS": {
     "ticker": "005935.KS",
@@ -288,7 +265,7 @@
       "beta": 1.617,
       "market_cap": 124367500000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "000660.KS": {
     "ticker": "000660.KS",
@@ -315,7 +292,7 @@
       "beta": 2.485,
       "market_cap": 835436500000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "005387.KS": {
     "ticker": "005387.KS",
@@ -332,17 +309,17 @@
     "rsi_value": 62.47213702012484,
     "disparity_value_pct": 4.541983501296021,
     "metrics": {
-      "forward_per": 4.93,
-      "trailing_per": 5.66,
-      "pbr": 0.36,
+      "forward_per": 4.94,
+      "trailing_per": 5.67,
+      "pbr": 0.37,
       "reported_eps_ttm": 28621.0,
       "target_mean_price": 473333.0,
       "target_upside_pct": 192.18086419753087,
       "recommendation_key": "buy",
       "beta": 1.76,
-      "market_cap": 5549600000000.0
+      "market_cap": 5556500000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "316140.KS": {
     "ticker": "316140.KS",
@@ -369,7 +346,7 @@
       "beta": 0.559,
       "market_cap": 21696700000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "004540.KS": {
     "ticker": "004540.KS",
@@ -394,9 +371,9 @@
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": 0.336,
-      "market_cap": 61300000000.0
+      "market_cap": 60300000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "900290.KQ": {
     "ticker": "900290.KQ",
@@ -414,16 +391,16 @@
     "disparity_value_pct": -5.300875895802526,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 2.81,
+      "trailing_per": 2.78,
       "pbr": 0.21,
       "reported_eps_ttm": 988.0,
       "target_mean_price": null,
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": -0.55,
-      "market_cap": 257400000000.0
+      "market_cap": 254600000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "054540.KQ": {
     "ticker": "054540.KQ",
@@ -441,16 +418,16 @@
     "disparity_value_pct": 0.9539686950078785,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 6.24,
-      "pbr": 0.81,
+      "trailing_per": 6.38,
+      "pbr": 0.83,
       "reported_eps_ttm": 874.0,
       "target_mean_price": null,
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": 1.152,
-      "market_cap": 70900000000.0
+      "market_cap": 72500000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "016380.KS": {
     "ticker": "016380.KS",
@@ -477,7 +454,7 @@
       "beta": 0.868,
       "market_cap": 434500000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "196700.KQ": {
     "ticker": "196700.KQ",
@@ -495,7 +472,7 @@
     "disparity_value_pct": 68.28828828828829,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 8.16,
+      "trailing_per": 8.15,
       "pbr": 0.63,
       "reported_eps_ttm": 229.0,
       "target_mean_price": null,
@@ -504,7 +481,7 @@
       "beta": 0.539,
       "market_cap": 26800000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "035600.KQ": {
     "ticker": "035600.KQ",
@@ -522,16 +499,16 @@
     "disparity_value_pct": 7.460788469690538,
     "metrics": {
       "forward_per": 3.9496236,
-      "trailing_per": 6.23,
+      "trailing_per": 6.22,
       "pbr": 0.5,
       "reported_eps_ttm": 1628.0,
       "target_mean_price": 10500.0,
       "target_upside_pct": 3.5502958579881656,
       "recommendation_key": "hold",
       "beta": 0.662,
-      "market_cap": 279400000000.0
+      "market_cap": 279100000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "017390.KS": {
     "ticker": "017390.KS",
@@ -549,16 +526,16 @@
     "disparity_value_pct": 9.352692810060436,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 11.46,
+      "trailing_per": 11.5,
       "pbr": 0.21,
       "reported_eps_ttm": 5234.0,
       "target_mean_price": null,
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": 0.272,
-      "market_cap": 297000000000.0
+      "market_cap": 298000000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "023410.KQ": {
     "ticker": "023410.KQ",
@@ -583,9 +560,9 @@
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": 0.558,
-      "market_cap": 259800000000.0
+      "market_cap": 260200000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "009200.KS": {
     "ticker": "009200.KS",
@@ -610,9 +587,9 @@
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": 0.272,
-      "market_cap": 58200000000.0
+      "market_cap": 57800000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "126720.KS": {
     "ticker": "126720.KS",
@@ -630,16 +607,16 @@
     "disparity_value_pct": 0.9472933861229604,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 4.97,
+      "trailing_per": 4.98,
       "pbr": 0.48,
       "reported_eps_ttm": 3945.0,
       "target_mean_price": null,
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": 0.748,
-      "market_cap": 279900000000.0
+      "market_cap": 280400000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "013580.KS": {
     "ticker": "013580.KS",
@@ -657,16 +634,16 @@
     "disparity_value_pct": 7.647589455748216,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 2.26,
+      "trailing_per": 2.29,
       "pbr": 0.24,
       "reported_eps_ttm": 11897.0,
       "target_mean_price": 38500.0,
       "target_upside_pct": 43.38919925512104,
       "recommendation_key": "buy",
       "beta": 0.715,
-      "market_cap": 239500000000.0
+      "market_cap": 242600000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "347740.KQ": {
     "ticker": "347740.KQ",
@@ -684,7 +661,7 @@
     "disparity_value_pct": 2.919831859908406,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 20.0,
+      "trailing_per": 19.99,
       "pbr": 0.63,
       "reported_eps_ttm": 91.0,
       "target_mean_price": null,
@@ -693,7 +670,7 @@
       "beta": 0.685,
       "market_cap": 54600000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "036190.KQ": {
     "ticker": "036190.KQ",
@@ -711,16 +688,16 @@
     "disparity_value_pct": 3.9920886899495134,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 5.83,
+      "trailing_per": 5.78,
       "pbr": 0.49,
       "reported_eps_ttm": 5714.0,
       "target_mean_price": null,
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": 0.284,
-      "market_cap": 199800000000.0
+      "market_cap": 198000000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "033270.KS": {
     "ticker": "033270.KS",
@@ -747,7 +724,7 @@
       "beta": 0.331,
       "market_cap": 275300000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "007700.KS": {
     "ticker": "007700.KS",
@@ -765,16 +742,16 @@
     "disparity_value_pct": 44.45424423732452,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 5.33,
+      "trailing_per": 5.27,
       "pbr": 0.33,
       "reported_eps_ttm": 3792.0,
       "target_mean_price": null,
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": 1.624,
-      "market_cap": 790100000000.0
+      "market_cap": 781500000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "060720.KQ": {
     "ticker": "060720.KQ",
@@ -801,7 +778,7 @@
       "beta": null,
       "market_cap": 406800000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "007280.KS": {
     "ticker": "007280.KS",
@@ -828,7 +805,7 @@
       "beta": 0.286,
       "market_cap": 49200000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "071670.KQ": {
     "ticker": "071670.KQ",
@@ -847,15 +824,15 @@
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
-      "pbr": 0.54,
+      "pbr": 0.53,
       "reported_eps_ttm": -386.0,
       "target_mean_price": null,
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": null,
-      "market_cap": 45500000000.0
+      "market_cap": 44700000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "000230.KS": {
     "ticker": "000230.KS",
@@ -873,16 +850,16 @@
     "disparity_value_pct": -6.646525679758309,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 3.25,
+      "trailing_per": 3.26,
       "pbr": 0.35,
       "reported_eps_ttm": 1587.0,
       "target_mean_price": null,
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": 0.236,
-      "market_cap": 59400000000.0
+      "market_cap": 59700000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "248170.KS": {
     "ticker": "248170.KS",
@@ -909,7 +886,7 @@
       "beta": 0.278,
       "market_cap": 105000000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "025770.KQ": {
     "ticker": "025770.KQ",
@@ -927,16 +904,16 @@
     "disparity_value_pct": 24.439258916537597,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 11.85,
-      "pbr": 1.04,
+      "trailing_per": 11.78,
+      "pbr": 1.03,
       "reported_eps_ttm": 870.0,
       "target_mean_price": null,
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": 0.333,
-      "market_cap": 386100000000.0
+      "market_cap": 383800000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "000910.KS": {
     "ticker": "000910.KS",
@@ -963,7 +940,7 @@
       "beta": 0.214,
       "market_cap": 43600000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "089980.KQ": {
     "ticker": "089980.KQ",
@@ -981,16 +958,16 @@
     "disparity_value_pct": -3.5990192333756443,
     "metrics": {
       "forward_per": 15.057736,
-      "trailing_per": 31.05,
-      "pbr": 1.01,
+      "trailing_per": 31.36,
+      "pbr": 1.02,
       "reported_eps_ttm": 420.0,
       "target_mean_price": 25000.0,
       "target_upside_pct": 91.71779141104295,
       "recommendation_key": "buy",
       "beta": 1.254,
-      "market_cap": 208500000000.0
+      "market_cap": 210600000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "014790.KS": {
     "ticker": "014790.KS",
@@ -1017,7 +994,7 @@
       "beta": 0.645,
       "market_cap": 92200000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "099410.KQ": {
     "ticker": "099410.KQ",
@@ -1044,7 +1021,7 @@
       "beta": null,
       "market_cap": 37300000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "014940.KQ": {
     "ticker": "014940.KQ",
@@ -1062,16 +1039,16 @@
     "disparity_value_pct": -2.2175817690718747,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 8.12,
-      "pbr": 1.14,
+      "trailing_per": 8.14,
+      "pbr": 1.15,
       "reported_eps_ttm": 442.0,
       "target_mean_price": 16000.0,
       "target_upside_pct": 345.68245125348193,
       "recommendation_key": "buy",
       "beta": 1.056,
-      "market_cap": 163600000000.0
+      "market_cap": 164100000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "227950.KQ": {
     "ticker": "227950.KQ",
@@ -1089,16 +1066,16 @@
     "disparity_value_pct": 4.884358271649192,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 1.97,
-      "pbr": 0.32,
+      "trailing_per": 1.94,
+      "pbr": 0.31,
       "reported_eps_ttm": 693.0,
       "target_mean_price": null,
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": null,
-      "market_cap": 47100000000.0
+      "market_cap": 46400000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "289930.KQ": {
     "ticker": "289930.KQ",
@@ -1125,7 +1102,7 @@
       "beta": 1.233,
       "market_cap": 84300000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "189690.KQ": {
     "ticker": "189690.KQ",
@@ -1143,16 +1120,16 @@
     "disparity_value_pct": 6.839202935167088,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 5.2,
+      "trailing_per": 5.25,
       "pbr": 0.54,
       "reported_eps_ttm": 312.0,
       "target_mean_price": null,
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": -0.112,
-      "market_cap": 44300000000.0
+      "market_cap": 44800000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "003100.KQ": {
     "ticker": "003100.KQ",
@@ -1170,16 +1147,16 @@
     "disparity_value_pct": 3.8818558167839523,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 3.18,
-      "pbr": 0.28,
+      "trailing_per": 3.14,
+      "pbr": 0.27,
       "reported_eps_ttm": 6349.0,
       "target_mean_price": null,
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": null,
-      "market_cap": 133300000000.0
+      "market_cap": 131700000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "008490.KS": {
     "ticker": "008490.KS",
@@ -1197,16 +1174,16 @@
     "disparity_value_pct": -7.044453228185521,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 5.03,
-      "pbr": 0.35,
+      "trailing_per": 5.11,
+      "pbr": 0.36,
       "reported_eps_ttm": 3194.0,
       "target_mean_price": 24000.0,
       "target_upside_pct": 49.34660858743,
       "recommendation_key": "buy",
       "beta": 0.473,
-      "market_cap": 185900000000.0
+      "market_cap": 188800000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "004980.KS": {
     "ticker": "004980.KS",
@@ -1224,16 +1201,16 @@
     "disparity_value_pct": -4.506754455670336,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 6.66,
-      "pbr": 0.29,
+      "trailing_per": 6.69,
+      "pbr": 0.3,
       "reported_eps_ttm": 1053.0,
       "target_mean_price": null,
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": 0.963,
-      "market_cap": 171900000000.0
+      "market_cap": 172600000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "005380.KS": {
     "ticker": "005380.KS",
@@ -1250,17 +1227,17 @@
     "rsi_value": 67.88970965929121,
     "disparity_value_pct": 8.765488756310248,
     "metrics": {
-      "forward_per": 9.62,
-      "trailing_per": 11.04,
-      "pbr": 0.71,
+      "forward_per": 9.68,
+      "trailing_per": 11.11,
+      "pbr": 0.72,
       "reported_eps_ttm": 28621.0,
       "target_mean_price": 473333.0,
       "target_upside_pct": 49.78892405063291,
       "recommendation_key": "buy",
       "beta": 1.76,
-      "market_cap": 64295400000000.0
+      "market_cap": 64702300000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "009150.KS": {
     "ticker": "009150.KS",
@@ -1277,17 +1254,17 @@
     "rsi_value": 48.84643975677859,
     "disparity_value_pct": -12.767302385100454,
     "metrics": {
-      "forward_per": 42.05,
-      "trailing_per": 58.25,
-      "pbr": 6.97,
+      "forward_per": 42.09,
+      "trailing_per": 58.31,
+      "pbr": 6.98,
       "reported_eps_ttm": 16190.0,
       "target_mean_price": 2094737.0,
       "target_upside_pct": 122.1354188759279,
       "recommendation_key": "buy",
       "beta": 3.041,
-      "market_cap": 70436200000000.0
+      "market_cap": 70510800000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "006140.KQ": {
     "ticker": "006140.KQ",
@@ -1305,16 +1282,16 @@
     "disparity_value_pct": 3.122432210353332,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 7.99,
+      "trailing_per": 7.95,
       "pbr": 0.52,
       "reported_eps_ttm": 628.0,
       "target_mean_price": null,
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": 0.933,
-      "market_cap": 74600000000.0
+      "market_cap": 74200000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "000020.KS": {
     "ticker": "000020.KS",
@@ -1341,7 +1318,7 @@
       "beta": 0.358,
       "market_cap": 144700000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "000050.KS": {
     "ticker": "000050.KS",
@@ -1368,7 +1345,7 @@
       "beta": 0.376,
       "market_cap": 223200000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "000220.KS": {
     "ticker": "000220.KS",
@@ -1386,16 +1363,16 @@
     "disparity_value_pct": 1.180438448566612,
     "metrics": {
       "forward_per": null,
-      "trailing_per": 6.43,
-      "pbr": 0.51,
+      "trailing_per": 6.38,
+      "pbr": 0.5,
       "reported_eps_ttm": 591.0,
       "target_mean_price": null,
       "target_upside_pct": null,
       "recommendation_key": "none",
       "beta": 0.328,
-      "market_cap": 59800000000.0
+      "market_cap": 59400000000.0
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "453810.KS": {
     "ticker": "453810.KS",
@@ -1422,7 +1399,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "411060.KS": {
     "ticker": "411060.KS",
@@ -1449,7 +1426,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "0080G0.KS": {
     "ticker": "0080G0.KS",
@@ -1476,7 +1453,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "418670.KS": {
     "ticker": "418670.KS",
@@ -1503,7 +1480,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "0053L0.KS": {
     "ticker": "0053L0.KS",
@@ -1530,7 +1507,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "0183J0.KS": {
     "ticker": "0183J0.KS",
@@ -1557,7 +1534,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "0131V0.KS": {
     "ticker": "0131V0.KS",
@@ -1584,7 +1561,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "0162Y0.KS": {
     "ticker": "0162Y0.KS",
@@ -1611,7 +1588,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "441640.KS": {
     "ticker": "441640.KS",
@@ -1638,7 +1615,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "160580.KS": {
     "ticker": "160580.KS",
@@ -1665,7 +1642,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "0163Y0.KS": {
     "ticker": "0163Y0.KS",
@@ -1692,7 +1669,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "161510.KS": {
     "ticker": "161510.KS",
@@ -1719,7 +1696,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "0052D0.KS": {
     "ticker": "0052D0.KS",
@@ -1746,7 +1723,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "0123G0.KS": {
     "ticker": "0123G0.KS",
@@ -1773,7 +1750,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "229200.KS": {
     "ticker": "229200.KS",
@@ -1800,7 +1777,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "245710.KS": {
     "ticker": "245710.KS",
@@ -1827,7 +1804,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "0023A0.KS": {
     "ticker": "0023A0.KS",
@@ -1854,7 +1831,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "452360.KS": {
     "ticker": "452360.KS",
@@ -1881,7 +1858,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "487240.KS": {
     "ticker": "487240.KS",
@@ -1908,7 +1885,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "486290.KS": {
     "ticker": "486290.KS",
@@ -1935,7 +1912,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "433500.KS": {
     "ticker": "433500.KS",
@@ -1962,7 +1939,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "307520.KS": {
     "ticker": "307520.KS",
@@ -1989,7 +1966,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "494670.KS": {
     "ticker": "494670.KS",
@@ -2016,7 +1993,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "487230.KS": {
     "ticker": "487230.KS",
@@ -2043,7 +2020,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "0144L0.KS": {
     "ticker": "0144L0.KS",
@@ -2070,7 +2047,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "426030.KS": {
     "ticker": "426030.KS",
@@ -2097,7 +2074,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "0172V0.KS": {
     "ticker": "0172V0.KS",
@@ -2124,7 +2101,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "396500.KS": {
     "ticker": "396500.KS",
@@ -2151,7 +2128,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "139220.KS": {
     "ticker": "139220.KS",
@@ -2178,7 +2155,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "379810.KS": {
     "ticker": "379810.KS",
@@ -2205,7 +2182,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "360750.KS": {
     "ticker": "360750.KS",
@@ -2232,7 +2209,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "472150.KS": {
     "ticker": "472150.KS",
@@ -2259,7 +2236,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "458730.KS": {
     "ticker": "458730.KS",
@@ -2286,7 +2263,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "CRWD": {
     "ticker": "CRWD",
@@ -2313,7 +2290,7 @@
       "beta": 1.168,
       "market_cap": 261215010816
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "PANW": {
     "ticker": "PANW",
@@ -2340,7 +2317,7 @@
       "beta": 0.932,
       "market_cap": 404654489600
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "CRWV": {
     "ticker": "CRWV",
@@ -2367,7 +2344,7 @@
       "beta": null,
       "market_cap": 29434580992
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "NBIS": {
     "ticker": "NBIS",
@@ -2384,17 +2361,17 @@
     "rsi_value": 43.54695557429031,
     "disparity_value_pct": -35.01082537485989,
     "metrics": {
-      "forward_per": -31.879787,
+      "forward_per": -32.00933,
       "trailing_per": null,
       "pbr": 2.2156858,
-      "reported_eps_ttm": -0.27,
+      "reported_eps_ttm": -0.28,
       "target_mean_price": 218.27274,
       "target_upside_pct": 134.62618818025283,
       "recommendation_key": "buy",
       "beta": 1.659,
       "market_cap": 27248709632
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "DELL": {
     "ticker": "DELL",
@@ -2421,7 +2398,7 @@
       "beta": 1.509,
       "market_cap": 217438142464
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "VRT": {
     "ticker": "VRT",
@@ -2438,17 +2415,17 @@
     "rsi_value": 46.829223414567984,
     "disparity_value_pct": -11.474116016608349,
     "metrics": {
-      "forward_per": 18.329903,
-      "trailing_per": 34.414772,
+      "forward_per": 18.40312,
+      "trailing_per": 33.96449,
       "pbr": 12.715886,
-      "reported_eps_ttm": 5.28,
+      "reported_eps_ttm": 5.35,
       "target_mean_price": 306.886,
       "target_upside_pct": 68.88778199389061,
       "recommendation_key": "strong_buy",
       "beta": 2.164,
       "market_cap": 69969330176
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "GLW": {
     "ticker": "GLW",
@@ -2465,17 +2442,17 @@
     "rsi_value": 46.8997735320386,
     "disparity_value_pct": -12.964014440815763,
     "metrics": {
-      "forward_per": 23.508085,
-      "trailing_per": 43.491867,
+      "forward_per": 23.510822,
+      "trailing_per": 43.31579,
       "pbr": 7.0905957,
-      "reported_eps_ttm": 2.46,
+      "reported_eps_ttm": 2.47,
       "target_mean_price": 169.94444,
       "target_upside_pct": 58.841427603719,
       "recommendation_key": "strong_buy",
       "beta": 1.259,
       "market_cap": 92161302528
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "INTC": {
     "ticker": "INTC",
@@ -2502,7 +2479,7 @@
       "beta": 2.437,
       "market_cap": 302264025088
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "STX": {
     "ticker": "STX",
@@ -2519,7 +2496,7 @@
     "rsi_value": 53.705597886712475,
     "disparity_value_pct": -4.948120920235621,
     "metrics": {
-      "forward_per": 9.013405,
+      "forward_per": 9.104105,
       "trailing_per": 30.883589,
       "pbr": 39.179752,
       "reported_eps_ttm": 19.07,
@@ -2529,7 +2506,7 @@
       "beta": 2.229,
       "market_cap": 135200014336
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "TEM": {
     "ticker": "TEM",
@@ -2556,7 +2533,7 @@
       "beta": 3.698,
       "market_cap": 13651338240
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "WDC": {
     "ticker": "WDC",
@@ -2583,7 +2560,7 @@
       "beta": 2.37,
       "market_cap": 131574628352
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "MU": {
     "ticker": "MU",
@@ -2610,7 +2587,7 @@
       "beta": 2.46,
       "market_cap": 875030904832
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "SOFI": {
     "ticker": "SOFI",
@@ -2637,7 +2614,7 @@
       "beta": 2.283,
       "market_cap": 16845967360
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "SLDP": {
     "ticker": "SLDP",
@@ -2664,7 +2641,7 @@
       "beta": 2.035,
       "market_cap": 316279904
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "ASTS": {
     "ticker": "ASTS",
@@ -2684,14 +2661,14 @@
       "forward_per": -19.850006,
       "trailing_per": null,
       "pbr": 5.243733,
-      "reported_eps_ttm": -2.3,
+      "reported_eps_ttm": -2.12,
       "target_mean_price": 53.32308,
       "target_upside_pct": 77.0354532345928,
       "recommendation_key": "buy",
       "beta": 2.942,
       "market_cap": 12069927936
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "PLTR": {
     "ticker": "PLTR",
@@ -2708,17 +2685,17 @@
     "rsi_value": 67.54726752593481,
     "disparity_value_pct": 12.556449473492304,
     "metrics": {
-      "forward_per": 80.17848,
-      "trailing_per": 135.36185,
+      "forward_per": 80.84797,
+      "trailing_per": 138.08725,
       "pbr": 44.14289,
-      "reported_eps_ttm": 1.52,
+      "reported_eps_ttm": 1.49,
       "target_mean_price": 224.84454,
       "target_upside_pct": 9.28045686512758,
       "recommendation_key": "buy",
       "beta": 1.637,
       "market_cap": 495754117120
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "META": {
     "ticker": "META",
@@ -2745,13 +2722,13 @@
       "beta": 1.258,
       "market_cap": 1871270772736
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "ETH-USD": {
     "ticker": "ETH-USD",
     "market": "us",
     "company_name": "Ethereum USD",
-    "current_price": 1546.3699951171875,
+    "current_price": 1545.2900390625,
     "total_undervalued_score": 52.0,
     "total_overvalued_score": 0,
     "is_undervalued": false,
@@ -2759,8 +2736,8 @@
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 49.65532309349358,
-    "disparity_value_pct": -14.382281468894364,
+    "rsi_value": 49.57012053224187,
+    "disparity_value_pct": -14.441222643994301,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -2770,9 +2747,9 @@
       "target_upside_pct": null,
       "recommendation_key": "N/A",
       "beta": null,
-      "market_cap": 189112844288
+      "market_cap": 189298884608
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "ONDS": {
     "ticker": "ONDS",
@@ -2799,7 +2776,7 @@
       "beta": 3.186,
       "market_cap": 2817810176
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "ARM": {
     "ticker": "ARM",
@@ -2826,7 +2803,7 @@
       "beta": 3.981,
       "market_cap": 200229109760
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "PGY": {
     "ticker": "PGY",
@@ -2853,7 +2830,7 @@
       "beta": 5.716,
       "market_cap": 1237727744
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "MSFT": {
     "ticker": "MSFT",
@@ -2870,7 +2847,7 @@
     "rsi_value": 46.081568511036146,
     "disparity_value_pct": -8.730024709928696,
     "metrics": {
-      "forward_per": 18.960278,
+      "forward_per": 18.941456,
       "trailing_per": 23.951462,
       "pbr": 7.2439265,
       "reported_eps_ttm": 19.16,
@@ -2880,7 +2857,7 @@
       "beta": 1.057,
       "market_cap": 3407954837504
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "CIEN": {
     "ticker": "CIEN",
@@ -2907,7 +2884,7 @@
       "beta": 1.393,
       "market_cap": 38550634496
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "APP": {
     "ticker": "APP",
@@ -2934,7 +2911,7 @@
       "beta": 2.212,
       "market_cap": 164865867776
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "CLS": {
     "ticker": "CLS",
@@ -2952,22 +2929,22 @@
     "disparity_value_pct": -13.952764136922802,
     "metrics": {
       "forward_per": 10.156676,
-      "trailing_per": 18.894077,
+      "trailing_per": 21.371696,
       "pbr": 4.597183,
-      "reported_eps_ttm": 11.99,
+      "reported_eps_ttm": 10.6,
       "target_mean_price": 450.28867,
       "target_upside_pct": 98.7678482144475,
       "recommendation_key": "strong_buy",
       "beta": 1.412,
       "market_cap": 28569368576
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "BTC-USD": {
     "ticker": "BTC-USD",
     "market": "us",
     "company_name": "Bitcoin USD",
-    "current_price": 47974.2109375,
+    "current_price": 47974.921875,
     "total_undervalued_score": 59.5,
     "total_overvalued_score": 30,
     "is_undervalued": false,
@@ -2975,8 +2952,8 @@
     "ma_check": false,
     "mdd_check": false,
     "sigma_check": false,
-    "rsi_value": 43.38258138981151,
-    "disparity_value_pct": -22.373916512529156,
+    "rsi_value": 43.384516610550534,
+    "disparity_value_pct": -22.372781042312084,
     "metrics": {
       "forward_per": null,
       "trailing_per": null,
@@ -2986,9 +2963,9 @@
       "target_upside_pct": null,
       "recommendation_key": "N/A",
       "beta": null,
-      "market_cap": 964576083968
+      "market_cap": 967147126784
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "TSLA": {
     "ticker": "TSLA",
@@ -3005,17 +2982,17 @@
     "rsi_value": 54.830738940092616,
     "disparity_value_pct": 3.161179018310234,
     "metrics": {
-      "forward_per": 181.1371,
-      "trailing_per": 435.73334,
+      "forward_per": 182.03932,
+      "trailing_per": 412.80002,
       "pbr": 17.361431,
-      "reported_eps_ttm": 0.9,
+      "reported_eps_ttm": 0.95,
       "target_mean_price": 407.37326,
       "target_upside_pct": 3.8793492951409188,
       "recommendation_key": "buy",
       "beta": 1.713,
       "market_cap": 1550113570816
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "LLY": {
     "ticker": "LLY",
@@ -3042,7 +3019,7 @@
       "beta": 0.402,
       "market_cap": 1177315442688
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "IONQ": {
     "ticker": "IONQ",
@@ -3069,7 +3046,7 @@
       "beta": 3.424,
       "market_cap": 15136238592
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "IREN": {
     "ticker": "IREN",
@@ -3086,17 +3063,17 @@
     "rsi_value": 38.74924926637516,
     "disparity_value_pct": -45.01626318613495,
     "metrics": {
-      "forward_per": 45.7037,
+      "forward_per": 27.422224,
       "trailing_per": null,
       "pbr": 0.9813902,
-      "reported_eps_ttm": -4.1,
+      "reported_eps_ttm": -4.08,
       "target_mean_price": 48.14571,
       "target_upside_pct": 290.1597196488129,
       "recommendation_key": "buy",
       "beta": 4.426,
       "market_cap": 5236570112
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "LITE": {
     "ticker": "LITE",
@@ -3113,17 +3090,17 @@
     "rsi_value": 51.56340612502196,
     "disparity_value_pct": -12.727438246048218,
     "metrics": {
-      "forward_per": 15.783912,
+      "forward_per": 15.75804,
       "trailing_per": null,
       "pbr": 12.539528,
-      "reported_eps_ttm": -90.42,
+      "reported_eps_ttm": -88.57,
       "target_mean_price": 1027.074,
       "target_upside_pct": 62.28830690730069,
       "recommendation_key": "buy",
       "beta": 1.759,
       "market_cap": 57391759360
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "RKLB": {
     "ticker": "RKLB",
@@ -3150,7 +3127,7 @@
       "beta": 3.157,
       "market_cap": 37847953408
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "GEV": {
     "ticker": "GEV",
@@ -3177,7 +3154,7 @@
       "beta": 1.189,
       "market_cap": 211529924608
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "PL": {
     "ticker": "PL",
@@ -3204,7 +3181,7 @@
       "beta": 2.295,
       "market_cap": 4787035136
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "COHR": {
     "ticker": "COHR",
@@ -3231,7 +3208,7 @@
       "beta": 2.164,
       "market_cap": 48969834496
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "BE": {
     "ticker": "BE",
@@ -3258,7 +3235,7 @@
       "beta": 3.616,
       "market_cap": 61203894272
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "NVDA": {
     "ticker": "NVDA",
@@ -3285,7 +3262,7 @@
       "beta": 2.318,
       "market_cap": 3238319882240
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "SOXL": {
     "ticker": "SOXL",
@@ -3312,7 +3289,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "AVGO": {
     "ticker": "AVGO",
@@ -3339,7 +3316,7 @@
       "beta": 1.503,
       "market_cap": 1860679761920
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "GOOGL": {
     "ticker": "GOOGL",
@@ -3366,7 +3343,7 @@
       "beta": 1.197,
       "market_cap": 3564276547584
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "AMD": {
     "ticker": "AMD",
@@ -3383,7 +3360,7 @@
     "rsi_value": 51.288732148038115,
     "disparity_value_pct": -7.037620495773799,
     "metrics": {
-      "forward_per": 26.962742,
+      "forward_per": 27.015562,
       "trailing_per": 101.632484,
       "pbr": 11.405962,
       "reported_eps_ttm": 4.68,
@@ -3393,7 +3370,7 @@
       "beta": 2.573,
       "market_cap": 787215417344
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "COIN": {
     "ticker": "COIN",
@@ -3413,14 +3390,14 @@
       "forward_per": 38.978558,
       "trailing_per": null,
       "pbr": 1.8437697,
-      "reported_eps_ttm": -3.02,
+      "reported_eps_ttm": -2.77,
       "target_mean_price": 172.36171,
       "target_upside_pct": 77.54605145141605,
       "recommendation_key": "buy",
       "beta": 3.407,
       "market_cap": 25703233536
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "TSEM": {
     "ticker": "TSEM",
@@ -3447,7 +3424,7 @@
       "beta": 1.029,
       "market_cap": 15195474944
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "QCOM": {
     "ticker": "QCOM",
@@ -3474,7 +3451,7 @@
       "beta": 1.728,
       "market_cap": 173115293696
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "ASML": {
     "ticker": "ASML",
@@ -3495,13 +3472,13 @@
       "trailing_per": 33.31688,
       "pbr": 1159.1761,
       "reported_eps_ttm": 40.52,
-      "target_mean_price": 1969.9797,
-      "target_upside_pct": 45.924422222222226,
+      "target_mean_price": 1969.7687,
+      "target_upside_pct": 45.908792592592604,
       "recommendation_key": "strong_buy",
       "beta": 1.367,
       "market_cap": 520313929728
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "TSM": {
     "ticker": "TSM",
@@ -3528,7 +3505,7 @@
       "beta": 1.236,
       "market_cap": 1800172863488
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "LUNR": {
     "ticker": "LUNR",
@@ -3548,14 +3525,14 @@
       "forward_per": -57.678154,
       "trailing_per": null,
       "pbr": 7.6963744,
-      "reported_eps_ttm": -0.9,
+      "reported_eps_ttm": -0.92,
       "target_mean_price": 24.09091,
       "target_upside_pct": 136.4171834351912,
       "recommendation_key": "strong_buy",
       "beta": 1.889,
       "market_cap": 1807650944
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "KORU": {
     "ticker": "KORU",
@@ -3582,7 +3559,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "AAOI": {
     "ticker": "AAOI",
@@ -3602,14 +3579,14 @@
       "forward_per": 9.051469,
       "trailing_per": null,
       "pbr": 1.2692492,
-      "reported_eps_ttm": -0.37,
+      "reported_eps_ttm": -0.38,
       "target_mean_price": 97.0,
       "target_upside_pct": 206.4770969008447,
       "recommendation_key": "buy",
       "beta": 4.107,
       "market_cap": 2872918016
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "CRDO": {
     "ticker": "CRDO",
@@ -3636,7 +3613,7 @@
       "beta": 3.341,
       "market_cap": 17644171264
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "ORCL": {
     "ticker": "ORCL",
@@ -3663,7 +3640,7 @@
       "beta": 1.813,
       "market_cap": 370643107840
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "TER": {
     "ticker": "TER",
@@ -3680,7 +3657,7 @@
     "rsi_value": 44.563499692656585,
     "disparity_value_pct": -21.74687957390565,
     "metrics": {
-      "forward_per": 18.600958,
+      "forward_per": 18.413958,
       "trailing_per": 25.737932,
       "pbr": 9.480905,
       "reported_eps_ttm": 8.7,
@@ -3690,7 +3667,7 @@
       "beta": 1.777,
       "market_cap": 34959454208
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "ALAB": {
     "ticker": "ALAB",
@@ -3707,7 +3684,7 @@
     "rsi_value": 48.458739883821615,
     "disparity_value_pct": -16.898434766803703,
     "metrics": {
-      "forward_per": 28.803432,
+      "forward_per": 28.69581,
       "trailing_per": 82.355736,
       "pbr": 18.210102,
       "reported_eps_ttm": 2.53,
@@ -3717,7 +3694,7 @@
       "beta": 3.934,
       "market_cap": 36417593344
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "AMAT": {
     "ticker": "AMAT",
@@ -3744,7 +3721,7 @@
       "beta": 1.711,
       "market_cap": 236094980096
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "LRCX": {
     "ticker": "LRCX",
@@ -3761,7 +3738,7 @@
     "rsi_value": 41.8858215646235,
     "disparity_value_pct": -23.694484139760707,
     "metrics": {
-      "forward_per": 14.673576,
+      "forward_per": 14.699089,
       "trailing_per": 26.837557,
       "pbr": 16.173882,
       "reported_eps_ttm": 6.71,
@@ -3771,7 +3748,7 @@
       "beta": 2.052,
       "market_cap": 224950697984
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "KLAC": {
     "ticker": "KLAC",
@@ -3788,17 +3765,17 @@
     "rsi_value": 45.705775100506834,
     "disparity_value_pct": -12.239511807193226,
     "metrics": {
-      "forward_per": 19.63423,
-      "trailing_per": 34.34119,
+      "forward_per": 19.464428,
+      "trailing_per": 34.772614,
       "pbr": 27.651348,
-      "reported_eps_ttm": 4.03,
+      "reported_eps_ttm": 3.98,
       "target_mean_price": 206.8077,
       "target_upside_pct": 49.43292287693685,
       "recommendation_key": "buy",
       "beta": 1.513,
       "market_cap": 180323483648
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "DDOG": {
     "ticker": "DDOG",
@@ -3825,7 +3802,7 @@
       "beta": 1.587,
       "market_cap": 70926811136
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "SNDK": {
     "ticker": "SNDK",
@@ -3842,17 +3819,17 @@
     "rsi_value": 41.6390213864436,
     "disparity_value_pct": -34.782721312641776,
     "metrics": {
-      "forward_per": 2.433517,
-      "trailing_per": 5.52046,
+      "forward_per": 2.4446836,
+      "trailing_per": 5.7752504,
       "pbr": 5.4850388,
-      "reported_eps_ttm": 15.64,
+      "reported_eps_ttm": 14.95,
       "target_mean_price": 220.44792,
       "target_upside_pct": 155.32537566631285,
       "recommendation_key": "strong_buy",
       "beta": null,
       "market_cap": 98282102784
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "SIMO": {
     "ticker": "SIMO",
@@ -3870,16 +3847,16 @@
     "disparity_value_pct": -17.77840693393119,
     "metrics": {
       "forward_per": 7.2930956,
-      "trailing_per": 16.9,
+      "trailing_per": 17.309471,
       "pbr": 4.713026,
-      "reported_eps_ttm": 9.3,
+      "reported_eps_ttm": 9.08,
       "target_mean_price": 361.27274,
       "target_upside_pct": 129.86113393706373,
       "recommendation_key": "strong_buy",
       "beta": 1.825,
       "market_cap": 5329357312
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "MRVL": {
     "ticker": "MRVL",
@@ -3896,17 +3873,17 @@
     "rsi_value": 50.139684592488194,
     "disparity_value_pct": -15.754172615692285,
     "metrics": {
-      "forward_per": 18.639748,
-      "trailing_per": 101.591194,
+      "forward_per": 18.66678,
+      "trailing_per": 100.956245,
       "pbr": 7.438979,
-      "reported_eps_ttm": 1.59,
+      "reported_eps_ttm": 1.6,
       "target_mean_price": 254.8569,
       "target_upside_pct": 57.77682283537832,
       "recommendation_key": "strong_buy",
       "beta": 2.396,
       "market_cap": 145262116864
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "CRCL": {
     "ticker": "CRCL",
@@ -3923,7 +3900,7 @@
     "rsi_value": 41.87960746307948,
     "disparity_value_pct": -28.525953668458747,
     "metrics": {
-      "forward_per": 32.87445,
+      "forward_per": 37.771492,
       "trailing_per": 28.066265,
       "pbr": 3.088908,
       "reported_eps_ttm": 1.66,
@@ -3933,7 +3910,7 @@
       "beta": null,
       "market_cap": 11952808960
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "MSTR": {
     "ticker": "MSTR",
@@ -3960,7 +3937,7 @@
       "beta": 3.713,
       "market_cap": 26795769856
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "SPCX": {
     "ticker": "SPCX",
@@ -3977,17 +3954,17 @@
     "rsi_value": 58.15825934403701,
     "disparity_value_pct": 3.905108721639894,
     "metrics": {
-      "forward_per": 54.82564,
-      "trailing_per": 626.4584,
+      "forward_per": 45.1686,
+      "trailing_per": 653.6957,
       "pbr": 11.549394,
-      "reported_eps_ttm": 0.24,
+      "reported_eps_ttm": 0.23,
       "target_mean_price": 251.358,
       "target_upside_pct": 67.18190209246858,
       "recommendation_key": "buy",
       "beta": null,
       "market_cap": 2041913147392
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "FTNT": {
     "ticker": "FTNT",
@@ -4004,7 +3981,7 @@
     "rsi_value": 70.93136032927121,
     "disparity_value_pct": 22.605546575651125,
     "metrics": {
-      "forward_per": 50.40017,
+      "forward_per": 50.42523,
       "trailing_per": 64.29085,
       "pbr": 64.31187,
       "reported_eps_ttm": 3.06,
@@ -4014,7 +3991,7 @@
       "beta": 1.013,
       "market_cap": 144539451392
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "AMZN": {
     "ticker": "AMZN",
@@ -4041,7 +4018,7 @@
       "beta": 1.46,
       "market_cap": 2950148390912
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "SNOW": {
     "ticker": "SNOW",
@@ -4068,7 +4045,7 @@
       "beta": 1.324,
       "market_cap": 104932958208
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "UNH": {
     "ticker": "UNH",
@@ -4095,7 +4072,7 @@
       "beta": 0.557,
       "market_cap": 308330332160
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "KO": {
     "ticker": "KO",
@@ -4122,7 +4099,7 @@
       "beta": 0.262,
       "market_cap": 401281449984
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "AAPL": {
     "ticker": "AAPL",
@@ -4149,7 +4126,7 @@
       "beta": 1.071,
       "market_cap": 4963321774080
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "TXN": {
     "ticker": "TXN",
@@ -4176,7 +4153,7 @@
       "beta": 1.393,
       "market_cap": 266692984832
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "NEE": {
     "ticker": "NEE",
@@ -4193,17 +4170,17 @@
     "rsi_value": 49.23963767846957,
     "disparity_value_pct": 0.8623833416798954,
     "metrics": {
-      "forward_per": 18.998287,
-      "trailing_per": 15.043478,
+      "forward_per": 19.003942,
+      "trailing_per": 14.962162,
       "pbr": 2.8320034,
-      "reported_eps_ttm": 5.52,
+      "reported_eps_ttm": 5.55,
       "target_mean_price": 95.04737,
       "target_upside_pct": 14.459741030936627,
       "recommendation_key": "buy",
       "beta": 0.588,
       "market_cap": 174160297984
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "XEL": {
     "ticker": "XEL",
@@ -4220,7 +4197,7 @@
     "rsi_value": 50.38553684747666,
     "disparity_value_pct": 1.334565164470125,
     "metrics": {
-      "forward_per": 17.286276,
+      "forward_per": 17.270882,
       "trailing_per": 18.398602,
       "pbr": 1.96578,
       "reported_eps_ttm": 4.29,
@@ -4230,7 +4207,7 @@
       "beta": 0.339,
       "market_cap": 50663149568
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "NTRA": {
     "ticker": "NTRA",
@@ -4247,22 +4224,22 @@
     "rsi_value": 49.94397200381706,
     "disparity_value_pct": -10.159569068199081,
     "metrics": {
-      "forward_per": -579.3777,
+      "forward_per": -663.518,
       "trailing_per": null,
       "pbr": 24.350681,
-      "reported_eps_ttm": -1.06,
+      "reported_eps_ttm": -1.12,
       "target_mean_price": 397.56522,
       "target_upside_pct": 26.055106862898782,
       "recommendation_key": "strong_buy",
       "beta": 1.585,
       "market_cap": 45732978688
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "ANT": {
     "ticker": "ANT",
     "market": "us",
-    "company_name": "Anthropic, PBC Class A Common Stock",
+    "company_name": "Anthropic, PBC",
     "current_price": 137.85,
     "total_undervalued_score": 48.3,
     "total_overvalued_score": 0,
@@ -4284,7 +4261,7 @@
       "beta": null,
       "market_cap": 1842591825920
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "TQQQ": {
     "ticker": "TQQQ",
@@ -4311,7 +4288,7 @@
       "beta": null,
       "market_cap": null
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "NET": {
     "ticker": "NET",
@@ -4328,17 +4305,17 @@
     "rsi_value": 62.18450724810873,
     "disparity_value_pct": 20.33307712094281,
     "metrics": {
-      "forward_per": 200.17618,
+      "forward_per": 207.90665,
       "trailing_per": null,
       "pbr": 95.03301,
-      "reported_eps_ttm": -0.67,
+      "reported_eps_ttm": -0.7,
       "target_mean_price": 379.3088,
       "target_upside_pct": -2.388429044843534,
       "recommendation_key": "buy",
       "beta": 1.295,
       "market_cap": 139267653632
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "ANET": {
     "ticker": "ANET",
@@ -4356,16 +4333,16 @@
     "disparity_value_pct": 18.11157166028814,
     "metrics": {
       "forward_per": 37.307957,
-      "trailing_per": 58.932293,
+      "trailing_per": 60.670242,
       "pbr": 17.383623,
-      "reported_eps_ttm": 3.84,
+      "reported_eps_ttm": 3.73,
       "target_mean_price": 249.64662,
       "target_upside_pct": 10.316666651967529,
       "recommendation_key": "strong_buy",
       "beta": 1.601,
       "market_cap": 285907943424
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "WMT": {
     "ticker": "WMT",
@@ -4382,17 +4359,17 @@
     "rsi_value": 46.61311847369123,
     "disparity_value_pct": 1.3048329705108497,
     "metrics": {
-      "forward_per": 38.10108,
-      "trailing_per": 46.745247,
-      "pbr": 9.717809,
-      "reported_eps_ttm": 2.63,
+      "forward_per": 38.081963,
+      "trailing_per": 44.54348,
+      "pbr": 9.939364,
+      "reported_eps_ttm": 2.76,
       "target_mean_price": 136.80489,
       "target_upside_pct": 11.277767433917058,
       "recommendation_key": "buy",
       "beta": 0.508,
       "market_cap": 973496713216
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "IBM": {
     "ticker": "IBM",
@@ -4419,7 +4396,7 @@
       "beta": 0.777,
       "market_cap": 265352134656
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "TMO": {
     "ticker": "TMO",
@@ -4436,7 +4413,7 @@
     "rsi_value": 58.39681687632772,
     "disparity_value_pct": 4.368642249803845,
     "metrics": {
-      "forward_per": 25.8448,
+      "forward_per": 25.841703,
       "trailing_per": 37.871838,
       "pbr": 4.858353,
       "reported_eps_ttm": 18.96,
@@ -4446,7 +4423,7 @@
       "beta": 0.841,
       "market_cap": 266048913408
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   },
   "CSCO": {
     "ticker": "CSCO",
@@ -4473,6 +4450,6 @@
       "beta": 1.014,
       "market_cap": 514962554880
     },
-    "updated_at": "2026-12-23 08:52 KST"
+    "updated_at": "2026-12-23 09:03 KST"
   }
 }
